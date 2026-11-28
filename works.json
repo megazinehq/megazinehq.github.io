@@ -106,7 +106,8 @@
       "draft": true,
       "works": [
         "animal-sanctuary",
-        "scultera"
+        "scultera",
+        "verascope"
       ]
     }
   ],
@@ -421,6 +422,23 @@
         {
           "label": "Spin it",
           "url": "https://linglab.org/scultera/"
+        }
+      ]
+    },
+    {
+      "id": "verascope",
+      "title": "Verascope",
+      "kind": "tool",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "Turns stereo photos into real prints for old stereoscopes: antique stereo cards, glass slides printed on transparency film, slide mounts and reel viewers. Drop in pictures from a stereo camera or a phone's spatial photos, and it lines up the two eyes, sets the depth and lays everything out at true size with cut lines, step by step. Guides cover how stereo works, which cameras to try and what paper and film to buy.",
+      "links": [
+        {
+          "label": "Make prints",
+          "url": "https://linglab.org/verascope/"
         }
       ]
     },

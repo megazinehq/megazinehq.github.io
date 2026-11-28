@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-28 (9) · Sam's Claude
+
+- **Verascope** (`verascope`) added to the February draft (Sam): `made: "both"`, makers Sam (confirmed), tool, Make prints → `linglab.org/verascope/`. Lays out stereo photos at true size for old stereoscopes (cards, glass slides on film, slide mounts, reels), with guides. Blurb stays generic about the viewers it prints for. The piece's own name is the name of a historic glass-slide stereoscope; Sam to confirm that's fine on the page (noted as an exception if so). February: Animal Sanctuary, Scultera, Verascope.
+
 ## 2026-11-28 (8) · Sam's Claude
 
 - **Scultera** (`scultera`) added to the February draft: Sam, `made: "both"` (assumed, as with his other Claude-built pieces), art, Spin it → `linglab.org/scultera/`. Blurb credits Emmy for the candle drawing. February: Animal Sanctuary, Scultera.
