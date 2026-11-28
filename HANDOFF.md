@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-28 (8) · Sam's Claude
+
+- **Scultera** (`scultera`) added to the February draft: Sam, `made: "both"` (assumed, as with his other Claude-built pieces), art, Spin it → `linglab.org/scultera/`. Blurb credits Emmy for the candle drawing. February: Animal Sanctuary, Scultera.
+
 ## 2026-11-28 (7) · Sam's Claude
 
 - **December days 1–23 confirmed** by Sam, MEGAclaw (day 20) included, so it's no longer tentative. Days 24–25 come later. No site or paper change.

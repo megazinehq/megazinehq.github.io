@@ -105,7 +105,8 @@
       "theme": "",
       "draft": true,
       "works": [
-        "animal-sanctuary"
+        "animal-sanctuary",
+        "scultera"
       ]
     }
   ],
@@ -403,6 +404,23 @@
         {
           "label": "Play",
           "url": "https://linglab.org/animal-sanctuary/"
+        }
+      ]
+    },
+    {
+      "id": "scultera",
+      "title": "Scultera",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "Clay sculptures made in Blender where every brush stroke was written as code instead of dragged with a mouse. A very sad gecko, a bust of Sam pulling faces, and candles from a colored-pencil drawing by Emmy, each spun and zoomed in your browser. Scroll down and the model steps back through the sculpt, from the first prompt to the finished piece.",
+      "links": [
+        {
+          "label": "Spin it",
+          "url": "https://linglab.org/scultera/"
         }
       ]
     },
