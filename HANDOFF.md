@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-29 · Sam's Claude
+
+- **GlassHouse** (January draft) has its App Store link now: `apps.apple.com/app/glasshouse-singing-glass/id6840024314`.
+
 ## 2026-11-28 · Sam's Claude
 
 - **MEGAclaw** (`clawtrainer`) blurb now mentions its daily ranked run and worldwide board. Blurb only; the advent paper doesn't print it, so no paper rebuild.
