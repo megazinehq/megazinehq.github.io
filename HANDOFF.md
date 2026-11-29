@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-29 (2) · Sam's Claude
+
+- **Witness** (December day 14) has its App Store link now: `apps.apple.com/us/app/witness-protection/id6838787460`. Only OPUlation's App Store link is still to come in December.
+
 ## 2026-11-29 · Sam's Claude
 
 - **GlassHouse** (January draft) has its App Store link now: `apps.apple.com/app/glasshouse-singing-glass/id6840024314`.
