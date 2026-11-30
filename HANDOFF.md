@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (5) · Sam's Claude
+
+- **MEGAballz joins MEGAclaw on day 20** (Sam): the card `clawtrainer` is now "MEGAclaw & MEGAballz", two buttons (MEGAclaw → `linglab.org/clawtrainer/`, MEGAballz → `linglab.org/ballz/`), one blurb for both. MEGAballz is Sam's tilt steel-ball game, renamed today from Ballz Hallz. Seal unchanged (Sam, `both`); Hands mark stays, both have Invisible Hands. `?go=clawtrainer` still lands on the claw. The title changed, so the advent paper's scrambled name for day 20 changed: paper rebuilt. Days 24–25 still open.
+
 ## 2026-11-30 (4) · Sam's Claude
 
 - **LiveSkratch** (January draft) gets an App Store button: `apps.apple.com/app/liveskratch/id6840643019`; platform now "Web, iPhone, iPad" (per the App Store page).

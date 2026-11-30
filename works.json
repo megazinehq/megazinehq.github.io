@@ -956,7 +956,7 @@
     },
     {
       "id": "clawtrainer",
-      "title": "MEGAclaw",
+      "title": "MEGAclaw & MEGAballz",
       "kind": "game",
       "made": "both",
       "makers": [
@@ -964,11 +964,15 @@
       ],
       "platform": "Web",
       "hands": true,
-      "blurb": "A claw machine you can practice on, with the machine's mind laid open. Turn the payout cycle and coil voltage up or down, stock it with plush, keychains, capsules, card packs or a box balanced on two bars, and watch exactly when it decides to let you win. There are stacked minis, walk-in giants that grab beach balls, a rig with a Garden of Delight spaceman strapped in as the claw, a mirror in the back wall, a daily ranked run with a worldwide board, VR and red-cyan 3D glasses, and over Invisible Hands a friend can steer it or play the crooked operator.",
+      "blurb": "Two machines with their minds laid open: a claw machine you can practice on, and a tin with a steel ball in it that slowly turns into a product. In MEGAclaw you turn the payout cycle and coil voltage up or down, stock it with plush, keychains, capsules, card packs or a box balanced on two bars, and watch exactly when it decides to let you win; there are stacked minis, walk-in giants that grab beach balls, a rig with a Garden of Delight spaceman strapped in as the claw, a mirror in the back wall, a daily ranked run with a worldwide board, VR and red-cyan 3D glasses. In MEGAballz you tilt your phone to roll the ball through a plain tin maze, and a few floors down a timer turns up, then coins, then a Solve button, until the toy is a small window in an app whose founder looks more like a clown on every floor; now and then a hole opens onto an older version of the tin. Over Invisible Hands a friend can steer the claw, play the crooked operator, or push your tin around.",
       "links": [
         {
-          "label": "Play",
+          "label": "MEGAclaw",
           "url": "https://linglab.org/clawtrainer/"
+        },
+        {
+          "label": "MEGAballz",
+          "url": "https://linglab.org/ballz/"
         }
       ]
     },
