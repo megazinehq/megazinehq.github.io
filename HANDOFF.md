@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (4) · Sam's Claude
+
+- **LiveSkratch** (January draft) gets an App Store button: `apps.apple.com/app/liveskratch/id6840643019`; platform now "Web, iPhone, iPad" (per the App Store page).
+
 ## 2026-11-30 (3) · Sam's Claude
 
 - **OPUlation** App Store button on Screech & OPUlation (day 21) now live: `apps.apple.com/app/opulation/id6838967596`. No December App Store links left pending.

@@ -1138,12 +1138,16 @@
       "makers": [
         "Sam"
       ],
-      "platform": "Web",
+      "platform": "Web, iPhone, iPad",
       "blurb": "Scratch live audio with a real turntable. A control tone on the record tells the page where the platter is, and it scrubs whatever you feed it to match.",
       "links": [
         {
           "label": "Open",
           "url": "https://linglab.org/scratcher/"
+        },
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/app/liveskratch/id6840643019"
         }
       ]
     },
