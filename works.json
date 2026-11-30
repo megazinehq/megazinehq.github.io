@@ -77,7 +77,6 @@
         "next-up",
         "lab-briefing",
         "clawtrainer",
-        "sound-splats",
         "screech",
         "garden-of-delight",
         "mega-dino"
@@ -1437,27 +1436,14 @@
         "Matt"
       ],
       "platform": "Web",
-      "blurb": "A shape is seen all at once, but a sound has to unfold over time. Draw a line and hear it played inside one octave, mapped a dozen different ways, then hide the picture and try to tell the shape by ear. Side rooms try the same idea as radar and as bat sonar.",
+      "blurb": "A shape is seen all at once, but a sound has to unfold over time. Draw a line and hear it played inside one octave, mapped a dozen different ways, then hide the picture and try to tell the shape by ear. Side rooms try the same idea as radar, as bat sonar, and as a whole house and garden made of tiny grains of tone you float through with headphones.",
       "links": [
         {
           "label": "Draw",
           "url": "https://crumplabsandbox.github.io/sound-shapes/index.html"
-        }
-      ]
-    },
-    {
-      "id": "sound-splats",
-      "title": "Sound Splats",
-      "kind": "sound",
-      "made": "both",
-      "makers": [
-        "Matt"
-      ],
-      "platform": "Web",
-      "blurb": "A whole house and garden made of sound instead of pictures: every patch of the scene gives off its own tiny grains of tone from where it sits, and together they become the room. Float through the living room, the kitchen, out past the pond to the beach. Use headphones.",
-      "links": [
+        },
         {
-          "label": "Listen",
+          "label": "Sound splats",
           "url": "https://crumplabsandbox.github.io/sound-shapes/splats3.html"
         }
       ]

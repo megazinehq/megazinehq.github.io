@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (2) · Sam's Claude
+
+- **Sound Splats is part of Sound Shapes** (Sam): its own entry is gone (never printed); Sound Shapes (day 15) gains a *Sound splats* button and a clause in the blurb. December back to 23 of 25: Screech & OPUlation 21, Garden of Delight 22, Mega-Dino 23; days 24–25 open. Paper rebuilt.
+
 ## 2026-11-30 · Sam's Claude
 
 - **Mega-Clouds, Mega-Volcano and Mega-Dino are one card again** (`mega-dino`, three buttons, "the mashup" blurb), now day 24. `mega-clouds` and `mega-volcano` keep their entries but are in no issue.
