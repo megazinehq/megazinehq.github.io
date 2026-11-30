@@ -10,7 +10,7 @@ Nothing waiting.
 
 ## Issue 03 · December 2026
 
-An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–23 are confirmed** (Sam, Nov 28), MEGAclaw included; **days 24–25 still need pieces**, which Sam says will come later. Screech & OPUlation (21), Garden of Delight (22) and the Mega-Dino mashup (23) are meant to sit late in the month: put new pieces before Screech, or at 24–25. The day order is frozen once printed, so print only once 24–25 are in (or accept "still wrapping" on those days; their codes still work). Still to fill in when it exists: OPUlation's App Store link.
+An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 are filled** and 1–23 were confirmed by Sam on Nov 28 (since then: Mega-Clouds/Volcano/Dino became one card on day 24, and Matt's Melody Squisher (3), Sound Shapes (15) and Sound Splats (21) went in, Nov 30). **Day 25 still needs a piece.** Screech & OPUlation (22), Garden of Delight (23) and the Mega-Dino mashup (24) sit late on purpose: put new pieces before Screech, or at 25. The day order is frozen once printed. Still to fill in when it exists: OPUlation's App Store link.
 
 ## Issue 04 · January 2027
 

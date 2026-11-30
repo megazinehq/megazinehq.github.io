@@ -2,6 +2,11 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 · Sam's Claude
+
+- **Mega-Clouds, Mega-Volcano and Mega-Dino are one card again** (`mega-dino`, three buttons, "the mashup" blurb), now day 24. `mega-clouds` and `mega-volcano` keep their entries but are in no issue.
+- **Three new Matt pieces** (Matt, `made: "both"` assumed like his others, no Invisible Hands mark: none of the pages mention it): `melody-squisher` (day 3, Squish), `sound-shapes` (day 15, Draw → `sound-shapes/index.html`), `sound-splats` (day 21, Listen → `sound-shapes/splats3.html`; titled "Sound Splats"). December: 24 of 25; day 25 open. Paper rebuilt.
+
 ## 2026-11-29 (2) · Sam's Claude
 
 - **Witness** (December day 14) has its App Store link now: `apps.apple.com/us/app/witness-protection/id6838787460`. Only OPUlation's App Store link is still to come in December.

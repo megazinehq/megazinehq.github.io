@@ -59,7 +59,7 @@
       "works": [
         "fingergun-captcha",
         "splatterhouse",
-        "mega-clouds",
+        "melody-squisher",
         "shred-hole",
         "pencil",
         "subtext",
@@ -71,12 +71,13 @@
         "flyharp",
         "mushroom-walk",
         "witness",
-        "mega-volcano",
+        "sound-shapes",
         "gabor-grove",
         "mining-the-natural-world",
         "next-up",
         "lab-briefing",
         "clawtrainer",
+        "sound-splats",
         "screech",
         "garden-of-delight",
         "mega-dino"
@@ -1394,11 +1395,70 @@
       ],
       "platform": "Web",
       "hands": true,
-      "blurb": "The mashup. A dinosaur simulator of herds, families and hunters walking through 180 million years, from the first dinosaurs to the asteroid, now with Mega-Volcano and Mega-Clouds from earlier this month layered in, so they walk past erupting islands under moving skies. Click an animal to make it call, or shuffle all three into a screensaver.",
+      "blurb": "The mashup: three simulators that layer into each other. Mega-Dino walks herds, families and hunters through 180 million years, from the first dinosaurs to the asteroid; Mega-Volcano raises islands from the sea floor, erupts, erodes and sinks them into atolls; Mega-Clouds has over a hundred animated skies. Stack all three so dinosaurs pass erupting islands under moving weather, click an animal to make it call, or shuffle them into a screensaver.",
       "links": [
         {
           "label": "Mega-Dino",
           "url": "https://crumplabsandbox.github.io/mega-dino/"
+        },
+        {
+          "label": "Mega-Volcano",
+          "url": "https://crumplabsandbox.github.io/mega-volcano/"
+        },
+        {
+          "label": "Mega-Clouds",
+          "url": "https://crumplabsandbox.github.io/Mega-Clouds/"
+        }
+      ]
+    },
+    {
+      "id": "melody-squisher",
+      "title": "Melody Squisher",
+      "kind": "toy",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Web",
+      "blurb": "Pick a tune you know, then shrink or stretch the octave it lives in and hear what happens. Every step keeps its count, so the melody stays itself while squashing flat or ballooning past a doubling, and you can squish the overtones along with it. Load your own MIDI file, or play the keys.",
+      "links": [
+        {
+          "label": "Squish",
+          "url": "https://crumplabsandbox.github.io/melody-squisher/"
+        }
+      ]
+    },
+    {
+      "id": "sound-shapes",
+      "title": "Sound Shapes",
+      "kind": "sound",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Web",
+      "blurb": "A shape is seen all at once, but a sound has to unfold over time. Draw a line and hear it played inside one octave, mapped a dozen different ways, then hide the picture and try to tell the shape by ear. Side rooms try the same idea as radar and as bat sonar.",
+      "links": [
+        {
+          "label": "Draw",
+          "url": "https://crumplabsandbox.github.io/sound-shapes/index.html"
+        }
+      ]
+    },
+    {
+      "id": "sound-splats",
+      "title": "Sound Splats",
+      "kind": "sound",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Web",
+      "blurb": "A whole house and garden made of sound instead of pictures: every patch of the scene gives off its own tiny grains of tone from where it sits, and together they become the room. Float through the living room, the kitchen, out past the pond to the beach. Use headphones.",
+      "links": [
+        {
+          "label": "Listen",
+          "url": "https://crumplabsandbox.github.io/sound-shapes/splats3.html"
         }
       ]
     },
