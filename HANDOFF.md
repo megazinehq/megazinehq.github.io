@@ -2,6 +2,11 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-01 (2) · Sam's Claude
+
+- **Mushroom Walk bundled into Mushroom Substrate** (day 11): a *Mushroom Walk* button and a clause in the blurb; `mushroom-walk` keeps its entry but is in no issue.
+- **Research Masher** (`research-masher`, Matt, `made: "both"` assumed, art, Enter the masher) takes Mushroom Walk's old day, 14. No Invisible Hands in it. December still 24 of 25. Paper rebuilt.
+
 ## 2026-12-01 · Sam's Claude
 
 - **City Extruder bundled with Matt's Mundane Archetypes** (Sam): same id `city-extruder`, day 5, now titled "City Extruder & Mundane Archetypes", two buttons, blurb covers both (the Invisible Hands mark is for City Extruder; Mundane Archetypes has none). The rename changes day 5's scrambled title on the paper; if the December sheet was already printed, the printed day-5 code still opens this card. Paper rebuilt.

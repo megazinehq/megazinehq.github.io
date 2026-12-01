@@ -70,7 +70,7 @@
         "mushroom-substrate",
         "gain-control",
         "flyharp",
-        "mushroom-walk",
+        "research-masher",
         "witness",
         "sound-shapes",
         "gabor-grove",
@@ -1326,7 +1326,7 @@
         "Matt"
       ],
       "platform": "Web",
-      "blurb": "Simulators of how fungi grow, from one thread to a forest floor, and it is jam-packed. Up to a hundred kinds of mushroom load into them, and synthesizers and other instruments are built on the same models. Mushroom World puts every instrument in one, with two voices, composers and three world dials for growth, wetness and warmth; Listen grows a network and plays the forces inside it back as sound.",
+      "blurb": "Simulators of how fungi grow, from one thread to a forest floor, and it is jam-packed. Up to a hundred kinds of mushroom load into them, and synthesizers and other instruments are built on the same models. Mushroom World puts every instrument in one, with two voices, composers and three world dials for growth, wetness and warmth; Listen grows a network and plays the forces inside it back as sound; and Mushroom Walk is an endless world where every mushroom is an instrument you hear from where it stands, so the music changes as you wander.",
       "links": [
         {
           "label": "Visit",
@@ -1339,6 +1339,10 @@
         {
           "label": "Listen",
           "url": "https://crumplabsandbox.github.io/mushroom-substrate/listen.html"
+        },
+        {
+          "label": "Mushroom Walk",
+          "url": "https://crumplabsandbox.github.io/mushroom-substrate/plugins/walk/"
         }
       ]
     },
@@ -1356,6 +1360,23 @@
         {
           "label": "Walk",
           "url": "https://crumplabsandbox.github.io/mushroom-substrate/plugins/walk/"
+        }
+      ]
+    },
+    {
+      "id": "research-masher",
+      "title": "Research Masher",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Web",
+      "blurb": "A batch of unrelated topics, each dug into by its own research agent, mashed into a single breathing creature you can fly through. Every topic becomes a limb whose shape, motion, colour and sound come from what was found; findings hang off it on stalks, and glowing bridges and hybrid pods mark where topics collide. Fly with WASD, click anything that glows, or press T for a tour.",
+      "links": [
+        {
+          "label": "Enter the masher",
+          "url": "https://crumplabsandbox.github.io/research-masher/"
         }
       ]
     },
