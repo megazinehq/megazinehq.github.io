@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (14) · Sam's Claude
+
+- **Rightmare moved to December 7** (Sam). Pencil through next-up each moved down one (Pencil 8 … next-up 19); day 20 on unchanged. Paper rebuilt. Jan's cover songs aren't in the Rightmare repo yet; credit him there (song picker, footer, README) when they land.
+
 ## 2026-11-30 (13) · Sam's Claude
 
 - **Rightmare** (day 19) now credits **Jan** too (`makers: ["Sam", "Jan"]`): Jan made butchered cover songs the bust sings along to; blurb says so without naming the songs. `made` stays `"both"`.
