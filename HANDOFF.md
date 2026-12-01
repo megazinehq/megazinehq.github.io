@@ -4,6 +4,10 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-11-30 (5) · Sam's Claude
 
+- **City Extruder** (`city-extruder`), Matt's endless ink city, added as December day 21 (before Screech): Matt, `made: "both"` (assumed like his others), art, Watch. Screech & OPUlation 22, Garden of Delight 23, Mega-Dino 24. December: 24 of 25; day 25 open. Paper rebuilt.
+
+## 2026-11-30 (5) · Sam's Claude
+
 - **MEGAballz joins MEGAclaw on day 20** (Sam): the card `clawtrainer` is now "MEGAclaw & MEGAballz", two buttons (MEGAclaw → `linglab.org/clawtrainer/`, MEGAballz → `linglab.org/ballz/`), one blurb for both. MEGAballz is Sam's tilt steel-ball game, renamed today from Ballz Hallz. Seal unchanged (Sam, `both`); Hands mark stays, both have Invisible Hands. `?go=clawtrainer` still lands on the claw. The title changed, so the advent paper's scrambled name for day 20 changed: paper rebuilt. Days 24–25 still open.
 
 ## 2026-11-30 (4) · Sam's Claude

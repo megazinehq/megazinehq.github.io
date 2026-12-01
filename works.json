@@ -77,6 +77,7 @@
         "next-up",
         "lab-briefing",
         "clawtrainer",
+        "city-extruder",
         "screech",
         "garden-of-delight",
         "mega-dino"
@@ -1414,6 +1415,23 @@
         {
           "label": "Mega-Clouds",
           "url": "https://crumplabsandbox.github.io/Mega-Clouds/"
+        }
+      ]
+    },
+    {
+      "id": "city-extruder",
+      "title": "City Extruder",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Web",
+      "blurb": "An endless city drawn in ink on old paper, where buildings rise, sink and now and then turn into something else. It never repeats: press N for a new city, space to pause, brackets to speed it up or slow it down, F for fullscreen.",
+      "links": [
+        {
+          "label": "Watch",
+          "url": "https://crumplabsandbox.github.io/city-extruder/"
         }
       ]
     },
