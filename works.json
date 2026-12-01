@@ -1127,7 +1127,7 @@
         "Sam"
       ],
       "platform": "Web",
-      "blurb": "A synthesizer played by the fly's visual system. Point your webcam at the world, or pick a built-in scene, and the signal ripples through a model of the fruit fly's eye and brain, with each cell that fires turned into a note.",
+      "blurb": "A synthesizer played by the fly's visual system. Point your webcam at the world, or pick a built-in scene, and the signal ripples through the full wiring diagram of the fruit fly's brain, every neuron and synapse mapped from real fly tissue, with each cell that fires turned into a note.",
       "links": [
         {
           "label": "Play",

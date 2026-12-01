@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (12) · Sam's Claude
+
+- **FlyHarp** blurb (day 12) now says the signal runs through the full fruit-fly connectome (Sam).
+
 ## 2026-11-30 (11) · Sam's Claude
 
 - **Shred Hole** blurb (day 6) now says the air is a real wind-tunnel physics model and the debris lands on a pile in Matt's World Builder (the *See the pile* button).
