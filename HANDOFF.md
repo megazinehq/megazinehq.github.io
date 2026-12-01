@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (13) · Sam's Claude
+
+- **Rightmare** (day 19) now credits **Jan** too (`makers: ["Sam", "Jan"]`): Jan made butchered cover songs the bust sings along to; blurb says so without naming the songs. `made` stays `"both"`.
+
 ## 2026-11-30 (12) · Sam's Claude
 
 - **FlyHarp** blurb (day 12) now says the signal runs through the full fruit-fly connectome (Sam).
