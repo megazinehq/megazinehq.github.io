@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (7) · Sam's Claude
+
+- **Rightmare** now really has Invisible Hands (added to `samuelling/rightmare`: Workshop dials, head turn, yawn/grin/blink/stare; outputs mouth, grin, speaking, eyes), so its card gets `hands: true` and a blurb sentence about it.
+
 ## 2026-11-30 (6) · Sam's Claude
 
 - **The Briefing & Metamers moved to the February draft** (Sam); **Rightmare** (`rightmare`, Sam, `made: "both"` assumed, toy, Make him talk → `linglab.org/rightmare/`) takes its December day, 19. The blurb opens "A nightmare deepfake" (Sam's words) and calls the default voice "an old home-computer speech synthesizer" rather than naming it. Paper rebuilt.
