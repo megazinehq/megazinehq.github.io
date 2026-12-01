@@ -802,7 +802,7 @@
         "Matt"
       ],
       "platform": "Web",
-      "blurb": "Drop things down a tall 3D tunnel and watch a chopper fan shred them. You can type in an object and Claude builds it for you, then it goes in with the rest. The debris falls through a portal at the bottom.",
+      "blurb": "Drop things down a tall 3D tunnel and watch a chopper fan shred them. The air is a real wind-tunnel physics model, so every scrap tumbles and flutters the way it would in moving air. You can type in an object and Claude builds it for you, then it goes in with the rest. The debris falls through a portal at the bottom and lands on a growing pile in Matt's World Builder, where you can go and see it.",
       "links": [
         {
           "label": "Play",

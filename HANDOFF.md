@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (11) · Sam's Claude
+
+- **Shred Hole** blurb (day 6) now says the air is a real wind-tunnel physics model and the debris lands on a pile in Matt's World Builder (the *See the pile* button).
+
 ## 2026-11-30 (10) · Sam's Claude
 
 - **December reordered at the top** (Sam): MEGA·CV day 3, Invisible Hands day 4, City Extruder day 5; Shred Hole 6, Pencil 7, subtext 8, Frisky 9; day 10 on unchanged. Paper rebuilt.
