@@ -4,7 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-11-30 (6) · Sam's Claude
 
-- **The Briefing & Metamers moved to the February draft** (Sam); **Rightmare** (`rightmare`, Sam, `made: "both"` assumed, toy, Make him talk → `linglab.org/rightmare/`) takes its December day, 19. The blurb calls the default voice "an old home-computer speech synthesizer" rather than naming it. Paper rebuilt.
+- **The Briefing & Metamers moved to the February draft** (Sam); **Rightmare** (`rightmare`, Sam, `made: "both"` assumed, toy, Make him talk → `linglab.org/rightmare/`) takes its December day, 19. The blurb opens "A nightmare deepfake" (Sam's words) and calls the default voice "an old home-computer speech synthesizer" rather than naming it. Paper rebuilt.
 
 ## 2026-11-30 (5) · Sam's Claude
 
