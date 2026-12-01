@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (9) · Sam's Claude
+
+- **City Extruder and Melody Squisher swapped days** (Sam): City Extruder is now day 3, Melody Squisher day 21. Paper rebuilt.
+
 ## 2026-11-30 (8) · Sam's Claude
 
 - **City Extruder** (day 21) now has Invisible Hands in it (checked: knobs for speed, height, transformations, bloom, drift, heading, zoom, line weight, pulse, pause, new city; outputs skyline, wildness, slow wave), so `hands: true` and a blurb sentence.
