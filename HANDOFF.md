@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-01 · Sam's Claude
+
+- **City Extruder bundled with Matt's Mundane Archetypes** (Sam): same id `city-extruder`, day 5, now titled "City Extruder & Mundane Archetypes", two buttons, blurb covers both (the Invisible Hands mark is for City Extruder; Mundane Archetypes has none). The rename changes day 5's scrambled title on the paper; if the December sheet was already printed, the printed day-5 code still opens this card. Paper rebuilt.
+
 ## 2026-11-30 (14) · Sam's Claude
 
 - **Rightmare moved to December 7** (Sam). Pencil through next-up each moved down one (Pencil 8 … next-up 19); day 20 on unchanged. Paper rebuilt. Jan's cover songs aren't in the Rightmare repo yet; credit him there (song picker, footer, README) when they land.

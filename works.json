@@ -1440,18 +1440,22 @@
     },
     {
       "id": "city-extruder",
-      "title": "City Extruder",
+      "title": "City Extruder & Mundane Archetypes",
       "kind": "art",
       "made": "both",
       "makers": [
         "Matt"
       ],
       "platform": "Web",
-      "blurb": "An endless city drawn in ink on old paper, where buildings rise, sink and now and then turn into something else. It never repeats: press N for a new city, space to pause, brackets to speed it up or slow it down, F for fullscreen. Over Invisible Hands another app can push the skyline up, set off a bloom of transformations, steer the drift and zoom, or pulse the ink, and the city sends back its skyline and wildness for others to play with.",
+      "blurb": "Two ways into an invented city, both drawn in ink on old paper. City Extruder is an endless skyline where buildings rise, sink and now and then turn into something else; it never repeats, and over Invisible Hands another app can push the skyline up, set off a bloom of transformations, steer the drift or pulse the ink. Mundane Archetypes is a graphic novel of about a thousand panels that sorts ordinary rites the way a naturalist sorts beetles: the alarm, the pat of the pockets at the door, the lean over the platform edge, twelve Orders and seventy-two Archetypes, each observed in fourteen lives. Read it by rite, by one of its twenty-four invented New Yorkers, or by the clock from four in the morning around to four in the morning.",
       "links": [
         {
-          "label": "Watch",
+          "label": "City Extruder",
           "url": "https://crumplabsandbox.github.io/city-extruder/"
+        },
+        {
+          "label": "Mundane Archetypes",
+          "url": "https://crumplabsandbox.github.io/mundane-archetypes/"
         }
       ],
       "hands": true
