@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (10) · Sam's Claude
+
+- **December reordered at the top** (Sam): MEGA·CV day 3, Invisible Hands day 4, City Extruder day 5; Shred Hole 6, Pencil 7, subtext 8, Frisky 9; day 10 on unchanged. Paper rebuilt.
+
 ## 2026-11-30 (9) · Sam's Claude
 
 - **City Extruder and Melody Squisher swapped days** (Sam): City Extruder is now day 3, Melody Squisher day 21. Paper rebuilt.
