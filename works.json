@@ -1446,13 +1446,14 @@
         "Matt"
       ],
       "platform": "Web",
-      "blurb": "An endless city drawn in ink on old paper, where buildings rise, sink and now and then turn into something else. It never repeats: press N for a new city, space to pause, brackets to speed it up or slow it down, F for fullscreen.",
+      "blurb": "An endless city drawn in ink on old paper, where buildings rise, sink and now and then turn into something else. It never repeats: press N for a new city, space to pause, brackets to speed it up or slow it down, F for fullscreen. Over Invisible Hands another app can push the skyline up, set off a bloom of transformations, steer the drift and zoom, or pulse the ink, and the city sends back its skyline and wildness for others to play with.",
       "links": [
         {
           "label": "Watch",
           "url": "https://crumplabsandbox.github.io/city-extruder/"
         }
-      ]
+      ],
+      "hands": true
     },
     {
       "id": "melody-squisher",

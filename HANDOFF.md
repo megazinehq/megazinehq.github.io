@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (8) · Sam's Claude
+
+- **City Extruder** (day 21) now has Invisible Hands in it (checked: knobs for speed, height, transformations, bloom, drift, heading, zoom, line weight, pulse, pause, new city; outputs skyline, wildness, slow wave), so `hands: true` and a blurb sentence.
+
 ## 2026-11-30 (7) · Sam's Claude
 
 - **Rightmare** now really has Invisible Hands (added to `samuelling/rightmare`: Workshop dials, head turn, yawn/grin/blink/stare; outputs mouth, grin, speaking, eyes), so its card gets `hands: true` and a blurb sentence about it.
