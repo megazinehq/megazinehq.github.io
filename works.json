@@ -75,7 +75,7 @@
         "gabor-grove",
         "mining-the-natural-world",
         "next-up",
-        "lab-briefing",
+        "rightmare",
         "clawtrainer",
         "city-extruder",
         "screech",
@@ -108,7 +108,8 @@
       "works": [
         "animal-sanctuary",
         "scultera",
-        "verascope"
+        "verascope",
+        "lab-briefing"
       ]
     }
   ],
@@ -934,6 +935,23 @@
         {
           "label": "Press the Metamers button",
           "url": "https://linglab.org/largelingmodel/"
+        }
+      ]
+    },
+    {
+      "id": "rightmare",
+      "title": "Rightmare",
+      "kind": "toy",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "Type a line and a sculpted bust of Sam says it, with a mouth that opens further than it should. The head comes from the sculpts in Scultera, all four takes, worst to least bad; the mouth shapes are his real yawn and grin pushed past where his face stopped, and one dial sets how possessed he gets. The voice is an old home-computer speech synthesizer by default; none of them is his.",
+      "links": [
+        {
+          "label": "Make him talk",
+          "url": "https://linglab.org/rightmare/"
         }
       ]
     },

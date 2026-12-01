@@ -18,7 +18,7 @@ In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, Ac
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Scultera, Verascope. (Metamers went into December, bundled with The Briefing.) Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Scultera, Verascope, The Briefing & Metamers (moved from December, Nov 30). Nothing else waiting.
 
 ## Unassigned
 

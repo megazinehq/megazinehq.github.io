@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-11-30 (6) · Sam's Claude
+
+- **The Briefing & Metamers moved to the February draft** (Sam); **Rightmare** (`rightmare`, Sam, `made: "both"` assumed, toy, Make him talk → `linglab.org/rightmare/`) takes its December day, 19. The blurb calls the default voice "an old home-computer speech synthesizer" rather than naming it. Paper rebuilt.
+
 ## 2026-11-30 (5) · Sam's Claude
 
 - **City Extruder** (`city-extruder`), Matt's endless ink city, added as December day 21 (before Screech): Matt, `made: "both"` (assumed like his others), art, Watch. Screech & OPUlation 22, Garden of Delight 23, Mega-Dino 24. December: 24 of 25; day 25 open. Paper rebuilt.
