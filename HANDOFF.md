@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-02 · Sam's Claude
+
+- **The Mutt** (`the-mutt`) added to the January draft: Sam, `made: "both"` (assumed, as with his other Claude-built pieces), music, Breed a song → `linglab.org/the-mutt/`. No Invisible Hands in it.
+
 ## 2026-12-01 (2) · Sam's Claude
 
 - **Mushroom Walk bundled into Mushroom Substrate** (day 11): a *Mushroom Walk* button and a clause in the blurb; `mushroom-walk` keeps its entry but is in no issue.

@@ -96,7 +96,8 @@
         "morders-of-magnitude",
         "braidy",
         "glasshouse",
-        "retrosynths"
+        "retrosynths",
+        "the-mutt"
       ]
     },
     {
@@ -252,6 +253,23 @@
         {
           "label": "App Store",
           "url": "https://apps.apple.com/app/glasshouse-singing-glass/id6840024314"
+        }
+      ]
+    },
+    {
+      "id": "the-mutt",
+      "title": "The Mutt",
+      "kind": "music",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "A pin matrix for breeding genres. Pick two to eight of 185 styles, patch them into the layers of a song, and one seed writes the whole thing from rules: form, chords, drums, bass, comping, lead. Nothing is a stored loop; each style is about 150 rule settings, so you can take the rhythm from one and the notes from another, then move the pins while it plays and hear the song change bar by bar.",
+      "links": [
+        {
+          "label": "Breed a song",
+          "url": "https://linglab.org/the-mutt/"
         }
       ]
     },
