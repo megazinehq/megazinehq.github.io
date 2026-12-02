@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-02 (2) · Sam's Claude
+
+- **(M)orders of Magnitude and Braidy moved from the January draft to February** (Sam). January: LiveSkratch, Acoustic, GlassHouse, RetroSynths, The Mutt. February: Animal Sanctuary, Scultera, Verascope, The Briefing & Metamers, (M)orders of Magnitude, Braidy.
+
 ## 2026-12-02 · Sam's Claude
 
 - **The Mutt** (`the-mutt`) added to the January draft: Sam, `made: "both"` (assumed, as with his other Claude-built pieces), music, Breed a song → `linglab.org/the-mutt/`. No Invisible Hands in it.

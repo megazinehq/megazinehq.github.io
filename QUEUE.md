@@ -14,11 +14,11 @@ An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 ar
 
 ## Issue 04 · January 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, Acoustic (moved from December), (M)orders of Magnitude, Braidy (App Store link to come), GlassHouse (App Store link in), RetroSynths (moved back from December, Nov 27), The Mutt. Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, Acoustic (moved from December), GlassHouse (App Store link in), RetroSynths (moved back from December, Nov 27), The Mutt. Nothing else waiting.
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Scultera, Verascope, The Briefing & Metamers (moved from December, Nov 30). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Scultera, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2). Nothing else waiting.
 
 ## Unassigned
 

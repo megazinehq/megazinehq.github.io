@@ -93,8 +93,6 @@
       "works": [
         "liveskratch",
         "acoustic",
-        "morders-of-magnitude",
-        "braidy",
         "glasshouse",
         "retrosynths",
         "the-mutt"
@@ -110,7 +108,9 @@
         "animal-sanctuary",
         "scultera",
         "verascope",
-        "lab-briefing"
+        "lab-briefing",
+        "morders-of-magnitude",
+        "braidy"
       ]
     }
   ],
