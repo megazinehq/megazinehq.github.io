@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-04 · Sam's Claude
+
+- **Screech & OPUlation moved from December to the February draft** (Sam); **Skreen** (`skreen`, Sam, `made: "both"` assumed, tool, `hands: true`, Scratch → `linglab.org/skreen/`) takes its December day, 22. December was printed with Screech's scrambled name on day 22; the printed day-22 code now opens Skreen. Paper rebuilt.
+
 ## 2026-12-02 (2) · Sam's Claude
 
 - **(M)orders of Magnitude and Braidy moved from the January draft to February** (Sam). January: LiveSkratch, Acoustic, GlassHouse, RetroSynths, The Mutt. February: Animal Sanctuary, Scultera, Verascope, The Briefing & Metamers, (M)orders of Magnitude, Braidy.

@@ -78,7 +78,7 @@
         "next-up",
         "clawtrainer",
         "melody-squisher",
-        "screech",
+        "skreen",
         "garden-of-delight",
         "mega-dino"
       ],
@@ -110,7 +110,8 @@
         "verascope",
         "lab-briefing",
         "morders-of-magnitude",
-        "braidy"
+        "braidy",
+        "screech"
       ]
     }
   ],
@@ -1066,6 +1067,24 @@
         {
           "label": "OPUlation · App Store",
           "url": "https://apps.apple.com/app/opulation/id6838967596"
+        }
+      ]
+    },
+    {
+      "id": "skreen",
+      "title": "Skreen",
+      "kind": "tool",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web (Chrome)",
+      "hands": true,
+      "blurb": "Scratch video like a record: grab the platter and the picture follows it, sound and all. Scratch a built-in demo, any browser tab, a video file or your camera, with the mouse or with a real turntable or scratch controller through an audio interface, and add a beat to scratch over. Over Invisible Hands your scratch can move other apps' controls, and other apps can scratch it.",
+      "links": [
+        {
+          "label": "Scratch",
+          "url": "https://linglab.org/skreen/"
         }
       ]
     },
