@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-04 (2) · Sam's Claude
+
+- **Scultera dropped from the February draft** (Sam). Its entry stays in `works.json`, in no issue (Rightmare's blurb still refers to it by name; its "Why is this happening?" link goes there).
+
 ## 2026-12-04 · Sam's Claude
 
 - **Screech & OPUlation moved from December to the February draft** (Sam); **Skreen** (`skreen`, Sam, `made: "both"` assumed, tool, `hands: true`, Scratch → `linglab.org/skreen/`) takes its December day, 22. December was printed with Screech's scrambled name on day 22; the printed day-22 code now opens Skreen. Paper rebuilt.
