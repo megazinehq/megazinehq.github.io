@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-05 · Sam's Claude
+
+- **Cozyspy joins Frisky on day 10** (Sam): the card `musicbox` is now "Frisky & Cozyspy", two buttons (Frisky → `linglab.org/musicbox/`, Cozyspy → `linglab.org/cozyspy/`), one blurb for both, makers **Sam and Maya** (Sam's call; `made` stays `both`: Maya's watercolors by hand, the pages painted in the browser by Claude). Cozyspy is a wordless book of windows from Maya's paintings; it is its own site and also lies on a table by the hearth inside Frisky. The Hands mark stays for Frisky only; Cozyspy has no Invisible Hands in it. `?go=musicbox` still lands on Frisky. The title changed, so the advent paper's scrambled name for day 10 changed: paper rebuilt. Day 25 still open.
+
 ## 2026-12-04 (4) · Sam's Claude
 
 - **January's logo film** (Sam): Issue 04 now has `"film"` in `works.json`, so the logo plays *megaZINE Sports presents Jamuary* (`media/jamuary-open.mp4`, 48 s, 540p, ~11 MB) whenever January is on screen; see it now at `?preview=04` (click the logo). Any issue can carry a `film`; without one the logo plays the birth film. Sam calls the issue **Jamuary** (mostly jams and music); its `theme` is still empty and the lineup isn't final, and the film names no pieces. The film is a mock gameday broadcast, satire: flags, eagles, men in suits and helmets, word slams. **Rule exception, Sam's call:** one of the slammed words is "EXCEL" (he asked for it), a product name, in the film and its ticker; nothing on the page itself names it. No paper change. CLAUDE.md, MATT.md and README.md updated.

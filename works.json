@@ -701,18 +701,23 @@
     },
     {
       "id": "musicbox",
-      "title": "Frisky",
+      "title": "Frisky & Cozyspy",
       "kind": "toy",
       "made": "both",
       "makers": [
-        "Sam"
+        "Sam",
+        "Maya"
       ],
       "platform": "Web",
-      "blurb": "A music box in a Swiss cabin, built from its physics: wind it up, turn the crank by drawing circles on the screen, or let your pet hamster run the wheel. A comb of tuned tines does the playing, and the holiday tunes are in the box. Best heard with earbuds and Spatial Audio.",
+      "blurb": "A music box in a Swiss cabin, built from its physics, and a little book of windows lying by its fire. In Frisky you wind the box up, turn the crank by drawing circles on the screen, or let your pet hamster run the wheel; a comb of tuned tines does the playing, and the holiday tunes are in the box. Best heard with earbuds and Spatial Audio. Cozyspy is the book on the three-legged table beside the hearth, painted from Maya's watercolors: a keyhole on the cover, then windows to peek through, some from outside looking in and some from inside looking out, in winter, spring, summer or fall. No people and no words, only snow, rain, firelight and falling leaves. Pick it up in the cabin while the box plays on, or open it on its own.",
       "links": [
         {
-          "label": "Play",
+          "label": "Frisky",
           "url": "https://linglab.org/musicbox/"
+        },
+        {
+          "label": "Cozyspy",
+          "url": "https://linglab.org/cozyspy/"
         }
       ],
       "hands": true
