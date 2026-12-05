@@ -38,6 +38,7 @@ Descriptions stay oblique about influences: no names of other people's games, fi
 - **The issue** is the current lineup. Its cards appear in a new random order on every visit, so nobody's piece is always first. The Street Team Pack is the exception: it always comes last.
 - **Monthly issues:** the site shows the issue for the current month; earlier ones stay up under **Back issues** (`megazine.org/?issue=01`). Next month's issue can be built ahead as a draft and goes live on the 1st once it has pieces and isn't marked draft. To look at it early, open `megazine.org/?preview=02` (not counted in the stats).
 - **Videos:** a video file in `media/` can play in a popup on its card (The Briefing does): ask Claude to make its button a video link.
+- **The logo plays a film:** click (or tap) the big MEGAzine title at the top and *The Birth of megaZINE* plays in the same video popup: a one-minute short about how the zine started (`media/birth-of-megazine.mp4`).
 - **Picture books:** a piece made of images (comics, say) can be a `book` on its card: a popup you page through, with a PDF to download. Ask Sam's Claude or see CLAUDE.md.
 - **Pulled for now:** a finished piece can be hidden from the site without deleting it ("pull X for now").
 - **Seals:** every piece gets a gold megaZINE seal: "MADE BY MATT" plus how it was made. It's the one rule.

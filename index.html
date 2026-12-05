@@ -77,6 +77,9 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--pink); outline-
 }
 .logo .lc { font-family: var(--body); font-weight: 600; letter-spacing: -.04em; font-size: .6em; vertical-align: .7em; margin-left: .06em; color: var(--blue); }
 .logo .ink { position: relative; z-index: 1; }
+/* The logo is a button: it plays "The Birth of megaZINE" in the video popup. */
+.logo .ink[data-video] { cursor: pointer; }
+.logo .ink[data-video]:focus-visible { outline: 3px solid var(--blue); outline-offset: 6px; }
 .logo .mis {
   position: absolute; left: 0; top: 0;
   color: var(--pink);
@@ -458,7 +461,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
       </div>
     </details>
     </div
-    ><h1 class="logo" aria-label="megaZINE"><span class="ink">MEGA<span class="lc">zine</span></span><span class="mis" aria-hidden="true">MEGA<span class="lc">zine</span></span></h1>
+    ><h1 class="logo" aria-label="megaZINE"><span class="ink" data-video="media/birth-of-megazine.mp4" data-vlabel="The Birth of megaZINE" data-vtrack="logo-film" role="button" tabindex="0" title="Play: The Birth of megaZINE">MEGA<span class="lc">zine</span></span><span class="mis" aria-hidden="true">MEGA<span class="lc">zine</span></span></h1>
 
   </div>
   <div id="stamp" class="stamp" hidden></div>
@@ -1036,6 +1039,11 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         dlg.showModal();
         v.play().catch(() => {});
         if (id) track(`/click/${id}`, `Click: ${(byId[id] || {}).title} · ${b.dataset.vlabel}`, true);
+        else if (b.dataset.vtrack) track(`/click/${b.dataset.vtrack}`, `Click: ${b.dataset.vlabel}`, true);
+      });
+      // the logo (not a real button) answers Enter and Space too
+      document.addEventListener("keydown", (e) => {
+        if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-video][role=button]")) { e.preventDefault(); e.target.click(); }
       });
     })();
 

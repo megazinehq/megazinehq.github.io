@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-04 (3) · Sam's Claude
+
+- **The logo now plays a film** (Sam): clicking the masthead title opens *The Birth of megaZINE* in the video popup (`media/birth-of-megazine.mp4`, one minute, 540p, ~14 MB, so much bigger than the usual `media/` file). The film tells the zine/website/"both" story with Matt and Sam by first name, goes 2D → 3D → 4D → ∞D, and ends on a working code for megazine.org; nothing on the page or in the film names what its look borrows from. Counted as `/click/logo-film`. No change to `works.json`, the queue or the paper. CLAUDE.md, MATT.md and README.md updated.
+
 ## 2026-12-04 (2) · Sam's Claude
 
 - **Scultera dropped from the February draft** (Sam). Its entry stays in `works.json`, in no issue (Rightmare's blurb still refers to it by name; its "Why is this happening?" link goes there).
