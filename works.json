@@ -90,6 +90,10 @@
       "date": "January 2027",
       "theme": "",
       "draft": true,
+      "film": {
+        "title": "megaZINE Sports presents Jamuary",
+        "url": "media/jamuary-open.mp4"
+      },
       "works": [
         "liveskratch",
         "acoustic",

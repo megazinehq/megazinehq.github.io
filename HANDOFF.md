@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-04 (4) · Sam's Claude
+
+- **January's logo film** (Sam): Issue 04 now has `"film"` in `works.json`, so the logo plays *megaZINE Sports presents Jamuary* (`media/jamuary-open.mp4`, 48 s, 540p, ~11 MB) whenever January is on screen; see it now at `?preview=04` (click the logo). Any issue can carry a `film`; without one the logo plays the birth film. Sam calls the issue **Jamuary** (mostly jams and music); its `theme` is still empty and the lineup isn't final, and the film names no pieces. The film is a mock gameday broadcast, satire: flags, eagles, men in suits and helmets, word slams. **Rule exception, Sam's call:** one of the slammed words is "EXCEL" (he asked for it), a product name, in the film and its ticker; nothing on the page itself names it. No paper change. CLAUDE.md, MATT.md and README.md updated.
+
 ## 2026-12-04 (3) · Sam's Claude
 
 - **The logo now plays a film** (Sam): clicking the masthead title opens *The Birth of megaZINE* in the video popup (`media/birth-of-megazine.mp4`, one minute, 540p, ~14 MB, so much bigger than the usual `media/` file). The film tells the zine/website/"both" story with Matt and Sam by first name, goes 2D → 3D → 4D → ∞D, and ends on a working code for megazine.org; nothing on the page or in the film names what its look borrows from. Counted as `/click/logo-film`. No change to `works.json`, the queue or the paper. CLAUDE.md, MATT.md and README.md updated.

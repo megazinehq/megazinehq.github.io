@@ -692,6 +692,10 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     if (copy) track(`/scan/copy-${parseInt(copy, 10)}`, `Scan: back cover${asked ? " · issue " + issue.id : ""}`, true);
     if (!peek) track(isBack ? `/issue/${issue.id}` : "/", isBack ? `Back issue ${issue.id}` : document.title, false);
 
+    // an issue can bring its own logo film ("film": {"title", "url"}); without one the logo plays the birth film
+    { const ink = document.querySelector(".logo .ink[data-video]");
+      if (ink && issue.film && issue.film.url) { ink.dataset.video = issue.film.url; if (issue.film.title) { ink.dataset.vlabel = issue.film.title; ink.title = "Play: " + issue.film.title; } ink.dataset.vtrack = "logo-film-" + issue.id; } }
+
     // the comment card shows from the December 2026 issue on
     document.getElementById("comment-card").hidden = !((issue.month || "") >= "2026-12");
     window.xmasLights && window.xmasLights(issue.decor ? issue.decor === "lights" : /-12$/.test(issue.month || ""));   // every December gets the lights unless its decor says otherwise
