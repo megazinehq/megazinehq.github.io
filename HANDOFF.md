@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-08 · Sam's Claude
 
+- **Nematone joins FlyHarp on day 13** (Sam): the card `flyharp` is now "FlyHarp & Nematone", two buttons (FlyHarp → `linglab.org/flyharp/`, Nematone → `linglab.org/nematone/`), one blurb for both, makers still Sam, `made` still `both`. Both have Invisible Hands in them, so the Hands mark stays. `?go=flyharp` still lands on FlyHarp. The title changed, so the advent paper's scrambled name for day 13 changed: paper rebuilt.
 - **Mining the Natural World swapped with subtext** (Sam wanted Mining as tomorrow's gift): Mining is now day 9, subtext day 18. Only those two days changed; on the printed sheet days 9 and 18 show each other's scrambled names, but each day's code opens the right card. Paper rebuilt.
 
 ## 2026-12-05 · Sam's Claude

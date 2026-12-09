@@ -1166,18 +1166,22 @@
     },
     {
       "id": "flyharp",
-      "title": "FlyHarp",
+      "title": "FlyHarp & Nematone",
       "kind": "music",
       "made": "both",
       "makers": [
         "Sam"
       ],
       "platform": "Web",
-      "blurb": "A synthesizer played by the fly's visual system. Point your webcam at the world, or pick a built-in scene, and the signal ripples through the full wiring diagram of the fruit fly's brain, every neuron and synapse mapped from real fly tissue, with each cell that fires turned into a note.",
+      "blurb": "Two instruments played by animals' nervous systems. In FlyHarp, point your webcam at the world, or pick a built-in scene, and the signal ripples through the full wiring diagram of the fruit fly's brain, every neuron and synapse mapped from real fly tissue, with each cell that fires turned into a note. In Nematone, simulated roundworms crawl, feed, lay eggs and flee a predatory worm that holds the food and bites, and every turn, bite and egg plays a part in the music. Watch them in a dish or in one of 29 wild homes, from rotting fruit to a snail's back, and see which lines survive the hunting and the hunger.",
       "links": [
         {
-          "label": "Play",
+          "label": "FlyHarp",
           "url": "https://linglab.org/flyharp/"
+        },
+        {
+          "label": "Nematone",
+          "url": "https://linglab.org/nematone/"
         }
       ],
       "hands": true
