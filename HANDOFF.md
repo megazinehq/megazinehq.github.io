@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-08 (3) · Sam's Claude
+
+- **Frisky & Cozyspy moved to day 11, right after Melody Squisher (10)**; Mushroom Substrate through MEGAclaw & MEGAballz each slid one later (Mushroom Substrate 12 … MEGAclaw 21). Days 1–10 and 22–24 unchanged. On already-printed sheets days 11–21 now show the scrambled name of the day before; codes open the right cards. Paper rebuilt.
+
 ## 2026-12-08 (2) · Sam's Claude
 
 - **Melody Squisher swapped with Frisky & Cozyspy** (Sam): Melody Squisher is now day 10, Frisky & Cozyspy day 21. On the printed sheet days 10 and 21 show each other's scrambled names; the codes open the right cards. Paper rebuilt.
