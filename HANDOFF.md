@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-08 (2) · Sam's Claude
+
+- **Melody Squisher swapped with Frisky & Cozyspy** (Sam): Melody Squisher is now day 10, Frisky & Cozyspy day 21. On the printed sheet days 10 and 21 show each other's scrambled names; the codes open the right cards. Paper rebuilt.
+
 ## 2026-12-08 · Sam's Claude
 
 - **GOLD ∞ into the February draft** (Sam): new work `gold-infinity` (tool, Sam, `made: "both"` (confirmed by Sam), Web + iPhone), last in Issue 05. "Try it" → `linglab.org/goldinfinity/`; the App Store button is a dashed "soon" (1.0 is waiting for Apple's review): fill in its URL once it's live. The blurb names Sam's dad, Hans Ling, as the film chemist behind the stocks, without naming the company or its films. February paper rebuilt (GOLD ∞ sits alone on page 6). Queue updated.
