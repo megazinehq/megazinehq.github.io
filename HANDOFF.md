@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-08 · Sam's Claude
+
+- **Mining the Natural World swapped with subtext** (Sam wanted Mining as tomorrow's gift): Mining is now day 9, subtext day 18. Only those two days changed; on the printed sheet days 9 and 18 show each other's scrambled names, but each day's code opens the right card. Paper rebuilt.
+
 ## 2026-12-05 · Sam's Claude
 
 - **Cozyspy joins Frisky on day 10** (Sam): the card `musicbox` is now "Frisky & Cozyspy", two buttons (Frisky → `linglab.org/musicbox/`, Cozyspy → `linglab.org/cozyspy/`), one blurb for both, makers **Sam and Maya** (Sam's call; `made` stays `both`: Maya's watercolors by hand, the pages painted in the browser by Claude). Cozyspy is a wordless book of windows from Maya's paintings; it is its own site and also lies on a table by the hearth inside Frisky. The Hands mark stays for Frisky only; Cozyspy has no Invisible Hands in it. `?go=musicbox` still lands on Frisky. The title changed, so the advent paper's scrambled name for day 10 changed: paper rebuilt. Day 25 still open.
