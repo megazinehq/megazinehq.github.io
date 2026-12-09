@@ -114,7 +114,8 @@
         "lab-briefing",
         "morders-of-magnitude",
         "braidy",
-        "screech"
+        "screech",
+        "gold-infinity"
       ]
     }
   ],
@@ -462,6 +463,28 @@
         {
           "label": "Make prints",
           "url": "https://linglab.org/verascope/"
+        }
+      ]
+    },
+    {
+      "id": "gold-infinity",
+      "title": "GOLD ∞",
+      "kind": "tool",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web, iPhone",
+      "blurb": "A film camera that runs the chemistry instead of copying the look. Light from your picture falls on billions of simulated silver grains, a colour developer works on them, and the negative is printed on simulated paper, so the grain, the glow around bright lights and the colour all come out of the physics. The films are tuned to the data sheets of everyday colour stocks that Sam's dad, Hans Ling, worked on as a film chemist, plus two built from his patents; it is dedicated to him. The website also takes your own photos, camera RAW files included.",
+      "links": [
+        {
+          "label": "Try it",
+          "url": "https://linglab.org/goldinfinity/"
+        },
+        {
+          "label": "App Store",
+          "url": null,
+          "status": "soon"
         }
       ]
     },
