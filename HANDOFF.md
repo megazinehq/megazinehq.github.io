@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-10 · Sam's Claude
+
+- **Windpipes and Crests into the January draft** (Sam: "for Jan, from Jan"): new work `windpipes-and-crests` (sound, Jan, Web), last in Issue 04, "Listen" → `janbrascamp.github.io/windpipes-and-crests/`. `made: "both"` is assumed from Jan's other pieces, not confirmed. No Invisible Hands in it. January paper rebuilt. Queue updated.
+
 ## 2026-12-08 (3) · Sam's Claude
 
 - **Frisky & Cozyspy moved to day 11, right after Melody Squisher (10)**; Mushroom Substrate through MEGAclaw & MEGAballz each slid one later (Mushroom Substrate 12 … MEGAclaw 21). Days 1–10 and 22–24 unchanged. On already-printed sheets days 11–21 now show the scrambled name of the day before; codes open the right cards. Paper rebuilt.

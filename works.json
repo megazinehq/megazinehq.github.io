@@ -99,7 +99,8 @@
         "acoustic",
         "glasshouse",
         "retrosynths",
-        "the-mutt"
+        "the-mutt",
+        "windpipes-and-crests"
       ]
     },
     {
@@ -1069,6 +1070,23 @@
         {
           "label": "Plumage Crossover",
           "url": "https://janbrascamp.github.io/plumage_dimorphism/"
+        }
+      ]
+    },
+    {
+      "id": "windpipes-and-crests",
+      "title": "Windpipes and Crests",
+      "kind": "sound",
+      "made": "both",
+      "makers": [
+        "Jan"
+      ],
+      "platform": "Web",
+      "blurb": "Hear a dinosaur's crest, worked out by first listening to cranes. Cranes loop their windpipes much like the hollow crest of Parasaurolophus, so one sound model was tuned on a sandhill crane, checked against a whooping crane, then given the crest. Real and simulated calls play side by side; wear headphones, since the dinosaur sits down around 30 to 100 Hz.",
+      "links": [
+        {
+          "label": "Listen",
+          "url": "https://janbrascamp.github.io/windpipes-and-crests/"
         }
       ]
     },

@@ -14,7 +14,7 @@ An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 ar
 
 ## Issue 04 · January 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, Acoustic (moved from December), GlassHouse (App Store link in), RetroSynths (moved back from December, Nov 27), The Mutt. Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, Acoustic (moved from December), GlassHouse (App Store link in), RetroSynths (moved back from December, Nov 27), The Mutt, Windpipes and Crests (Jan, Dec 10). Nothing else waiting.
 
 ## Issue 05 · February 2027
 
