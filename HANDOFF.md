@@ -2,6 +2,11 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-10 (2) · Sam's Claude
+
+- **Invisible Dongles into the January draft** (Sam: "by Jan and Sam"): new work `invisible-dongles` (tool, makers Jan and Sam, Web), right after Windpipes and Crests in Issue 04, "Try it" → `linglab.org/invisibledongles/` (repo `samuelling/invisibledongles`). It's a format for plugging one web app's sound engine into another; the first dongles are Jan's crest model and a GlassHouse glass harp. The site has Invisible Hands in it, so `hands: true`. `made: "both"` is assumed (built with Claude from Jan's idea and model), not confirmed. January paper rebuilt. Queue updated.
+- Witness now has Invisible Hands too (the crest's knobs), but its card has no `hands` mark yet: Sam hasn't said whether to add it.
+
 ## 2026-12-10 · Sam's Claude
 
 - **Windpipes and Crests into the January draft** (Sam: "for Jan, from Jan"): new work `windpipes-and-crests` (sound, Jan, Web), last in Issue 04, "Listen" → `janbrascamp.github.io/windpipes-and-crests/`. `made: "both"` is assumed from Jan's other pieces, not confirmed. No Invisible Hands in it. January paper rebuilt. Queue updated.

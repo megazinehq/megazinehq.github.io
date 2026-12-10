@@ -100,7 +100,8 @@
         "glasshouse",
         "retrosynths",
         "the-mutt",
-        "windpipes-and-crests"
+        "windpipes-and-crests",
+        "invisible-dongles"
       ]
     },
     {
@@ -1089,6 +1090,25 @@
           "url": "https://janbrascamp.github.io/windpipes-and-crests/"
         }
       ]
+    },
+    {
+      "id": "invisible-dongles",
+      "title": "Invisible Dongles",
+      "kind": "tool",
+      "made": "both",
+      "makers": [
+        "Jan",
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "Snap one app's sound engine into another. A dongle is one small file of code: a web page plugs it into its own audio and the sound runs through it there, never leaving the page, and Invisible Hands can turn its knobs from anywhere. The first two are a crest that turns your voice into a Parasaurolophus call, and a harp of eight simulated wine glasses you play from the keys.",
+      "links": [
+        {
+          "label": "Try it",
+          "url": "https://linglab.org/invisibledongles/"
+        }
+      ],
+      "hands": true
     },
     {
       "id": "screech",
