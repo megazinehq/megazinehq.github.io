@@ -102,7 +102,8 @@
         "retrosynths",
         "the-mutt",
         "windpipes-and-crests",
-        "invisible-dongles"
+        "invisible-dongles",
+        "endless-spa"
       ]
     },
     {
@@ -1116,6 +1117,23 @@
         }
       ],
       "hands": true
+    },
+    {
+      "id": "endless-spa",
+      "title": "Endless Spa",
+      "kind": "music",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "iPhone, iPad",
+      "blurb": "Calm music that never loops. A synthesizer plays every note, chord and wave live on the phone, so nothing is a recording. Six soundscapes are free; the full version adds 49 presets, a map to wander between them, a shaping tool and a studio editor, and it works offline with no account or tracking.",
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/endless-spa/id6824495221"
+        }
+      ]
     },
     {
       "id": "screech",
