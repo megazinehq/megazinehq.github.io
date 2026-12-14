@@ -450,7 +450,15 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     45% { opacity: .35; } 75% { opacity: 1; } 100% { transform: translate(calc(var(--dx) * -1), 40px) rotate(405deg) scale(.5); opacity: 0; } }
 }
 .clip.grand h3 { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
-@media (min-width: 760px) { .clip.grand .blurb { columns: 2 20rem; column-gap: 36px; } }
+@media (min-width: 760px) { .clip.grand > .blurb:not(.intro) { columns: 2 20rem; column-gap: 36px; } }
+/* a card in parts: one panel per piece, side by side, each with its own icon, text and links; the card's own links sit under them all */
+.parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
+.part { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 1px solid var(--rule); background: color-mix(in srgb, var(--paper) 45%, var(--sheet)); }
+.part h4 { margin: 0; font: 400 1.35rem/1.05 var(--display); }
+.part .appicon { align-self: flex-start; }
+.part .links { margin-top: auto; }
+.clip.grand .part h4 { font-size: clamp(1.3rem, 2.4vw, 1.8rem); }
+.blurb.intro { font-weight: 600; }
 @media (max-width: 640px) { .slot.grand { min-height: 300px; } }
 
 /* December: string lights over the logo and down the right margin (issue "decor": "lights").
@@ -472,6 +480,14 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 .xmas .hk-off .halo { display: none; }
 @media (prefers-reduced-motion: reduce) { .xmas .b, .xmas .hk-on { animation: none; opacity: 1; } .xmas .hk-off { opacity: .3; } }
 @media print { .xmas { display: none; } }
+/* December 13 on: a light snow over the whole page; it settles in a bank below the footer and caps the cards,
+   only ever in the gaps around things, never over them */
+#snowfall { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 40; }
+#snowbank { display: block; width: 100%; pointer-events: none; }
+#snowbank canvas { display: block; width: 100%; }
+.snowcap { position: absolute; left: -5px; right: -5px; top: calc(var(--cap, 3px) * -1 + 3px); height: calc(var(--cap, 3px) + 2px); z-index: 2; pointer-events: none;
+  background: #FCFDFF; border-radius: 45% 55% 3px 3px / 100% 100% 3px 3px; box-shadow: 0 1px 0 rgba(70, 85, 110, .22), inset 0 -2px 3px rgba(150, 172, 205, .45); }
+@media print { #snowfall, #snowbank, .snowcap { display: none; } }
 </style>
 
 </head>
@@ -756,6 +772,11 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
       else calDay = peek ? 1 : 0;
       today = Math.min(calDay, 25);
     }
+    // snow from December 13 to the end of the month (an advent preview's &day=N counts as the date)
+    { const dec = /-12$/.test(issue.month || "") && issue.decor !== "none";
+      const sd = advent ? calDay : issue.month === thisMonth ? d.getDate() : 0;
+      const hours = (sd - 13) * 24 + d.getHours() + d.getMinutes() / 60;
+      window.mzSnow && window.mzSnow(dec && sd >= 13 && sd <= 31, hours); }
     const out = (w) => !advent || (dayOf.get(w.id) || 99) <= today;
 
     // Copy stamp, with a starting point picked by copy number.
@@ -783,6 +804,10 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     });
 
     const MONTH = (issue.date || "").split(" ")[0];
+    function iconHTML(ic, fallback) {
+      const img = `<img src="${esc(ic.src)}" alt="" loading="lazy" width="64" height="64">${ic.label ? `<span>${esc(ic.label)}</span>` : ""}`;
+      return ic.url ? `<a class="appicon" href="${esc(ic.url)}" target="_blank" rel="noopener" aria-label="${esc(ic.label || fallback)}">${img}</a>` : `<span class="appicon">${img}</span>`;
+    }
     // glitter for the opened 25th, laid out the same on every visit
     function glitterHTML() {
       const STAR = "M0-10Q2-2 10 0Q2 2 0 10Q-2 2-10 0Q-2-2 0-10Z", COLS = ["#F8E39A", "#E0B03C", "#FBFBF8", "#F2369B", "#E0B03C", "#0055B3"];
@@ -809,10 +834,13 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
           <div class="meta"><span class="kind">${esc(KINDS[w.kind] || w.kind)}</span>${day ? `<span class="dday">${esc(MONTH.slice(0, 3))} ${day}</span>` : ""}</div>
           <h3>${esc(w.title)}</h3>
           ${w.platform ? `<p class="plat">${esc(w.platform)}</p>` : ""}
-          ${(w.icons || []).length ? `<div class="appicons">${w.icons.map((ic) => { const img = `<img src="${esc(ic.src)}" alt="" loading="lazy" width="64" height="64"><span>${esc(ic.label || "")}</span>`;
-            return ic.url ? `<a class="appicon" href="${esc(ic.url)}" target="_blank" rel="noopener" aria-label="${esc(ic.label || w.title)}">${img}</a>` : `<span class="appicon">${img}</span>`; }).join("")}</div>` : ""}
+          ${(w.icons || []).length ? `<div class="appicons">${w.icons.map((ic) => iconHTML(ic, w.title)).join("")}</div>` : ""}
           ${w.image ? `<img class="art" src="${esc(w.image)}" alt="${esc(w.title)}" loading="lazy">` : ""}
-          <p class="blurb">${esc(w.blurb)}</p>
+          <p class="blurb${w.parts ? " intro" : ""}">${esc(w.blurb)}</p>
+          ${(w.parts || []).length ? `<div class="parts">${w.parts.map((pt) => `<section class="part">
+            ${pt.icon ? iconHTML(pt.icon, pt.title) : ""}<h4>${esc(pt.title)}</h4>
+            ${pt.blurb ? `<p class="blurb">${esc(pt.blurb)}</p>` : ""}
+            <div class="links">${(pt.links || []).map((l, j) => linkHTML(l, j === 0)).join("")}</div></section>`).join("")}</div>` : ""}
           ${creditHTML(w)}
           ${/\bgrand\b/.test(extra || "") ? glitterHTML() : ""}
           <div class="links">${w.book ? `<button type="button" class="btn primary" data-book="${esc(w.id)}">${esc(w.book.label || "Open the book")} ▸</button>${w.book.pdf ? `<a class="btn" href="${esc(w.book.pdf)}" download>Download PDF ↓</a>` : ""}` : ""}${(w.links || []).map((l, j) => linkHTML(l, j === 0 && !w.book)).join("")}${w.hands ? IH_BADGE : ""}</div>
@@ -1361,7 +1389,113 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(again);
 })();
 </script>
+<script>
+/* Snow, from December 13 (window.mzSnow(on, hours since midnight on the 13th), called once the issue and day are known).
+   ?snow=on / ?snow=off override. It falls over the whole page on a fixed canvas that takes no clicks, and settles only
+   where nothing is: a bank below the footer (the page grows to hold it) and a cap on the top edge of each card and gift.
+   How deep both are follows the time since midnight on the 13th, so it builds up day by day to Christmas; while the
+   page is open it keeps creeping up (a minute on the page counts as ten). Under reduced motion nothing falls; the
+   settled snow still shows. */
+(function () {
+  var started = false;
+  window.mzSnow = function (on, hours) {
+    var q = new URLSearchParams(location.search).get("snow");
+    if (q === "on") on = true; if (q === "off") on = false;
+    if (!on || started) return; started = true;
+    var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var t0 = Date.now(), h0 = Math.max(0, hours || 0);
+    var hrs = function () { return h0 + (Date.now() - t0) / 6e5 * 1; };      // 10 real minutes = one hour of snow
+    var bankDepth = function () { return Math.round(14 + 116 * (1 - Math.exp(-hrs() / 120))); };   // ~14 px on the 13th, ~35 that night, ~120 by Christmas
+    var capDepth = function () { return Math.min(11, 2.5 + hrs() / 32); };
 
+    // the bank, below the footer
+    var footer = document.querySelector("footer");
+    var bank = document.createElement("div"); bank.id = "snowbank"; bank.setAttribute("aria-hidden", "true");
+    var bc = document.createElement("canvas"); bank.appendChild(bc);
+    (footer || document.body.lastElementChild).after(bank);
+    var seed = [0, 1, 2, 3, 4].map(function (i) { return [0.6 + i * 1.7, (i * 2.3) % 6.28, 1 / (1 + i)]; });
+    var lastD = -1, lastW = -1;
+    function profile(x, W, D) {   // height of the bank's top at x, 0..D
+      var u = x / W * 6.28, v = 0;
+      seed.forEach(function (s) { v += Math.sin(u * s[0] * 3 + s[1]) * s[2]; });
+      return D * (0.78 + 0.13 * v / 2.3) + D * 0.12 * Math.sin(u * 0.5 + 1);
+    }
+    function drawBank() {
+      var D = bankDepth(), W = bank.clientWidth || innerWidth;
+      if (D === lastD && W === lastW) return; lastD = D; lastW = W;
+      var dpr = Math.min(2, devicePixelRatio || 1), H = D + 8;
+      bc.width = Math.round(W * dpr); bc.height = Math.round(H * dpr); bc.style.height = H + "px";
+      var c = bc.getContext("2d"); c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H);
+      c.beginPath(); c.moveTo(0, H);
+      for (var x = 0; x <= W; x += 6) c.lineTo(x, H - profile(x, W, D));
+      c.lineTo(W, H); c.closePath();
+      var g = c.createLinearGradient(0, H - D, 0, H); g.addColorStop(0, "#FFFFFF"); g.addColorStop(1, "#E4ECF6");
+      c.fillStyle = g; c.fill();
+      c.beginPath(); for (x = 0; x <= W; x += 6) c[x ? "lineTo" : "moveTo"](x, H - profile(x, W, D) + 1);
+      c.strokeStyle = "rgba(70, 85, 110, .28)"; c.lineWidth = 1.2; c.stroke();
+      c.fillStyle = "rgba(255, 255, 255, .95)";   // a few glints
+      for (var k = 0; k < W / 40; k++) { var gx = (k * 97.3) % W, gy = H - profile(gx, W, D) * (0.25 + ((k * 37) % 60) / 100); c.fillRect(gx, gy, 1.6, 1.6); }
+    }
+
+    // caps on the cards and gifts (they're redrawn as gifts open, so watch the board)
+    function capAll() {
+      var cap = capDepth().toFixed(1) + "px";
+      document.querySelectorAll(".board > .clip, .board > .slot").forEach(function (el) {
+        var i = el.querySelector(":scope > .snowcap");
+        if (!i) { i = document.createElement("i"); i.className = "snowcap"; i.setAttribute("aria-hidden", "true"); el.appendChild(i); }
+        i.style.setProperty("--cap", cap);
+      });
+    }
+    var board = document.getElementById("board");
+    if (board && "MutationObserver" in window) new MutationObserver(capAll).observe(board, { childList: true });
+    capAll(); drawBank();
+    setInterval(function () { capAll(); drawBank(); }, 4000);
+    addEventListener("resize", function () { lastW = -1; drawBank(); });
+    if (reduce) return;
+
+    // the falling snow
+    var cv = document.createElement("canvas"); cv.id = "snowfall"; cv.setAttribute("aria-hidden", "true");
+    document.body.appendChild(cv);
+    var ctx = cv.getContext("2d"), W, H, dpr, flakes = [];
+    function size() {
+      dpr = Math.min(2, devicePixelRatio || 1); W = innerWidth; H = innerHeight;
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(Math.min(110, Math.max(35, W * H / 15000)));
+      while (flakes.length < n) flakes.push(flake(true)); flakes.length = n;
+    }
+    function flake(anywhere) {
+      var r = 0.8 + Math.pow(Math.random(), 2) * 2.2;
+      return { x: Math.random() * W, y: anywhere ? Math.random() * H : -6, r: r, v: 14 + r * 11 + Math.random() * 8,
+        a: 8 + Math.random() * 22, f: 0.3 + Math.random() * 0.7, p: Math.random() * 6.28, o: 0.55 + Math.random() * 0.4 };
+    }
+    size(); addEventListener("resize", size);
+    var last = performance.now(), wind = 0;
+    function frame(now) {
+      var dt = Math.min(0.05, (now - last) / 1000); last = now;
+      if (!document.hidden) {
+        wind = Math.sin(now / 9000) * 10;
+        var bt = bank.getBoundingClientRect(), bw = bank.clientWidth || W, D = lastD + 8;
+        ctx.clearRect(0, 0, W, H);
+        for (var i = 0; i < flakes.length; i++) {
+          var f = flakes[i];
+          f.y += f.v * dt; f.p += f.f * dt;
+          var x = f.x + Math.sin(f.p) * f.a + wind * (f.y / H);
+          // land on the bank where it shows, else fall off the bottom; either way a new one starts at the top
+          var ground = bt.top < H ? bt.top + D - profile(((x % bw) + bw) % bw, bw, lastD) : H + 6;
+          if (f.y > ground || f.y > H + 6) { flakes[i] = flake(false); continue; }
+          ctx.globalAlpha = f.o;
+          ctx.beginPath(); ctx.arc(x, f.y, f.r, 0, 6.283);
+          ctx.fillStyle = "#FFFFFF"; ctx.fill();
+          ctx.lineWidth = 0.7; ctx.strokeStyle = "rgba(70, 85, 110, .35)"; ctx.stroke();
+        }
+        ctx.globalAlpha = 1;
+      }
+      requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  };
+})();
+</script>
 
 </body>
 </html>

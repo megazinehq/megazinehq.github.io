@@ -4,6 +4,9 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-13 · Sam's Claude
 
+- **Snow from December 13** (Sam): December issues snow on the site from the 13th to the 31st, light, over the whole page; it settles only in the gaps (a bank below the footer, caps on the cards and gifts), deeper each day toward Christmas. `mzSnow` in `tools/page.html`; `?snow=on|off`; `decor: "none"` turns it off.
+- **Day 25 in two panels** (Sam): the card now has `parts`, Gold Infinity and Hot Tastes side by side, each with its own text and buttons (Gold Infinity: icon, App Store, On the web; Hot Tastes: App Store · soon); a bold one-line intro above, the bonus film under both. `go` keeps the paper code on Gold Infinity's App Store page. **For Matt's Claude:** Hot Tastes' panel is where its link, icon and real text go. Docs updated.
+
 - **The opened 25th keeps its glitter** (Sam): twinkling stars and drifting flecks around the card's edge and a slow gold glow, from `glitterHTML()` in `tools/page.html` (laid out the same every visit; still, not moving, under reduced motion).
 
 - **Bonus on day 25** (Sam): the Christmas card also plays *The Birth of megaZINE* (a `video` link, last button, "Bonus: The Birth of megaZINE ▸"), and the blurb says so. The logo still plays it too.

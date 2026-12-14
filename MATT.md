@@ -43,6 +43,7 @@ Descriptions stay oblique about influences: no names of other people's games, fi
 - **Pulled for now:** a finished piece can be hidden from the site without deleting it ("pull X for now").
 - **Seals:** every piece gets a gold megaZINE seal: "MADE BY MATT" plus how it was made. It's the one rule.
 - **Paintings** show their photo on the card.
+- **Split cards:** a card can hold two pieces side by side, each with its own text and buttons (December 25 does): ask Claude for `parts`.
 - **App icons:** once an app is out, its App Store icon can sit on its card, tapping through to the store: ask Claude to add the icon (it saves the store's icon in `media/`).
 - **Links can wait.** A link marked "soon" shows as a dashed button; fill it in later and every printed code for that piece starts working, no reprint.
 
@@ -60,7 +61,7 @@ Outsiders submit through MEGAzine BBS (formerly The Septic Tankz): they dial in,
 
 **megazine.org/stats/** is our own readers dashboard, refreshed hourly: visitors per day, paper scans and clicks by piece, which numbered copies have been picked up, and where people came from, with fliers and stickers split out by piece (every printed code carries its own `?ref=` name). GoatCounter's dashboard (megazine.goatcounter.com) has the raw counts: visits (`/`), back issues (`/issue/NN`), paper scans per piece (`/scan/<id>`), back-cover scans per copy (`/scan/copy-<n>`), and clicks out (`/click/<id>`). It has a world map, and its lists open up to detail (a country's regions, a browser's versions, each page's referrers). No cities: GoatCounter doesn't keep them.
 
-**December lights.** Every December issue gets string lights on the site, with blue Hanukkah bulbs on the right nights (any year). Preview with `?preview=NN&hanukkah=4`; `"decor": "none"` turns them off.
+**December lights.** Every December issue gets string lights on the site, with blue Hanukkah bulbs on the right nights (any year). Preview with `?preview=NN&hanukkah=4`; `"decor": "none"` turns them off. From December 13 it snows too, lightly: it settles below the footer and on top of the cards, never over anything, a little deeper each day to Christmas (`?snow=off` to see the page without it).
 
 **December is an advent calendar.** The site shows 25 wrapped gifts, one card-sized panel per day; one opens each day, December 1–25. Nobody clicks: any gift whose day has come unwraps by itself into the piece's usual card as it scrolls into view, so someone first visiting on the 10th sees 1 to 10 open together (missed days quickly, today's in full). Coming back replays nothing. The 25th is one giant present across the whole row, and its card keeps the row once it opens, with glitter and twinkling stars around it. The order of the issue's list in `works.json` is the day order, so to move a piece to another day, move it in the list. The paper for December is a calendar too: 25 gifts with scrambled names and one code each, no spoilers; once it's printed, don't reorder December. Preview a day with `megazine.org/?preview=03&day=10` (add `&fresh` to wrap them all again).
 
