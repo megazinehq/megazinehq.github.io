@@ -487,7 +487,7 @@
           "url": "https://apps.apple.com/us/app/gold-infinity/id6844732173"
         }
       ],
-      "blurb": "Two for Christmas: a film camera that runs the chemistry, and a wine app. In Gold Infinity, light from your picture falls on billions of simulated silver grains, a colour developer works on them, and the negative is printed on simulated paper, so the grain, the glow around bright lights and the colour all come out of the physics. Its films are tuned to the data sheets of everyday colour stocks that Sam's dad, Hans Ling, worked on as a film chemist, plus two built from his patents; it is dedicated to him, and the website takes your own photos too, camera RAW files included. Hot Tastes is Matt and Jenn's app for wine.",
+      "blurb": "Two for Christmas, a film camera that runs the chemistry and a wine app, plus a bonus film. In Gold Infinity, light from your picture falls on billions of simulated silver grains, a colour developer works on them, and the negative is printed on simulated paper, so the grain, the glow around bright lights and the colour all come out of the physics. Its films are tuned to the data sheets of everyday colour stocks that Sam's dad, Hans Ling, worked on as a film chemist, plus two built from his patents; it is dedicated to him, and the website takes your own photos too, camera RAW files included. Hot Tastes is Matt and Jenn's app for wine. The bonus is The Birth of megaZINE, a one-minute film of how this zine came to be.",
       "links": [
         {
           "label": "Gold Infinity",
@@ -501,6 +501,11 @@
           "label": "Hot Tastes",
           "url": null,
           "status": "Link soon"
+        },
+        {
+          "label": "Bonus: The Birth of megaZINE",
+          "url": "media/birth-of-megazine.mp4",
+          "video": true
         }
       ]
     },
