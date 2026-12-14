@@ -10,7 +10,7 @@ Nothing waiting.
 
 ## Issue 03 · December 2026
 
-An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 are filled**; 1–23 were confirmed by Sam on Nov 28, and since then Mega-Clouds/Volcano/Dino became one card, Matt's City Extruder (5, after MEGA·CV on 3 and Invisible Hands on 4), Sound Shapes (15) and Melody Squisher (21) went in, and MEGAballz joined MEGAclaw on day 20 (Nov 30). Cozyspy (Sam and Maya) joined Frisky on day 10 (Dec 5). Nematone (Sam) joined FlyHarp on day 13 (Dec 8). **Day 25 still needs a piece.** Skreen (22), Garden of Delight (23) and the Mega-Dino mashup (24) sit late on purpose: put new pieces before Screech, or at 25. The day order is frozen once printed.
+An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 are filled**; 1–23 were confirmed by Sam on Nov 28, and since then Mega-Clouds/Volcano/Dino became one card, Matt's City Extruder (5, after MEGA·CV on 3 and Invisible Hands on 4), Sound Shapes (15) and Melody Squisher (21) went in, and MEGAballz joined MEGAclaw on day 20 (Nov 30). Cozyspy (Sam and Maya) joined Frisky on day 10 (Dec 5). Nematone (Sam) joined FlyHarp on day 13 (Dec 8). **Day 25 is GOLD ∞ & Hot Tastes** (Dec 13): one card, Sam, Matt and Jenn, `made` both (confirmed by Sam), moved here from February. Waiting on: Hot Tastes's link (Matt and Jenn; its button is a dashed "Link soon") and a line from them on what it does (the blurb only says it's their app for wine), plus GOLD ∞'s App Store link (in Apple's review, listed as "Gold Infinity"). The day order is frozen once printed.
 
 ## Issue 04 · January 2027
 
@@ -18,7 +18,7 @@ In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, Ac
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), GOLD ∞ (Dec 8; web live, App Store link to come: 1.0 is in Apple's review). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4). GOLD ∞ moved to December day 25 (Dec 13). Nothing else waiting.
 
 ## Unassigned
 

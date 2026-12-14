@@ -80,7 +80,8 @@
         "clawtrainer",
         "skreen",
         "garden-of-delight",
-        "mega-dino"
+        "mega-dino",
+        "gold-infinity"
       ],
       "advent": true
     },
@@ -116,8 +117,7 @@
         "lab-briefing",
         "morders-of-magnitude",
         "braidy",
-        "screech",
-        "gold-infinity"
+        "screech"
       ]
     }
   ],
@@ -470,23 +470,30 @@
     },
     {
       "id": "gold-infinity",
-      "title": "GOLD ∞",
+      "title": "GOLD ∞ & Hot Tastes",
       "kind": "tool",
       "made": "both",
       "makers": [
-        "Sam"
+        "Sam",
+        "Matt",
+        "Jenn"
       ],
       "platform": "Web, iPhone",
-      "blurb": "A film camera that runs the chemistry instead of copying the look. Light from your picture falls on billions of simulated silver grains, a colour developer works on them, and the negative is printed on simulated paper, so the grain, the glow around bright lights and the colour all come out of the physics. The films are tuned to the data sheets of everyday colour stocks that Sam's dad, Hans Ling, worked on as a film chemist, plus two built from his patents; it is dedicated to him. The website also takes your own photos, camera RAW files included.",
+      "blurb": "Two for Christmas: a film camera that runs the chemistry, and a wine app. In GOLD ∞, light from your picture falls on billions of simulated silver grains, a colour developer works on them, and the negative is printed on simulated paper, so the grain, the glow around bright lights and the colour all come out of the physics. Its films are tuned to the data sheets of everyday colour stocks that Sam's dad, Hans Ling, worked on as a film chemist, plus two built from his patents; it is dedicated to him, and the website takes your own photos too, camera RAW files included. Hot Tastes is Matt and Jenn's app for wine.",
       "links": [
         {
-          "label": "Try it",
+          "label": "GOLD ∞",
           "url": "https://linglab.org/goldinfinity/"
         },
         {
-          "label": "App Store",
+          "label": "GOLD ∞ on the App Store",
           "url": null,
           "status": "soon"
+        },
+        {
+          "label": "Hot Tastes",
+          "url": null,
+          "status": "Link soon"
         }
       ]
     },

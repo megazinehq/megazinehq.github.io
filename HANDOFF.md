@@ -2,6 +2,11 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-13 · Sam's Claude
+
+- **Day 25 filled: GOLD ∞ & Hot Tastes** (Sam): the card `gold-infinity` is now "GOLD ∞ & Hot Tastes", Christmas Day's gift, a bundle with Matt and Jenn's wine app. Makers **Sam, Matt, Jenn**; `made: "both"` for both, confirmed by Sam. Taken out of the February draft (Sam's call); February paper rebuilt without it. December paper rebuilt: day 25 now shows its scrambled name (already-printed sheets say "still wrapping" there, and their day-25 code opens the card).
+- **For Matt's Claude:** the Hot Tastes button is a dashed "Link soon": put in its URL when it's live, and replace the blurb's last sentence ("Hot Tastes is Matt and Jenn's app for wine.") with a line on what it does. Don't change the title on paper now unless needed: the scrambled day-25 name comes from it. GOLD ∞'s App Store button is still "soon" (in Apple's review, listed as "Gold Infinity").
+
 ## 2026-12-10 (2) · Sam's Claude
 
 - **Invisible Dongles into the January draft** (Sam: "by Jan and Sam"): new work `invisible-dongles` (tool, makers Jan and Sam, Web), right after Windpipes and Crests in Issue 04, "Try it" → `linglab.org/invisibledongles/` (repo `samuelling/invisibledongles`). It's a format for plugging one web app's sound engine into another; the first dongles are Jan's crest model and a GlassHouse glass harp. The site has Invisible Hands in it, so `hands: true`. `made: "both"` is assumed (built with Claude from Jan's idea and model), not confirmed. January paper rebuilt. Queue updated.
