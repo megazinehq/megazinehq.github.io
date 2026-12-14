@@ -479,17 +479,16 @@
         "Matt",
         "Jenn"
       ],
-      "platform": "Web, iPhone",
+      "platform": "iPhone, Web",
       "blurb": "Two for Christmas: a film camera that runs the chemistry, and a wine app. In Gold Infinity, light from your picture falls on billions of simulated silver grains, a colour developer works on them, and the negative is printed on simulated paper, so the grain, the glow around bright lights and the colour all come out of the physics. Its films are tuned to the data sheets of everyday colour stocks that Sam's dad, Hans Ling, worked on as a film chemist, plus two built from his patents; it is dedicated to him, and the website takes your own photos too, camera RAW files included. Hot Tastes is Matt and Jenn's app for wine.",
       "links": [
         {
           "label": "Gold Infinity",
-          "url": "https://linglab.org/goldinfinity/"
+          "url": "https://apps.apple.com/us/app/gold-infinity/id6844732173"
         },
         {
-          "label": "Gold Infinity on the App Store",
-          "url": null,
-          "status": "soon"
+          "label": "Gold Infinity on the web",
+          "url": "https://linglab.org/goldinfinity/"
         },
         {
           "label": "Hot Tastes",

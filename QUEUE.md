@@ -10,7 +10,7 @@ Nothing waiting.
 
 ## Issue 03 · December 2026
 
-An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 are filled**; 1–23 were confirmed by Sam on Nov 28, and since then Mega-Clouds/Volcano/Dino became one card, Matt's City Extruder (5, after MEGA·CV on 3 and Invisible Hands on 4), Sound Shapes (15) and Melody Squisher (21) went in, and MEGAballz joined MEGAclaw on day 20 (Nov 30). Cozyspy (Sam and Maya) joined Frisky on day 10 (Dec 5). Nematone (Sam) joined FlyHarp on day 13 (Dec 8). **Day 25 is Gold Infinity & Hot Tastes** (Dec 13): one card, Sam, Matt and Jenn, `made` both (confirmed by Sam), moved here from February. Waiting on: Hot Tastes's link (Matt and Jenn; its button is a dashed "Link soon") and a line from them on what it does (the blurb only says it's their app for wine), plus Gold Infinity's App Store link (in Apple's review). The day order is frozen once printed.
+An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 are filled**; 1–23 were confirmed by Sam on Nov 28, and since then Mega-Clouds/Volcano/Dino became one card, Matt's City Extruder (5, after MEGA·CV on 3 and Invisible Hands on 4), Sound Shapes (15) and Melody Squisher (21) went in, and MEGAballz joined MEGAclaw on day 20 (Nov 30). Cozyspy (Sam and Maya) joined Frisky on day 10 (Dec 5). Nematone (Sam) joined FlyHarp on day 13 (Dec 8). **Day 25 is Gold Infinity & Hot Tastes** (Dec 13): one card, Sam, Matt and Jenn, `made` both (confirmed by Sam), moved here from February. Waiting on: Hot Tastes's link (Matt and Jenn; its button is a dashed "Link soon") and a line from them on what it does (the blurb only says it's their app for wine). The day order is frozen once printed.
 
 ## Issue 04 · January 2027
 

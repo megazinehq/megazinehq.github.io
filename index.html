@@ -421,6 +421,17 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
   @keyframes g-conf { 0% { transform: translate(-50%, 0) rotate(0); opacity: 0; } 8% { opacity: 1; } 100% { transform: translate(calc(-50% + var(--dx)), var(--dy)) rotate(var(--r)); opacity: 0; } }
 }
 .dday { font: 700 .72rem/1 var(--type); letter-spacing: .1em; text-transform: uppercase; color: var(--pink); }
+/* the 25th is one giant present across the whole row, and its card keeps the row once it's open */
+.slot.grand, .clip.grand { grid-column: 1 / -1; }
+.slot.grand { min-height: 440px; padding-top: 52px; --tilt: -.25deg !important; }
+.slot.grand::before { width: 150px; height: 22px; }
+.slot.grand .gift { width: min(96%, 1000px); }
+.slot.grand .s-cap b { font-size: 2rem; }
+.grand .g-conf { width: 1.6%; height: 2.6%; }
+.clip.grand { --tilt: -.25deg !important; }
+.clip.grand h3 { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
+@media (min-width: 760px) { .clip.grand .blurb { columns: 2 20rem; column-gap: 36px; } }
+@media (max-width: 640px) { .slot.grand { min-height: 300px; } }
 
 /* December: string lights over the logo and down the right margin (issue "decor": "lights").
    Blue bulbs at the end of the drape flicker for Hanukkah, one more for each night. */
@@ -838,8 +849,12 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         (rib) => `${TAILS}<g fill="none" stroke-linecap="round">${CURLS.map((d) => `<path d="${d}" stroke-width="10.5"/><path d="${d}" stroke="${rib}" stroke-width="5"/>`).join("")}</g><circle cy="-9" r="8"/>`,
       ];
       const SHAPES = [{ x: 36, w: 128, y: 86, h: 104, lo: 9, lh: 30 }, { x: 48, w: 104, y: 66, h: 124, lo: 8, lh: 28 }, { x: 16, w: 168, y: 112, h: 78, lo: 8, lh: 28 }];
-      function giftSVG(day, r, big) {
-        const { x, w, y, h, lo, lh } = SHAPES[Math.floor(r() * SHAPES.length)];
+      // the 25th: one long box in a 600 × 250 picture, ribbon, bow and tag drawn about twice the size
+      const GRAND = { x: 34, w: 532, y: 100, h: 130, lo: 14, lh: 42 };
+      function giftSVG(day, r, big, grand) {
+        const pick = SHAPES[Math.floor(r() * SHAPES.length)];
+        const { x, w, y, h, lo, lh } = grand ? GRAND : pick;
+        const VW = grand ? 600 : 200, VH = grand ? 250 : 214, C = VW / 2, K = grand ? 2 : 1, bot = y + h;
         const lx = x - lo, lw = w + 2 * lo, ly = y - lh + 4, id = `g${issue.id}-${day}`;
         const foil = r() < .16 ? FOILS[Math.floor(r() * FOILS.length)] : null;
         const [pn, bn, rn] = foil ? ["", "", foil[3]] : PAPERS[Math.floor(r() * PAPERS.length)];
@@ -848,39 +863,40 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         const plainLid = !foil && r() < .28;   // a lid in the print's ink, for contrast
         const second = /pink|red|orange|purple/.test(pn) || (foil && foil[1] === "#F2369B") ? INK.blue : INK.pink;
         // ribbon: a cross, one band, an off-centre cross, or a doubled thin cross
-        const lay = Math.floor(r() * 4), cx = lay === 2 ? Math.round(x + w * .3) : 100, hy = lay === 1 ? null : Math.round(y + h * (lay === 2 ? .62 : .5));
-        const bw = lay === 3 ? 8 : 22;
+        const lay = grand ? (r(), 0) : Math.floor(r() * 4), cx = lay === 2 ? Math.round(x + w * .3) : C, hy = lay === 1 ? null : Math.round(y + h * (lay === 2 ? .62 : .5));
+        const bw = (lay === 3 ? 8 : 22) * K;
         const band = (bx, by, bw2, bh, vert) => `<rect x="${bx}" y="${by}" width="${bw2}" height="${bh}" fill="${rib}" stroke="${OUT}" stroke-width="3"/>` +
           (vert ? `<path d="M${bx + bw2 * .3} ${by + 3}V${by + bh - 3}"` : `<path d="M${bx + 3} ${by + bw2 * 0 + bh * .3}H${bx + bw2 - 3}"`) + ` stroke="#fff" stroke-width="${bw > 10 ? 2.4 : 1.4}" opacity=".45"/>`;
-        const vs = lay === 3 ? [cx - 11, cx + 3] : [cx - 11];
+        const vs = lay === 3 ? [cx - 11, cx + 3] : [cx - 11 * K];
         const rv = vs.map((bx) => band(bx, y, bw, h, true)).join("");
         const lrv = vs.map((bx) => band(bx, ly, bw, lh, true)).join("");
-        const rh = hy === null ? "" : (lay === 3 ? [hy - 11, hy + 3] : [hy - 11]).map((by) => band(x, by, w, bw, false)).join("");
+        const rh = hy === null ? "" : (lay === 3 ? [hy - 11, hy + 3] : [hy - 11 * K]).map((by) => band(x, by, w, bw, false)).join("");
         const half = (hx, hw, d) => `<rect x="${hx}" y="${y}" width="${hw}" height="${h}" fill="${paper}"/><rect x="${hx}" y="${y}" width="${hw}" height="${h}" fill="url(#${id}p)"/><path d="${d}" fill="none" stroke="${OUT}" stroke-width="3.4" stroke-linejoin="round"/>`;
-        const ta = -f1(5 + r() * 11), ns = big ? 7 : 3, sparks = Array.from({ length: ns }, (_, i) => {
-          const a = (i / ns) * Math.PI * 2 + r() * 1.4, R = 88 + r() * 16, s = f1(5 + r() * (big ? 7 : 5));
-          const sx = f1(Math.max(6, Math.min(194, 100 + R * Math.cos(a)))), sy = f1(Math.max(4, Math.min(182, 108 + R * Math.sin(a))));
+        const ta = -f1(5 + r() * 11), ns = grand ? 16 : big ? 7 : 3, sparks = Array.from({ length: ns }, (_, i) => {
+          const a = (i / ns) * Math.PI * 2 + r() * (grand ? .3 : 1.4), R = 88 + r() * 16, s = f1((5 + r() * (big || grand ? 7 : 5)) * (grand ? 1.3 : 1));
+          const rx = grand ? w / 2 + 14 : R, ry = grand ? h / 2 + 50 : R, my = grand ? y + h / 2 - 20 : 108;
+          const sx = f1(Math.max(6, Math.min(VW - 6, C + rx * Math.cos(a)))), sy = f1(Math.max(4, Math.min(bot - 8, my + ry * Math.sin(a))));
           return `<g transform="translate(${sx} ${sy})"><path class="g-spark" d="${star4(s)}" fill="${["#F8E39A", "#FBFBF8", INK.pink][i % 3]}" stroke="${OUT}" stroke-width="1.4" stroke-linejoin="round" style="--t:${f1(2 + r() * 2.6)}s;--d:${-f1(r() * 4)}s"/></g>`;
         }).join("");
-        return `<svg class="g-svg" viewBox="0 0 200 214" aria-hidden="true" focusable="false">
+        return `<svg class="g-svg" viewBox="0 0 ${VW} ${VH}" aria-hidden="true" focusable="false">
           <defs>${foil ? `<linearGradient id="${id}f" gradientUnits="userSpaceOnUse" x1="${lx}" y1="${ly}" x2="${lx + lw}" y2="190"><stop offset="0" stop-color="${foil[0]}"/><stop offset=".35" stop-color="${foil[1]}"/><stop offset=".55" stop-color="${foil[0]}"/><stop offset="1" stop-color="${foil[2]}"/></linearGradient>` : ""}
             <pattern id="${id}p" width="${tw}" height="${th}" patternUnits="userSpaceOnUse"${tf ? ` patternTransform="${tf}"` : ""}>${art}</pattern></defs>
-          <ellipse class="g-shadow" cx="100" cy="192" rx="${w / 2 + 16}" ry="7" fill="#000" opacity=".16"/>
-          <g transform="translate(100 ${Math.round(y + h * .3)})"><path class="g-rays" d="${burst(14, 118, 52)}" fill="#F8E39A" stroke="${OUT}" stroke-width="2.4" stroke-linejoin="round"/></g>
+          <ellipse class="g-shadow" cx="${C}" cy="${bot + 2}" rx="${w / 2 + 16}" ry="${7 * K}" fill="#000" opacity=".16"/>
+          <g transform="translate(${C} ${Math.round(y + h * .3)})"><path class="g-rays" d="${burst(grand ? 22 : 14, 118 * (grand ? 2.6 : 1), 52 * K)}" fill="#F8E39A" stroke="${OUT}" stroke-width="2.4" stroke-linejoin="round"/></g>
           <path class="g-mis" d="M${lx + 6} ${ly + 6}h${lw}v${lh}h${-lo}v${h - 4}h${-w}v${4 - h}h${-lo}z" fill="${second}"/>
-          <g class="g-half l">${half(x, 100 - x, `M100 ${y}H${x}v${h}H100`)}</g>
-          <g class="g-half r">${half(100, x + w - 100, `M100 ${y}H${x + w}v${h}H100`)}</g>
+          <g class="g-half l">${half(x, C - x, `M${C} ${y}H${x}v${h}H${C}`)}</g>
+          <g class="g-half r">${half(C, x + w - C, `M${C} ${y}H${x + w}v${h}H${C}`)}</g>
           <g class="g-rv">${rv}</g><g class="g-rh">${rh}</g>
           <g class="g-fx"><rect x="${x + 1.7}" y="${y + 4}" width="${w - 3.4}" height="8" fill="#000" opacity=".26"/><rect x="${f1(x + w * .76)}" y="${y + 12}" width="${f1(w * .24 - 1.7)}" height="${h - 13.7}" fill="url(#g-ht)" opacity=".42"/>
             <rect x="${x + 6}" y="${y + 16}" width="4" height="${h - 24}" rx="2" fill="#fff" opacity=".4"/></g>
-          <g transform="translate(${x + w - 22} ${y + 4}) rotate(${ta})"><g class="g-tag" style="--sw:${f1(2.4 + r() * 1.6)}s"><path d="M0 0v14" stroke="${OUT}" stroke-width="1.8"/>
+          <g transform="translate(${x + w - 22 * K} ${y + 4}) rotate(${ta}) scale(${grand ? 1.7 : 1})"><g class="g-tag" style="--sw:${f1(2.4 + r() * 1.6)}s"><path d="M0 0v14" stroke="${OUT}" stroke-width="1.8"/>
             <g transform="translate(0 14)"><path d="M-9-9H9L19 3v39q0 5-5 5h-28q-5 0-5-5V3z" fill="#FBF3DC" stroke="${OUT}" stroke-width="3" stroke-linejoin="round"/>
               <circle r="5.2" fill="none" stroke="${rib === INK.white || rib === INK.gold ? INK.red : rib}" stroke-width="2.4"/><circle r="2.2" fill="${OUT}"/>
               <text class="g-n" y="${day > 9 ? 35 : 37}" text-anchor="middle" font-size="${day > 9 ? 20 : 25}">${day}</text></g></g></g>
           <g class="g-lid"><rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" fill="${plainLid ? INK[bn] : paper}"/>${plainLid ? "" : `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" fill="url(#${id}p)"/>`}
             <g class="g-lrv">${lrv}</g><rect x="${f1(lx + lw * .78)}" y="${ly}" width="${f1(lw * .22)}" height="${lh}" fill="url(#g-ht)" opacity=".42"/><path d="M${lx + 5} ${ly + 5}H${lx + lw * .6}" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".5"/>
             <rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" fill="none" stroke="${OUT}" stroke-width="3.4" stroke-linejoin="round"/></g>
-          <g transform="translate(${cx} ${ly})"><g class="g-bow" fill="${rib}" stroke="${OUT}" stroke-width="3.2" stroke-linejoin="round">${BOWS[Math.floor(r() * BOWS.length)](rib)}</g></g>
+          <g transform="translate(${cx} ${ly}) scale(${grand ? 2.1 : 1})"><g class="g-bow" fill="${rib}" stroke="${OUT}" stroke-width="3.2" stroke-linejoin="round">${BOWS[Math.floor(r() * BOWS.length)](rib)}</g></g>
           ${sparks}
         </svg>`;
       }
@@ -888,16 +904,17 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
       const TILT = [-.7, .5, -.3, .8, -.5, .3], TAPE = [-4, 3, -2, 5, -3, 2];
       function slotHTML(k, fresh) {
         const day = k + 1, w = slots[k], st = state(k), r = rng(day * 7919 + Number(issue.id || 0));
-        if (st === "opened") return cardHTML(w, k, false, fresh ? "fresh" : "");
-        const tilt = (r() * 6 - 3).toFixed(1);
+        const grand = day === 25;
+        if (st === "opened") return cardHTML(w, k, false, [fresh ? "fresh" : "", grand ? "grand" : ""].filter(Boolean).join(" "));
+        const tilt = grand ? (r(), "-.6") : (r() * 6 - 3).toFixed(1);
         const isToday = day === calDay;
         const label = st === "locked" ? `${sayDay(day)}: still wrapped. It opens on ${sayDay(day)}.`
           : st === "late" ? `${sayDay(day)}: still being wrapped.` : `${sayDay(day)}: unwrap it`;
         const cap = st === "locked" ? `Opens on the ${day}${["th", "st", "nd", "rd"][(day % 10 > 3 || [11, 12, 13].includes(day)) ? 0 : day % 10]}`
           : st === "late" ? "Still being wrapped" : isToday ? "Today's gift" : "Unwrapping…";
-        return `<div class="slot${isToday ? " is-today" : ""}" id="day-${day}" style="--tilt:${TILT[k % 6]}deg;--tape:${TAPE[k % 6]}deg">
+        return `<div class="slot${isToday ? " is-today" : ""}${grand ? " grand" : ""}" id="day-${day}" style="--tilt:${TILT[k % 6]}deg;--tape:${TAPE[k % 6]}deg">
           <button type="button" class="gift ${st}" data-day="${day}" aria-label="${esc(label)}" style="--tilt:${tilt}deg;--hop:${-(r() * 12).toFixed(2)}s;--cyc:${(7 + r() * 7).toFixed(1)}s">
-            ${giftSVG(day, r, isToday)}
+            ${giftSVG(day, r, isToday, grand)}
             <span class="g-say" aria-hidden="true"></span>
           </button>
           <p class="s-cap" aria-hidden="true"><b>${esc(sayDay(day))}</b>${cap}</p>
@@ -933,8 +950,9 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         g.classList.add("unwrapping");
         if (!reduce) {
           const cols = ["#D7263D", "#1F7A4D", "#0055B3", "#F2369B", "#D8A83A", "#FBFBF8"];
-          for (let n = 0; n < 26; n++) {
-            const c = document.createElement("span"), a = Math.random() * Math.PI * 2, R = 80 + Math.random() * 140;
+          const grand = day === 25;
+          for (let n = 0; n < (grand ? 90 : 26); n++) {
+            const c = document.createElement("span"), a = Math.random() * Math.PI * 2, R = (80 + Math.random() * 140) * (grand ? 2.4 : 1);
             c.className = "g-conf";
             c.style.cssText = `--c:${cols[n % cols.length]};--dx:${(Math.cos(a) * R).toFixed(0)}px;--dy:${(Math.sin(a) * R - 50).toFixed(0)}px;--r:${(Math.random() * 720 - 360).toFixed(0)}deg;--dl:${((.9 + Math.random() * .15) * sp).toFixed(2)}s`;
             g.appendChild(c);

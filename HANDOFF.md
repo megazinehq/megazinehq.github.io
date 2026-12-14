@@ -4,6 +4,9 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-13 · Sam's Claude
 
+- **The 25th is a giant present** (Sam): on the site, day 25's panel spans the whole row with one long wrapped box (bigger bow, tag and burst, more confetti), and its card keeps the full row when open (blurb in two columns on wide screens). Any December advent issue gets this. Site only; the paper is unchanged. CLAUDE.md, MATT.md and README.md updated.
+- **Gold Infinity's App Store link is in and comes first** (Sam): `?go=gold-infinity` now goes to the App Store (`id6844732173`); the website is the second button.
+
 - **GOLD ∞ is now Gold Infinity** (Sam): the day-25 card is "Gold Infinity & Hot Tastes"; blurb and buttons renamed. The card id stays `gold-infinity`. December paper rebuilt (day 25's scrambled name follows the title).
 
 - **Day 25 filled: GOLD ∞ & Hot Tastes** (Sam): the card `gold-infinity` is now "GOLD ∞ & Hot Tastes", Christmas Day's gift, a bundle with Matt and Jenn's wine app. Makers **Sam, Matt, Jenn**; `made: "both"` for both, confirmed by Sam. Taken out of the February draft (Sam's call); February paper rebuilt without it. December paper rebuilt: day 25 now shows its scrambled name (already-printed sheets say "still wrapping" there, and their day-25 code opens the card).
