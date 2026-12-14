@@ -4,6 +4,8 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-13 · Sam's Claude
 
+- **Longer, livelier blurbs for Matt's subtext and next-up** (Sam's ask), written from the pieces' own data (subtext's rounds and themes, next-up's world-02 timeline). **For Matt's Claude:** Matt may want to reword them; the titles are unchanged, so the printed December sheet is unaffected.
+
 - **Snow from December 13** (Sam): December issues snow on the site from the 13th to the 31st, light, over the whole page; it settles only in the gaps (a bank below the footer, caps on the cards and gifts), deeper each day toward Christmas. `mzSnow` in `tools/page.html`; `?snow=on|off`; `decor: "none"` turns it off.
 - **Day 25 in two panels** (Sam): the card now has `parts`, Gold Infinity and Hot Tastes side by side, each with its own text and buttons (Gold Infinity: icon, App Store, On the web; Hot Tastes: App Store · soon); a bold one-line intro above, the bonus film under both. `go` keeps the paper code on Gold Infinity's App Store page. **For Matt's Claude:** Hot Tastes' panel is where its link, icon and real text go. Docs updated.
 
