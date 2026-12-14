@@ -61,6 +61,8 @@ Keep blurbs oblique about influences: don't name other people's games, films, br
 
 A link with `"url": null` shows as a dashed "coming" button. Fill the URL in later and every printed code for it starts working, no reprint needed.
 
+Released apps can show their icons on the site's card: `"icons": [{"src": "media/x-icon.webp", "label": "Name", "url": "https://apps.apple.com/..."}]` puts them in a row under the platform line (rounded like a phone's, bigger on the advent 25th), each linking to its App Store page. Save the store icon at 256 px as WebP in `media/`. The paper ignores it.
+
 Work entries can also carry a `book` (a popup picture book, optional PDF): see CLAUDE.md. A link with `"video": true` and a video file as its `url` (`media/x.mp4`) plays in a popup on the site instead of opening a tab. The masthead logo uses the same popup: clicking it plays *The Birth of megaZINE* (`media/birth-of-megazine.mp4`), unless the issue on screen has its own `"film": {"title": "...", "url": "media/x.mp4"}`, which plays instead (January 2027: `media/jamuary-open.mp4`).
 
 `makers` and `made` print the gold seal: "MADE BY MATT · BY HAND". With more than one maker, the seal puts one name to a line ("SAM / & MATT / & JENN"), sized to fit, on the site and the paper; three is the comfortable most. `image` is optional (paintings); the cards are text by default. Add `"hidden": true` to keep a piece off the site (still being built, or pulled for now) without deleting its entry.

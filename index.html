@@ -205,6 +205,13 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--pink); outline-
 .clip h3 { font: 400 1.55rem/1.05 var(--display); margin: 2px 0 0; text-wrap: balance; overflow-wrap: anywhere; }
 .plat { font: 400 .8rem/1.3 var(--type); color: var(--muted); margin: 0; }
 .clip p.blurb { margin: 0; font-size: .96rem; }
+.appicons { display: flex; flex-wrap: wrap; gap: 14px 18px; margin: 4px 0 2px; }
+.appicon { display: grid; justify-items: center; gap: 6px; width: 72px; text-decoration: none; color: var(--muted); font: 700 .66rem/1.15 var(--type); letter-spacing: .04em; text-align: center; }
+.appicon img { display: block; width: 64px; height: 64px; border-radius: 22.5%; border: 1px solid var(--rule); box-shadow: 0 2px 0 var(--rule), 0 6px 14px rgba(0, 0, 0, .12); }
+a.appicon:hover img { transform: translateY(-2px) rotate(-2deg); }
+a.appicon:focus-visible { outline: 3px solid var(--pink); outline-offset: 4px; }
+.clip.grand .appicon { width: 108px; font-size: .74rem; }
+.clip.grand .appicon img { width: 96px; height: 96px; }
 .clip .art { display: block; width: 100%; max-width: 100%; height: auto; border: 1px solid var(--rule); }
 main { overflow-x: clip; }
 .credit { font: 400 .8rem/1.4 var(--type); color: var(--muted); margin: 0; }
@@ -772,6 +779,8 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
           <div class="meta"><span class="kind">${esc(KINDS[w.kind] || w.kind)}</span>${day ? `<span class="dday">${esc(MONTH.slice(0, 3))} ${day}</span>` : ""}</div>
           <h3>${esc(w.title)}</h3>
           ${w.platform ? `<p class="plat">${esc(w.platform)}</p>` : ""}
+          ${(w.icons || []).length ? `<div class="appicons">${w.icons.map((ic) => { const img = `<img src="${esc(ic.src)}" alt="" loading="lazy" width="64" height="64"><span>${esc(ic.label || "")}</span>`;
+            return ic.url ? `<a class="appicon" href="${esc(ic.url)}" target="_blank" rel="noopener" aria-label="${esc(ic.label || w.title)}">${img}</a>` : `<span class="appicon">${img}</span>`; }).join("")}</div>` : ""}
           ${w.image ? `<img class="art" src="${esc(w.image)}" alt="${esc(w.title)}" loading="lazy">` : ""}
           <p class="blurb">${esc(w.blurb)}</p>
           ${creditHTML(w)}
@@ -1071,7 +1080,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 
     // Count clicks out to each work.
     document.addEventListener("click", (e) => {
-      const a = e.target.closest("a.btn, .stamp a");
+      const a = e.target.closest("a.btn, a.appicon, .stamp a");
       if (!a || a.closest("#backs")) return;
       const card = a.closest("[data-w]");
       const id = card && byId[card.dataset.w] ? card.dataset.w : "copy-start";

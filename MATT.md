@@ -43,6 +43,7 @@ Descriptions stay oblique about influences: no names of other people's games, fi
 - **Pulled for now:** a finished piece can be hidden from the site without deleting it ("pull X for now").
 - **Seals:** every piece gets a gold megaZINE seal: "MADE BY MATT" plus how it was made. It's the one rule.
 - **Paintings** show their photo on the card.
+- **App icons:** once an app is out, its App Store icon can sit on its card, tapping through to the store: ask Claude to add the icon (it saves the store's icon in `media/`).
 - **Links can wait.** A link marked "soon" shows as a dashed button; fill it in later and every printed code for that piece starts working, no reprint.
 
 ## Other people's work
