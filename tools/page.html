@@ -430,7 +430,20 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 .slot.grand .gift { width: min(96%, 1000px); }
 .slot.grand .s-cap b { font-size: 2rem; }
 .grand .g-conf { width: 1.6%; height: 2.6%; }
-.clip.grand { --tilt: -.25deg !important; }
+.clip.grand { --tilt: -.25deg !important; box-shadow: 0 0 0 2px #E0B03C, 0 0 26px rgba(224, 176, 60, .38); }
+/* once the 25th is open it keeps its glitter: stars twinkle around the edge, flecks sparkle and drift down past it */
+.glitter { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+.gl-star { position: absolute; width: var(--s); height: var(--s); margin: calc(var(--s) / -2) 0 0 calc(var(--s) / -2); overflow: visible; }
+.gl-dot { position: absolute; width: var(--z); height: var(--z); margin: calc(var(--z) / -2) 0 0 calc(var(--z) / -2); background: var(--c); transform: rotate(45deg); opacity: .9; }
+@media (prefers-reduced-motion: no-preference) {
+  .clip.grand { animation: gl-glow 4s ease-in-out infinite; }
+  @keyframes gl-glow { 50% { box-shadow: 0 0 0 2px #F8E39A, 0 0 40px rgba(224, 176, 60, .6); } }
+  .gl-star { animation: gl-twinkle var(--t) ease-in-out var(--d) infinite; }
+  @keyframes gl-twinkle { 0%, 100% { transform: scale(.15) rotate(0deg); opacity: 0; } 45%, 55% { transform: scale(1) rotate(45deg); opacity: 1; } }
+  .gl-dot { animation: gl-fleck var(--t) linear var(--d) infinite; }
+  @keyframes gl-fleck { 0% { transform: translate(0, -14px) rotate(45deg) scale(.4); opacity: 0; } 15% { opacity: 1; } 30%, 60% { transform: translate(var(--dx), 12px) rotate(225deg) scale(1); }
+    45% { opacity: .35; } 75% { opacity: 1; } 100% { transform: translate(calc(var(--dx) * -1), 40px) rotate(405deg) scale(.5); opacity: 0; } }
+}
 .clip.grand h3 { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
 @media (min-width: 760px) { .clip.grand .blurb { columns: 2 20rem; column-gap: 36px; } }
 @media (max-width: 640px) { .slot.grand { min-height: 300px; } }
@@ -763,6 +776,23 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     });
 
     const MONTH = (issue.date || "").split(" ")[0];
+    // glitter for the opened 25th, laid out the same on every visit
+    function glitterHTML() {
+      const STAR = "M0-10Q2-2 10 0Q2 2 0 10Q-2 2-10 0Q-2-2 0-10Z", COLS = ["#F8E39A", "#E0B03C", "#FBFBF8", "#F2369B", "#E0B03C", "#0055B3"];
+      let r = 25, h = "";
+      const rnd = () => (r = (r * 16807) % 2147483647) / 2147483647;
+      const edge = (k) => { const t = rnd() * 100, o = 4 - rnd() * 20;   // a point on or just outside one of the four edges, in % and px
+        return [[t, 0, 0, o], [100, t, -o, 0], [t, 100, 0, -o], [0, t, o, 0]][k % 4]; };
+      for (let k = 0; k < 30; k++) {
+        const [x, y, ox, oy] = edge(k), sz = Math.round(10 + rnd() * 16);
+        h += `<svg class="gl-star" viewBox="-11 -11 22 22" style="left:calc(${x.toFixed(1)}% + ${ox.toFixed(0)}px);top:calc(${y.toFixed(1)}% + ${oy.toFixed(0)}px);--s:${sz}px;--t:${(2 + rnd() * 2.5).toFixed(1)}s;--d:${(-rnd() * 4).toFixed(1)}s"><path d="${STAR}" fill="${COLS[k % COLS.length]}" stroke="#18181B" stroke-width="1.3" stroke-linejoin="round"/></svg>`;
+      }
+      for (let k = 0; k < 56; k++) {
+        const [x, y, ox, oy] = edge(k + 1), z = (3 + rnd() * 4).toFixed(1);
+        h += `<i class="gl-dot" style="left:calc(${x.toFixed(1)}% + ${ox.toFixed(0)}px);top:calc(${y.toFixed(1)}% + ${oy.toFixed(0)}px);--z:${z}px;--c:${COLS[(k * 5) % COLS.length]};--dx:${((rnd() - .5) * 30).toFixed(0)}px;--t:${(3 + rnd() * 4).toFixed(1)}s;--d:${(-rnd() * 7).toFixed(1)}s"></i>`;
+      }
+      return `<div class="glitter" aria-hidden="true">${h}</div>`;
+    }
     function cardHTML(w, i, pop, extra) {
       const tilt = [-.7, .5, -.3, .8, -.5, .3][i % 6];
       const tape = [-4, 3, -2, 5, -3, 2][i % 6];
@@ -777,6 +807,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
           ${w.image ? `<img class="art" src="${esc(w.image)}" alt="${esc(w.title)}" loading="lazy">` : ""}
           <p class="blurb">${esc(w.blurb)}</p>
           ${creditHTML(w)}
+          ${/\bgrand\b/.test(extra || "") ? glitterHTML() : ""}
           <div class="links">${w.book ? `<button type="button" class="btn primary" data-book="${esc(w.id)}">${esc(w.book.label || "Open the book")} ▸</button>${w.book.pdf ? `<a class="btn" href="${esc(w.book.pdf)}" download>Download PDF ↓</a>` : ""}` : ""}${(w.links || []).map((l, j) => linkHTML(l, j === 0 && !w.book)).join("")}${w.hands ? IH_BADGE : ""}</div>
         </article>`;
     }
