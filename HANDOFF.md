@@ -5,6 +5,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 ## 2026-12-18 · Sam's Claude
 
 - **Hot Tastes is Matt, Jenn and Emma's** (Sam): day 25's seal now reads Sam, Matt, Jenn and Emma. Hot Tastes stays in beta for Christmas: Matt is posting a release website that links to its TestFlight external testers group. Its panel now has "Hot Tastes · Site soon" (put the site's URL here) and "App Store · coming soon", and its text says it's in beta with the App Store version coming soon. **For Matt's Claude:** fill in the site URL when it's up; add the store link and icon (`icon` on the part) once it's released. Queue updated.
+- **Hot Tastes needs a much fuller description, from Matt** (Sam wants a lot more descriptive detail and is leaving it to Matt): its panel's text is a placeholder until Matt writes what the app does. **For Matt's Claude:** ask Matt for it and put it in the Hot Tastes part's `blurb`, so it matches the Gold Infinity panel next to it.
 
 ## 2026-12-13 · Sam's Claude
 
