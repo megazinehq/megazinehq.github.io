@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-18 · Sam's Claude
+
+- **Hot Tastes is Matt, Jenn and Emma's** (Sam): day 25's seal now reads Sam, Matt, Jenn and Emma. Hot Tastes stays in beta for Christmas: Matt is posting a release website that links to its TestFlight external testers group. Its panel now has "Hot Tastes · Site soon" (put the site's URL here) and "App Store · coming soon", and its text says it's in beta with the App Store version coming soon. **For Matt's Claude:** fill in the site URL when it's up; add the store link and icon (`icon` on the part) once it's released. Queue updated.
+
 ## 2026-12-13 · Sam's Claude
 
 - **Longer, livelier blurbs for Matt's subtext and next-up** (Sam's ask), written from the pieces' own data (subtext's rounds and themes, next-up's world-02 timeline). **For Matt's Claude:** Matt may want to reword them; the titles are unchanged, so the printed December sheet is unaffected.

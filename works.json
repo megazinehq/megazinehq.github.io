@@ -477,7 +477,8 @@
       "makers": [
         "Sam",
         "Matt",
-        "Jenn"
+        "Jenn",
+        "Emma"
       ],
       "platform": "iPhone, Web",
       "blurb": "Two for Christmas, a film camera that runs the chemistry and a wine app, plus a bonus film of how this zine came to be.",
@@ -503,12 +504,17 @@
         },
         {
           "title": "Hot Tastes",
-          "blurb": "Matt and Jenn's app for wine.",
+          "blurb": "Matt, Jenn and Emma's app for wine. It's in beta while it bakes a little longer: the site has the link to join its testers on TestFlight, and the App Store version is coming soon.",
           "links": [
+            {
+              "label": "Hot Tastes",
+              "url": null,
+              "status": "Site soon"
+            },
             {
               "label": "App Store",
               "url": null,
-              "status": "soon"
+              "status": "coming soon"
             }
           ]
         }
