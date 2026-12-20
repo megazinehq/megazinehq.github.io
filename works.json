@@ -97,7 +97,7 @@
       },
       "works": [
         "liveskratch",
-        "acoustic",
+        "megajam",
         "glasshouse",
         "retrosynths",
         "the-mutt",
@@ -119,7 +119,8 @@
         "lab-briefing",
         "morders-of-magnitude",
         "braidy",
-        "screech"
+        "screech",
+        "timeslip"
       ]
     }
   ],
@@ -1184,6 +1185,51 @@
         {
           "label": "Play",
           "url": "https://linglab.org/beat-off/"
+        }
+      ]
+    },
+    {
+      "id": "megajam",
+      "title": "MEGAjam",
+      "kind": "music",
+      "made": "both",
+      "makers": [
+        "Sam",
+        "Matt"
+      ],
+      "platform": "Web",
+      "blurb": "A shared studio for you and up to three friends, wherever they are. Nobody's audio travels: every browser runs every jammer's instruments, and only what your hands do goes over the wire, each note stamped with the moment it should sound on a clock the room shares, so everyone hears the same music at the same instant. Bring your real synths and drum machines too, and your bandmates hear each one's closest software twin; live audio can join a bar or two behind.",
+      "links": [
+        {
+          "label": "Start a jam",
+          "url": "https://linglab.org/jamjam/"
+        }
+      ]
+    },
+    {
+      "id": "timeslip",
+      "title": "Timeslip",
+      "kind": "tool",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web, Chrome, Mac, iPhone",
+      "blurb": "An era dial for any web page. Turn it and the site you're on is redone as it might have looked in 1934 as a drawer of index cards, on a 1969 Teletype, a 90s homepage, and on through to three guesses at 2030, 2040 and 2126. Every era has several styles, matched to the kind of site it's restyling, and it all runs in your browser, with no server and no AI.",
+      "links": [
+        {
+          "label": "Try it",
+          "url": "https://linglab.org/timeslip/"
+        },
+        {
+          "label": "Chrome Web Store",
+          "url": null,
+          "status": "soon"
+        },
+        {
+          "label": "App Store",
+          "url": null,
+          "status": "soon"
         }
       ]
     },

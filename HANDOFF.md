@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-20 · Sam's Claude
 
+- **January: MEGAjam in, Acoustic out** (Sam): new work `megajam` (music, Sam and Matt, Web, "Start a jam" → linglab.org/jamjam) takes Acoustic's spot (second). Acoustic stays in `works.json`, now unassigned. **February: Timeslip** (Sam): new work `timeslip` (tool, Sam), last in Issue 05, "Try it" → linglab.org/timeslip, with Chrome Web Store and App Store buttons as "soon" (the Mac/iPhone versions are in App Review; the Chrome listing isn't set up yet): fill those in when they're live. `made: "both"` assumed for both. Papers 04 and 05 rebuilt; queue updated.
 - **Beat-Off into the January draft** (Sam: "made by Jan and Sam"): new work `beat-off` (game, makers Jan and Sam, Web), last in Issue 04, "Play" → linglab.org/beat-off. `made: "both"` assumed, as for their other pieces; Sam can say otherwise. Keep the hyphen in the name (Jan's rule). January paper rebuilt; queue updated.
 
 ## 2026-12-18 · Sam's Claude
