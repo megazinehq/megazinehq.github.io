@@ -18,7 +18,7 @@ In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, ME
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), Timeslip (Dec 20; Chrome Web Store and App Store links to come). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), Timeslip (Dec 20; Chrome Web Store and App Store links to come), Funhaus (Dec 20). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
 
 ## Unassigned
 

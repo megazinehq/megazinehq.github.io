@@ -120,7 +120,8 @@
         "morders-of-magnitude",
         "braidy",
         "screech",
-        "timeslip"
+        "timeslip",
+        "funhaus"
       ]
     }
   ],
@@ -1230,6 +1231,23 @@
           "label": "App Store",
           "url": null,
           "status": "soon"
+        }
+      ]
+    },
+    {
+      "id": "funhaus",
+      "title": "Funhaus",
+      "kind": "toy",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "An eight-sided room lined with mirrors, physically modelled. Each mirror is glass over silver, so the reflections get darker and greener the deeper they go, and each panel's slight tilt doubles at every bounce, so the far images drift and warp. You walk through it as a cart stacked with old tube TVs showing your own camera, and the room's sound is worked out from its shape. Swap in a mirror-ball sphere or a room walled with screens, try it in VR, go online and meet other people's carts, or spar with a bot.",
+      "links": [
+        {
+          "label": "Walk in",
+          "url": "https://linglab.org/funhaus/"
         }
       ]
     },
