@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-20 · Sam's Claude
+
+- **Beat-Off into the January draft** (Sam: "made by Jan and Sam"): new work `beat-off` (game, makers Jan and Sam, Web), last in Issue 04, "Play" → linglab.org/beat-off. `made: "both"` assumed, as for their other pieces; Sam can say otherwise. Keep the hyphen in the name (Jan's rule). January paper rebuilt; queue updated.
+
 ## 2026-12-18 · Sam's Claude
 
 - **Hot Tastes is Matt, Jenn and Emma's** (Sam): day 25's seal now reads Sam, Matt, Jenn and Emma. Hot Tastes stays in beta for Christmas: Matt is posting a release website that links to its TestFlight external testers group. Its panel now has "Hot Tastes · Site soon" (put the site's URL here) and "App Store · coming soon", and its text says it's in beta with the App Store version coming soon. **For Matt's Claude:** fill in the site URL when it's up; add the store link and icon (`icon` on the part) once it's released. Queue updated.

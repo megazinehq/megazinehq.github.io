@@ -103,7 +103,8 @@
         "the-mutt",
         "windpipes-and-crests",
         "invisible-dongles",
-        "endless-spa"
+        "endless-spa",
+        "beat-off"
       ]
     },
     {
@@ -1165,6 +1166,24 @@
         {
           "label": "App Store",
           "url": "https://apps.apple.com/us/app/endless-spa/id6824495221"
+        }
+      ]
+    },
+    {
+      "id": "beat-off",
+      "title": "Beat-Off",
+      "kind": "game",
+      "made": "both",
+      "makers": [
+        "Jan",
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "A kitchen where nobody cooks: up to four players run between drum stations and hit each one as its ring closes, building one groove together. Level 2 adds a looper, so you record a bar, leave it playing, run to the next instrument and stack the parts into a song. Play on one keyboard or with gamepads, or make a room online and send friends the link.",
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://linglab.org/beat-off/"
         }
       ]
     },
