@@ -20,6 +20,10 @@ In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, ME
 
 In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), Timeslip (Dec 20; Chrome Web Store and App Store links to come), Funhaus (Dec 20), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
 
+## Issue 06 · March 2027
+
+In `works.json` as a draft: MAGAzine (Dec 21). Nothing else waiting.
+
 ## Unassigned
 
 - **Acoustic**, Sam, both, live. In `works.json`, no issue; taken out of January on Dec 20 (MEGAjam took its place).

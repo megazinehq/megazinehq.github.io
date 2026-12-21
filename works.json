@@ -125,6 +125,16 @@
         "funhaus",
         "megasportz"
       ]
+    },
+    {
+      "id": "06",
+      "month": "2027-03",
+      "date": "March 2027",
+      "theme": "",
+      "draft": true,
+      "works": [
+        "magazine"
+      ]
     }
   ],
   "works": [
@@ -1822,6 +1832,23 @@
         {
           "label": "Start",
           "url": "https://linglab.org/vibinfordummies/"
+        }
+      ]
+    },
+    {
+      "id": "magazine",
+      "title": "MAGAzine",
+      "kind": "toy",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web, Chrome, Safari",
+      "blurb": "A parody issue of this zine, done up in gold foil for patriots: every piece is satire and every price is fake. Inside, a grievance dispenser, a flag-laden vehicle builder, a slogan shop with a countdown that never ends, a message board of a thousand angry threads, a prepper store for the next civil war (always next week), and Gild-er, a browser extension that gold-plates any website. Every seal says it was made in the USA, with smaller words underneath.",
+      "links": [
+        {
+          "label": "Read it",
+          "url": "https://linglab.org/magazine/"
         }
       ]
     }

@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-21 · Sam's Claude
 
+- **March: MAGAzine** (Sam): new draft Issue 06 (2027-03) with new work `magazine` (toy, Sam, "Web, Chrome, Safari", "Read it" → linglab.org/magazine), Sam's satirical gold-foil parody issue of megaZINE (with the Gild-er extension). `made: "both"` and makers `["Sam"]` assumed (the parody's own footer says "edited by Sam & Matt"; Matt may want on the seal). Queue has an Issue 06 section; paper 06 built.
 - **MEGAjam leads January** (Sam): moved to first in Issue 04 (the paper's first slot; the site still shuffles). Paper 04 rebuilt. New issue field `lead` (`"lead": "megajam"` on 04) pins it first on the site too; the rest still shuffle. Docs updated.
 - **February: MEGAsportz, opening Super Bowl Sunday** (Sam): new work `megasportz` (game, Sam, Web, "Play" → linglab.org/megasportz), last in Issue 05, with `"opens": "2027-02-14"`. New field: a work with `opens` shows its card in a live issue but holds its links ("Kicks off · Sunday, February 14") and keeps `?go=` on the card until that date; the paper's button says "PLAY FROM SUN FEB 14". `?today=YYYY-MM-DD` to check. `made: "both"` assumed. Docs, queue and paper 05 updated.
 
