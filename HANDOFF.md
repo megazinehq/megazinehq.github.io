@@ -4,7 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-21 · Sam's Claude
 
-- **MEGAjam leads January** (Sam): moved to first in Issue 04 (the paper's first slot; the site still shuffles). Paper 04 rebuilt.
+- **MEGAjam leads January** (Sam): moved to first in Issue 04 (the paper's first slot; the site still shuffles). Paper 04 rebuilt. New issue field `lead` (`"lead": "megajam"` on 04) pins it first on the site too; the rest still shuffle. Docs updated.
 - **February: MEGAsportz, opening Super Bowl Sunday** (Sam): new work `megasportz` (game, Sam, Web, "Play" → linglab.org/megasportz), last in Issue 05, with `"opens": "2027-02-14"`. New field: a work with `opens` shows its card in a live issue but holds its links ("Kicks off · Sunday, February 14") and keeps `?go=` on the card until that date; the paper's button says "PLAY FROM SUN FEB 14". `?today=YYYY-MM-DD` to check. `made: "both"` assumed. Docs, queue and paper 05 updated.
 
 ## 2026-12-20 · Sam's Claude
