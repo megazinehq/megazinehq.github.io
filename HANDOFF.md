@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-21 · Sam's Claude
+
+- **February: MEGAsportz, opening Super Bowl Sunday** (Sam): new work `megasportz` (game, Sam, Web, "Play" → linglab.org/megasportz), last in Issue 05, with `"opens": "2027-02-14"`. New field: a work with `opens` shows its card in a live issue but holds its links ("Kicks off · Sunday, February 14") and keeps `?go=` on the card until that date; the paper's button says "PLAY FROM SUN FEB 14". `?today=YYYY-MM-DD` to check. `made: "both"` assumed. Docs, queue and paper 05 updated.
+
 ## 2026-12-20 · Sam's Claude
 
 - **February: Funhaus** (Sam): new work `funhaus` (toy, Sam, Web), last in Issue 05, "Walk in" → linglab.org/funhaus. `made: "both"` assumed. Paper 05 rebuilt; queue updated.

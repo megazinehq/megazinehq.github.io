@@ -121,7 +121,8 @@
         "braidy",
         "screech",
         "timeslip",
-        "funhaus"
+        "funhaus",
+        "megasportz"
       ]
     }
   ],
@@ -1248,6 +1249,25 @@
         {
           "label": "Walk in",
           "url": "https://linglab.org/funhaus/"
+        }
+      ]
+    },
+    {
+      "id": "megasportz",
+      "title": "MEGAsportz",
+      "kind": "game",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "opens": "2027-02-14",
+      "opensNote": "Kicks off on the Sunday of the big game.",
+      "blurb": "Every sport is a pile of unnecessary obstacles, and this makes new piles. Eighty-two real sports sit on a map, close together when they share rules; tap a gap between them and their rules blend into a sport nobody plays, with a rulebook that says where each rule came from and why it exists at all (safety, history, class, money, TV), a kit inherited the same way, and a crowd anthem built from the music of the places its pieces came from. Then watch a match, play the computer or play a friend online. Slide the year back to blend only the sports that existed then, or switch to a world map and blend by place.",
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://linglab.org/megasportz/"
         }
       ]
     },

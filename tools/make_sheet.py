@@ -243,6 +243,10 @@ def work_block(c, wid, y_top, qr_size, big=False):
     pending = [l for l in w["links"] if not l.get("url")]
     first = w.get("go") or (live[0] if live else None) or ({"label": w["book"].get("label", "Open the book")} if w.get("book") else None)  # where ?go=<id> lands
     cta = [(first["label"].upper() + " →", True)] if first else []
+    if first and w.get("opens"):                     # opens after the issue does: the code shows the card until then
+        import datetime
+        od = datetime.date.fromisoformat(w["opens"])
+        cta[0] = (f"{first['label'].upper()} FROM {od.strftime('%a %b').upper()} {od.day} →", True)
     cta += [(f"{l['label']}: {l.get('status', 'soon')}", False) for l in pending]
 
     if big:

@@ -234,6 +234,7 @@ main { overflow-x: clip; }
 .btn:hover { background: var(--blue); border-color: var(--blue); color: var(--paper); }
 .btn.pending { border-style: dashed; color: var(--muted); border-color: var(--muted); cursor: default; }
 .btn.pending:hover { background: transparent; }
+.clip.soon .btn.pending { border-color: var(--pink); color: var(--pink); font-weight: 700; }
 
 /* Stacks */
 .stacks { list-style: none; margin: 0; padding: 0 0 12px; border-top: 2px solid var(--toner); }
@@ -674,6 +675,13 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
   const giftAsked = parseInt(q.get("gift"), 10) || 0;   // an advent gift's code on the paper: ?issue=NN&gift=N
   let openBookId = null;
   let focusId = q.get("w") || (!hm && hash ? hash : null);
+  // A work can open later than its issue: "opens": "YYYY-MM-DD" (viewer's local date). Until then its card shows,
+  // but its buttons wait, and the paper's code lands on the card. ?today=YYYY-MM-DD pretends a date, for checking.
+  const TODAY = (() => { const t = q.get("today"); if (/^\d{4}-\d\d-\d\d$/.test(t || "")) return t;
+    const n = new Date(); return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`; })();
+  const notYet = (w) => !!(w && w.opens && TODAY < w.opens);
+  const opensSay = (w) => { const [y, m, dd] = w.opens.split("-").map(Number);
+    return new Date(y, m - 1, dd).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }); };
 
   function linkHTML(l, primary) {
     if (l.url && l.video) return `<button type="button" class="btn${primary ? " primary" : ""}" data-video="${esc(l.url)}" data-vlabel="${esc(l.label)}">${esc(l.label)} ▸</button>`;
@@ -721,7 +729,8 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     if (go && byId[go]) {
       track(`/scan/${go}`, `Scan: ${byId[go].title}`, true);
       const live = (byId[go].go && byId[go].go.url ? byId[go].go : null) || (byId[go].links || []).find((l) => l.url);
-      if (live) { location.replace(live.url); return; }
+      if (notYet(byId[go])) focusId = go;            // not open yet: show its card instead
+      else if (live) { location.replace(live.url); return; }
       if (byId[go].book) focusId = go, openBookId = go;
     }
     // Issues go live on the first of their month (viewer's local time); drafts and empty issues never show.
@@ -826,6 +835,11 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
       return `<div class="glitter" aria-hidden="true">${h}</div>`;
     }
     function cardHTML(w, i, pop, extra) {
+      if (notYet(w)) {                               // opens later: same card, no way in yet
+        w = Object.assign({}, w, { links: [{ label: "Kicks off", url: null, status: opensSay(w) }], go: undefined,
+          parts: w.parts && w.parts.map((pt) => Object.assign({}, pt, { links: [] })), blurb: (w.opensNote ? w.opensNote + " " : "") + w.blurb });
+        extra = ((extra || "") + " soon").trim();
+      }
       const tilt = [-.7, .5, -.3, .8, -.5, .3][i % 6];
       const tape = [-4, 3, -2, 5, -3, 2][i % 6];
       const day = advent && dayOf.get(w.id);
