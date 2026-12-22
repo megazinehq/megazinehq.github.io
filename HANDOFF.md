@@ -5,7 +5,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 ## 2026-12-22 · Sam's Claude
 
 - **Mega-Dino swapped with Garden of Delight** (Sam wanted Mega-Dino as tomorrow's gift): Mega-Dino is now day 23, Garden of Delight day 24. On the printed sheet days 23 and 24 show each other's scrambled names; the codes open the right cards. Paper rebuilt.
-- **Hot Tastes has its site** (Sam): the day-25 Hot Tastes panel now links to wines.megazine.org, and its text is written from that page (rating, label/menu research cards, the taste model). Buttons: Hot Tastes (live), TestFlight · Christmas, App Store · coming soon. **For Matt's Claude:** put the TestFlight invite link in on the 25th (or point the Hot Tastes button at the page that carries it), and reword the panel if Matt wants it in his own words. December's paper is unaffected.
+- **Hot Tastes has its site** (Sam): the day-25 Hot Tastes panel now links to wines.megazine.org, and its text is written from that page (rating, label/menu research cards, the taste model). Buttons: Hot Tastes (live), TestFlight · Christmas, App Store · coming soon. Its icon (from the site's touch icon, `media/hot-tastes-icon.webp`, 180 px scaled to 256) now sits on the panel, linking to the site; swap in the 1024 px App Store art when Matt has it. **For Matt's Claude:** put the TestFlight invite link in on the 25th (or point the Hot Tastes button at the page that carries it), and reword the panel if Matt wants it in his own words. December's paper is unaffected.
 
 ## 2026-12-21 · Sam's Claude
 
