@@ -556,13 +556,19 @@
         "label": "Gold Infinity",
         "url": "https://apps.apple.com/us/app/gold-infinity/id6844732173"
       },
-      "links": [
-        {
-          "label": "Bonus: The Birth of megaZINE",
-          "url": "media/birth-of-megazine.mp4",
-          "video": true
-        }
-      ]
+      "links": [],
+      "bonus": {
+        "title": "The Birth of megaZINE",
+        "length": "one minute",
+        "video": "media/birth-of-megazine.mp4",
+        "blurb": "How this zine came to be: it starts in a pixel land between money and doom, and climbs through 3D and 4D until the page stands up.",
+        "frames": [
+          "media/birth-frame-12.webp",
+          "media/birth-frame-25.webp",
+          "media/birth-frame-40.webp",
+          "media/birth-frame-55.webp"
+        ]
+      }
     },
     {
       "id": "titanosaur",

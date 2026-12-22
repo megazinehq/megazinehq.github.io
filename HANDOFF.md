@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-22 · Sam's Claude
 
+- **The bonus film on day 25 is its own strip now** (Sam): new card field `bonus` (title, length, video, blurb, frames); the Birth of megaZINE button became a dark film-reel strip under both panels with four stills (`media/birth-frame-*.webp`), "Bonus film · one minute", and Watch. Docs updated.
 - **Sparkling titles on day 25** (Sam): new part field `ink` (three colours from the piece's icon); Gold Infinity's title shines in its icon's golds, Hot Tastes' in its wine, magenta and purple. Docs updated.
 - **Mega-Dino swapped with Garden of Delight** (Sam wanted Mega-Dino as tomorrow's gift): Mega-Dino is now day 23, Garden of Delight day 24. On the printed sheet days 23 and 24 show each other's scrambled names; the codes open the right cards. Paper rebuilt.
 - **Hot Tastes has its site** (Sam): the day-25 Hot Tastes panel now links to wines.megazine.org, and its text is written from that page (rating, label/menu research cards, the taste model). Buttons: Hot Tastes (live), TestFlight · Christmas, App Store · coming soon. Its icon (from the site's touch icon, `media/hot-tastes-icon.webp`, 180 px scaled to 256) now sits on the panel, linking to the site; swap in the 1024 px App Store art when Matt has it. **For Matt's Claude:** put the TestFlight invite link in on the 25th (or point the Hot Tastes button at the page that carries it), and reword the panel if Matt wants it in his own words. December's paper is unaffected.

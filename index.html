@@ -453,6 +453,23 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 .clip.grand h3 { font-size: clamp(1.6rem, 3.4vw, 2.6rem); }
 @media (min-width: 760px) { .clip.grand > .blurb:not(.intro) { columns: 2 20rem; column-gap: 36px; } }
 /* a card in parts: one panel per piece, side by side, each with its own icon, text and links; the card's own links sit under them all */
+.bonus { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 18px; width: 100%; margin-top: 4px; padding: 12px; cursor: pointer;
+  background: #141210; color: #f4efe4; border-radius: 3px; box-shadow: 0 2px 0 rgba(0,0,0,.25); transform: rotate(-.4deg); transition: transform .2s; }
+.bonus:hover, .bonus:focus-visible { transform: rotate(0deg) scale(1.01); }
+.bonus:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.bonus .reel { position: relative; display: flex; gap: 4px; flex: none; padding: 11px 4px; background: #000;
+  background-image: radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px), radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px);
+  background-size: 11px 11px; background-position: 3px 0, 3px 100%; background-repeat: repeat-x; }
+.bonus .reel img { display: block; height: 72px; width: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.bonus .play { position: absolute; inset: 0; display: grid; place-items: center; font-size: 1.6rem; color: #fff; text-shadow: 0 0 12px rgba(0,0,0,.9); opacity: .9; transition: transform .2s; }
+.bonus:hover .play { transform: scale(1.2); }
+.bonus .btext { display: flex; flex-direction: column; gap: 3px; min-width: 0; flex: 1; }
+@media (max-width: 1100px) { .bonus .reel img:nth-child(n+4) { display: none; } }
+.bonus .bkick { font: 700 .68rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: #ffcf5a; }
+.bonus .btitle { font: 400 1.35rem/1.05 var(--display); }
+.bonus .bblurb { font-size: .92rem; line-height: 1.35; opacity: .85; }
+.bonus .bgo { font: 700 .78rem/1 var(--mono); margin-top: 4px; }
+@media (max-width: 640px) { .bonus { flex-direction: column; align-items: stretch; } .bonus .reel img:nth-child(n+3) { display: none; } .bonus .reel img { height: auto; flex: 1; width: 0; } }
 .parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
 .part { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 1px solid var(--rule); background: color-mix(in srgb, var(--paper) 45%, var(--sheet)); }
 .part h4 { margin: 0; font: 400 1.35rem/1.05 var(--display); }
@@ -853,6 +870,14 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         `<i class="glint" style="left:${x}%;top:${y}%;animation-delay:${t}s"></i>`).join("");
       return `<h4 class="inked" style="--ink-d:${esc(d)};--ink-m:${esc(m)};--ink-l:${esc(l)}"><span>${esc(pt.title)}</span>${glints}</h4>`;
     }
+    // A bonus film on a card, as its own little strip: frames on a reel of film, a title, a line, and play.
+    function bonusHTML(bn) {
+      const frames = (bn.frames || []).map((f) => `<img src="${esc(f)}" alt="" loading="lazy">`).join("");
+      return `<button type="button" class="bonus" data-video="${esc(bn.video)}" data-vlabel="${esc(bn.title)}">
+          <span class="reel" aria-hidden="true">${frames}<span class="play">▶</span></span>
+          <span class="btext"><span class="bkick">Bonus film${bn.length ? " · " + esc(bn.length) : ""}</span><span class="btitle">${esc(bn.title)}</span>${bn.blurb ? `<span class="bblurb">${esc(bn.blurb)}</span>` : ""}<span class="bgo">Watch ▸</span></span>
+        </button>`;
+    }
     function cardHTML(w, i, pop, extra) {
       if (notYet(w)) {                               // opens later: same card, no way in yet
         w = Object.assign({}, w, { links: [{ label: "Kicks off", url: null, status: opensSay(w) }], go: undefined,
@@ -874,6 +899,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
             ${pt.icon ? iconHTML(pt.icon, pt.title) : ""}${inkTitle(pt)}
             ${pt.blurb ? `<p class="blurb">${esc(pt.blurb)}</p>` : ""}
             <div class="links">${(pt.links || []).map((l, j) => linkHTML(l, j === 0)).join("")}</div></section>`).join("")}</div>` : ""}
+          ${w.bonus ? bonusHTML(w.bonus) : ""}
           ${creditHTML(w)}
           ${/\bgrand\b/.test(extra || "") ? glitterHTML() : ""}
           <div class="links">${w.book ? `<button type="button" class="btn primary" data-book="${esc(w.id)}">${esc(w.book.label || "Open the book")} ▸</button>${w.book.pdf ? `<a class="btn" href="${esc(w.book.pdf)}" download>Download PDF ↓</a>` : ""}` : ""}${(w.links || []).map((l, j) => linkHTML(l, j === 0 && !w.book)).join("")}${w.hands ? IH_BADGE : ""}</div>
