@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-22 · Sam's Claude
+
+- **Hot Tastes has its site** (Sam): the day-25 Hot Tastes panel now links to wines.megazine.org, and its text is written from that page (rating, label/menu research cards, the taste model). Buttons: Hot Tastes (live), TestFlight · Christmas, App Store · coming soon. **For Matt's Claude:** put the TestFlight invite link in on the 25th (or point the Hot Tastes button at the page that carries it), and reword the panel if Matt wants it in his own words. December's paper is unaffected.
+
 ## 2026-12-21 · Sam's Claude
 
 - **March: MAGAzine** (Sam): new draft Issue 06 (2027-03) with new work `magazine` (toy, Sam, "Web, Chrome, Safari", "Read it" → linglab.org/magazine), Sam's satirical gold-foil parody issue of megaZINE (with the Gild-er extension). `made: "both"` and makers `["Sam"]` assumed (the parody's own footer says "edited by Sam & Matt"; Matt may want on the seal). Queue has an Issue 06 section; paper 06 built.

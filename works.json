@@ -519,12 +519,16 @@
         },
         {
           "title": "Hot Tastes",
-          "blurb": "Matt, Jenn and Emma's app for wine. It's in beta while it bakes a little longer: the site has the link to join its testers on TestFlight, and the App Store version is coming soon.",
+          "blurb": "Matt, Jenn and Emma's iPhone journal for the wine and sake you drink. Rate a glass from 0 to 5 in a few taps and add notes, photos, where you were and who poured; point the camera at a label or a whole wine list and in about a minute you get a card on who made it, how, and what it should taste like. Underneath, a memory model from cognitive science treats every bottle you rate as an example and predicts how much you'll like a new one before you open it. It's in beta: testers can join on TestFlight from Christmas, and the App Store version is coming soon.",
           "links": [
             {
               "label": "Hot Tastes",
+              "url": "https://wines.megazine.org/"
+            },
+            {
+              "label": "TestFlight",
               "url": null,
-              "status": "Site soon"
+              "status": "Christmas"
             },
             {
               "label": "App Store",
