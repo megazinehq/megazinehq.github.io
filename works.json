@@ -500,6 +500,11 @@
       "parts": [
         {
           "title": "Gold Infinity",
+          "ink": [
+            "#845c1e",
+            "#deac44",
+            "#fee494"
+          ],
           "icon": {
             "src": "media/gold-infinity-icon.webp",
             "label": "",
@@ -519,6 +524,11 @@
         },
         {
           "title": "Hot Tastes",
+          "ink": [
+            "#9b2d51",
+            "#c0418a",
+            "#c695ec"
+          ],
           "icon": {
             "src": "media/hot-tastes-icon.webp",
             "url": "https://wines.megazine.org/"
