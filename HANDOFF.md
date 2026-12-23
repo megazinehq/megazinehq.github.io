@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **LiveSkratch blurb is fuller** (Sam): rolling tape, needle, on-screen platter, songs and videos in the app. First sentence unchanged, so the paper reads the same.
 - **Shmups into January** (Sam): new work `shmups` (game, Matt, hands + Claude, "iPhone, iPad"), 10th in Issue 04; "Join the beta" → shmups.megazine.org/beta, "App Store · coming soon". Blurb is from the site's opening (one white square that collects its ship). **For Matt's Claude:** add the App Store link and icon when it's out, and reword if Matt wants. Paper 04 rebuilt.
 - **January trimmed to 9** (Sam): RetroSynths moved to March (Issue 06). Invisible Dongles is now just a second link on the Windpipes and Crests card, with one sentence in its blurb crediting Jan and Sam (panels looked messy; the card's seal is Jan's alone again, no Hands mark); `invisible-dongles` stays in works.json, out of every issue, so any handed-out code still redirects. Its blurb no longer says "the first two": it lists the eight dongles and the four apps that take them. Papers 04 and 06 rebuilt.
 - **January goes live by itself on the 1st, and rolls** (Sam): `"draft"` is off Issue 04. The lineup isn't closed: new pieces are added during January as they come in, at the end of `works`, and show on the site as soon as they're pushed. The 12th fills the folded booklet; from the 13th on, the paper gets its back side. Paper already handed out keeps working, since codes go by work id.
