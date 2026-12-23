@@ -18,7 +18,7 @@ An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 ar
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), Braidy (App Store link to come; moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), Funhaus (Dec 20), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday), Helloween (Sam, Dec 23). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), Braidy (App Store link to come; moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday), Helloween (Sam, Dec 23). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
 
 ## Issue 06 · March 2027
 

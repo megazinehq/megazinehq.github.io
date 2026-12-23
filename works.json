@@ -123,7 +123,6 @@
         "lab-briefing",
         "braidy",
         "screech",
-        "funhaus",
         "megasportz",
         "helloween"
       ]
@@ -1106,11 +1105,15 @@
       ],
       "platform": "Web",
       "hands": true,
-      "blurb": "A night garden inside a bubble drifting through space, where black holes drink the light as you walk among the plants. Up to six people can be in it at once, planting, building a dry stone wall, and shooting each other: there are guns. It links to Shred Hole, so anything you pipe in there arrives in the garden as building supplies, and one day the way on leads to World Builder.",
+      "blurb": "A night garden inside a bubble drifting through space, where black holes drink the light as you walk among the plants. Up to six people can be in it at once, planting, building a dry stone wall, and shooting each other: there are guns. It links to Shred Hole, so anything you pipe in there arrives in the garden as building supplies, and one day the way on leads to World Builder. Bonus: Funhaus, an eight-sided room lined with mirrors that you roll through as a cart stacked with old tube TVs showing your own camera.",
       "links": [
         {
           "label": "Enter",
           "url": "https://linglab.org/blackhole/"
+        },
+        {
+          "label": "Bonus: Funhaus",
+          "url": "https://linglab.org/funhaus/"
         }
       ]
     },
