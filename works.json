@@ -1933,8 +1933,8 @@
       "makers": [
         "Matt"
       ],
-      "platform": "iPhone",
-      "blurb": "An endless stream of acid that writes itself. The app makes the music by rule as it plays, and the track can keep evolving for as long as you leave it on.",
+      "platform": "iPhone, Mac",
+      "blurb": "An endless stream of acid that writes itself. One groove runs into the next without a stop: each grows from a seed, plays for a minute or two, and hands over through one of 23 kinds of transition. Give a groove stars and the box learns your taste, drawing more of what you rate highly, while an Adventure slider sets how far it strays. You can also step in: mute voices, sweep the filter, change the tempo, drop in your own samples, or loop a groove and play it on a grid. Keep the good ones, record what you hear, or send a groove to someone as a link.",
       "links": [
         {
           "label": "TestFlight",
