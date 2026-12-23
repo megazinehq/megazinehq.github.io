@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **Bulge into the January draft** (Sam): new work `bulge` (toy, Sam, Web), last in Issue 04 (11 of 12 on the paper, so it sits on page 2), "Inflate" → linglab.org/bulge. `made: "both"` assumed. It's gory, and the blurb says so. Paper 04 rebuilt; queue updated. Issue 04 still has `"draft": true`: it has to come off before January 1 for the issue to go live.
 - **Topple House into the January draft** (Sam): was hidden with no link; now last in Issue 04 (10 of 12 on the paper), "Play" → linglab.org/topple-house. Blurb rewritten to match the game as it is now, and to lead with the musical side for Jamuary. Paper 04 rebuilt; queue updated.
 
 ## 2026-12-22 · Sam's Claude

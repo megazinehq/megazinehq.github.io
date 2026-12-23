@@ -106,7 +106,8 @@
         "invisible-dongles",
         "endless-spa",
         "beat-off",
-        "topple-house"
+        "topple-house",
+        "bulge"
       ]
     },
     {
@@ -1227,6 +1228,23 @@
         {
           "label": "Play",
           "url": "https://linglab.org/beat-off/"
+        }
+      ]
+    },
+    {
+      "id": "bulge",
+      "title": "Bulge",
+      "kind": "toy",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "Inflate a brain that's still in its skull until it squeezes out of the eyes, nose and ears. Brain and skull both come from one real head scan, and you can load your own. Turn on the webcam and the skull does what your head does, or wear it: your own live face splits open and the brain comes out through it. Scans and video stay in your browser. Gory.",
+      "links": [
+        {
+          "label": "Inflate",
+          "url": "https://linglab.org/bulge/"
         }
       ]
     },
