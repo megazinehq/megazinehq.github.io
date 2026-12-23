@@ -1293,12 +1293,11 @@
           "url": "https://linglab.org/timeslip/"
         },
         {
-          "label": "Chrome Web Store",
-          "url": null,
-          "status": "soon"
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/timeslip-web-time-machine/id6849721629"
         },
         {
-          "label": "App Store",
+          "label": "Chrome Web Store",
           "url": null,
           "status": "soon"
         }

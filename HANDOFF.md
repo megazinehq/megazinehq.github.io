@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **Timeslip's App Store link is in** (Sam). Still waiting on the Chrome Web Store.
 - **Gold Infinity & Hot Tastes stays on through January** (Sam): the same `gold-infinity` card is in both issues; new issue field `finale` pins it last on January, full width with glitter. Intro now says "Two big ones" instead of "Two for Christmas", since one card serves both months. **For Matt's Claude:** when the TestFlight link goes in, also take "from Christmas Day" out of the Hot Tastes text. Add new January pieces before it. Docs updated, paper 04 rebuilt.
 - **Jamuary & MAGAzine, one card in January** (Sam): the `magazine` work moved from March and now also carries the Jamuary film ("Watch Jamuary" plays it in the popup, "Read MAGAzine" → linglab.org/magazine). 15th in Issue 04. The logo still plays the film too. March is down to RetroSynths. Papers 04 and 06 rebuilt.
 - **FlowScape into January** (Sam): new work `flowscape` (art, Sam, "Web, with a projector"), 14th in Issue 04, beside Escape from the Dungeon on the paper's inside. `made: "both"` assumed. Paper 04 rebuilt.
