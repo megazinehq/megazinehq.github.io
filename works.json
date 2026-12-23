@@ -96,6 +96,12 @@
       },
       "lead": "megajam",
       "finale": "gold-infinity",
+      "changes": {
+        "gold-infinity": {
+          "blurb": "Two big ones, staying on from Christmas: a film camera that runs the chemistry, and a wine app.",
+          "bonus": null
+        }
+      },
       "works": [
         "megajam",
         "liveskratch",
@@ -501,7 +507,7 @@
         "Emma"
       ],
       "platform": "iPhone, Web",
-      "blurb": "Two big ones, a film camera that runs the chemistry and a wine app, plus a bonus film of how this zine came to be.",
+      "blurb": "Two for Christmas, a film camera that runs the chemistry and a wine app, plus a bonus film of how this zine came to be.",
       "parts": [
         {
           "title": "Gold Infinity",

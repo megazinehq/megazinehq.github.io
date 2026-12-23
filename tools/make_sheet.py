@@ -66,6 +66,8 @@ def _pick_issue():
 
 ISSUE = _pick_issue()
 WORKS = {w["id"]: w for w in DATA["works"]}
+for _id, _ch in ISSUE.get("changes", {}).items():      # wording for this issue only
+    WORKS[_id] = {**WORKS[_id], **_ch}
 
 PW, PH = landscape(letter)
 COLS, ROWS = 4, 2
