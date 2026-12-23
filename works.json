@@ -129,7 +129,6 @@
       "draft": true,
       "works": [
         "animal-sanctuary",
-        "verascope",
         "lab-briefing",
         "braidy",
         "screech",
@@ -530,6 +529,13 @@
             {
               "label": "On the web",
               "url": "https://linglab.org/goldinfinity/"
+            },
+            {
+              "label": "Bonus: Verascope, for stereo photos",
+              "url": "https://linglab.org/verascope/",
+              "issues": [
+                "04"
+              ]
             }
           ]
         },

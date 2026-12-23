@@ -792,14 +792,17 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     }
 
     // "changes" on an issue rewords a work for that issue only: {"work-id": {"blurb": "...", "bonus": null}}.
-    const inIssue = issue.works.map((id) => byId[id] && Object.assign({}, byId[id], (issue.changes || {})[id])).filter(Boolean);
+    // A link with "issues": ["04"] shows only when one of those issues is on screen.
+    const here = (ls) => ls && ls.filter((l) => !l.issues || l.issues.includes(issue.id));
+    const inIssue = issue.works.map((id) => byId[id] && Object.assign({}, byId[id], (issue.changes || {})[id])).filter(Boolean)
+      .map((w) => Object.assign(w, { links: here(w.links) }, w.parts && { parts: w.parts.map((pt) => Object.assign({}, pt, { links: here(pt.links) })) }));
     const issued = new Set(inIssue.map((w) => w.id));
 
     // Advent calendar: the issue's works list is the day order (first = the 1st), up to 25.
     // A day's gift can open from that day on (viewer's local time); in a back issue all are open.
     // In a preview, &day=N pretends it is the Nth, and &fresh forgets which gifts this browser opened.
     const advent = !!issue.advent;
-    const slots = advent ? Array.from({ length: 25 }, (_, k) => byId[issue.works[k]] || null) : [];
+    const slots = advent ? Array.from({ length: 25 }, (_, k) => inIssue.find((w) => w.id === issue.works[k]) || null) : [];
     const dayOf = new Map(slots.map((w, k) => [w && w.id, k + 1]));
     let today = 0, calDay = 0;   // calDay: the date (99 once the month is over); today: the last gift that can open
     if (advent) {

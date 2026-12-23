@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **Verascope is a bonus link in January** (Sam): a third button on the Gold Infinity panel, January only (new `issues` field on a link); out of February, its own entry stays. Docs updated, paper 05 rebuilt.
 - **Timeslip's App Store link is in** (Sam). Still waiting on the Chrome Web Store.
 - **Gold Infinity & Hot Tastes stays on through January** (Sam): the same `gold-infinity` card is in both issues; new issue field `finale` pins it last on January, full width with glitter. New issue field `changes` rewords a work for one issue: January drops the Birth of megaZINE film and says "Two big ones, staying on from Christmas"; December keeps the film and "Two for Christmas". **For Matt's Claude:** when the TestFlight link goes in, also take "from Christmas Day" out of the Hot Tastes text. Add new January pieces before it. Docs updated, paper 04 rebuilt.
 - **Jamuary & MAGAzine, one card in January** (Sam): the `magazine` work moved from March and now also carries the Jamuary film ("Watch Jamuary" plays it in the popup, "Read MAGAzine" → linglab.org/magazine). 15th in Issue 04. The logo still plays the film too. March is down to RetroSynths. Papers 04 and 06 rebuilt.
