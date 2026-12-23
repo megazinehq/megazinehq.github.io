@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **Helloween into February** (Sam): new work `helloween` (art, Sam, Web), 10th in Issue 05, "Walk the yard" → linglab.org/helloween. The eight-months-early joke is on purpose. `made: "both"` assumed. Paper 05 rebuilt.
 - **Endless Acid into January** (Sam): new work `endless-acid` (music, Matt), 11th in Issue 04, "TestFlight · link soon". **For Matt's Claude:** please add the TestFlight link, and check the platform ("iPhone, Mac"; seen running on Sam's Mac) and `made` (`"both"` assumed, as on Endless Spa). The blurb is written from the app itself; reword it if Matt wants.
 - **LiveSkratch blurb is fuller** (Sam): rolling tape, needle, on-screen platter, songs and videos in the app. First sentence unchanged, so the paper reads the same.
 - **Shmups into January** (Sam): new work `shmups` (game, Matt, hands + Claude, "iPhone, iPad"), 10th in Issue 04; "Join the beta" → shmups.megazine.org/beta, "App Store · coming soon". Blurb is from the site's opening (one white square that collects its ship). **For Matt's Claude:** add the App Store link and icon when it's out, and reword if Matt wants. Paper 04 rebuilt.

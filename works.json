@@ -124,7 +124,8 @@
         "screech",
         "timeslip",
         "funhaus",
-        "megasportz"
+        "megasportz",
+        "helloween"
       ]
     },
     {
@@ -1940,6 +1941,23 @@
           "label": "TestFlight",
           "url": null,
           "status": "link soon"
+        }
+      ]
+    },
+    {
+      "id": "helloween",
+      "title": "Helloween",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "Halloween is only 8 MONTHS AWAY and it is TIME TO GET PREPARED. This is Sam's real front yard from Halloween 2026, rebuilt in 3D from photos: walk in through the fog, past skeletons kneeling at an altar of stones, red floodlights and a deer skull. Then customize the yard, because the neighbours have already started and you have nothing. Come in with the sound on.",
+      "links": [
+        {
+          "label": "Walk the yard",
+          "url": "https://linglab.org/helloween/"
         }
       ]
     }
