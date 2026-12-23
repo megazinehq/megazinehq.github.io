@@ -1965,13 +1965,13 @@
       "id": "escape-from-the-dungeon",
       "title": "Escape from the Dungeon",
       "kind": "game",
-      "made": "both",
+      "made": "claude",
       "makers": [
         "Oscar",
         "Jan"
       ],
       "platform": "Web, on a computer",
-      "blurb": "A dungeon game made by a kid, Oscar, with help from Jan. You wake up in a cell with nothing but your fists. Punch your way past skeletons, zombies, spiders and snakes, take better weapons off whoever you beat, and get the key from the Warden. Then you're recaptured, three times: a desert temple with mummies, a pirate ship with a sea monster alongside, and a volcano where knights and minotaurs are already fighting each other. The levels are new every run. Wear headphones.",
+      "blurb": "A dungeon game made by a kid: Jan's son Oscar, who vibe coded the whole thing. You wake up in a cell with nothing but your fists. Punch your way past skeletons, zombies, spiders and snakes, take better weapons off whoever you beat, and get the key from the Warden. Then you're recaptured, three times: a desert temple with mummies, a pirate ship with a sea monster alongside, and a volcano where knights and minotaurs are already fighting each other. The levels are new every run. Wear headphones.",
       "links": [
         {
           "label": "Play",

@@ -4,7 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
-- **Escape from the Dungeon into January** (Sam): new work `escape-from-the-dungeon` (game, Oscar & Jan), 13th in Issue 04, so **paper 04 now has a back side: print it duplex**. `made: "both"` assumed. The blurb opens by saying a kid, Oscar, made it (Sam's ask). Keyboard and mouse only, hence "Web, on a computer".
+- **Escape from the Dungeon into January** (Sam): new work `escape-from-the-dungeon` (game, Oscar & Jan), 13th in Issue 04, so **paper 04 now has a back side: print it duplex**. `made: "claude"`: Sam says it is pure vibe coding by Jan's son. The blurb opens by saying a kid, Oscar, made it (Sam's ask). Keyboard and mouse only, hence "Web, on a computer".
 - **Timeslip moved to January, (M)orders of Magnitude out of February** (Sam): January is now 12, which fills the folded booklet (Timeslip on the back cover); a 13th adds the paper's back side. (M)orders of Magnitude is unassigned. Papers 04 and 05 rebuilt.
 - **Helloween into February** (Sam): new work `helloween` (art, Sam, Web), 10th in Issue 05, "Walk the yard" → linglab.org/helloween. The eight-months-early joke is on purpose. `made: "both"` assumed. Paper 05 rebuilt.
 - **Endless Acid into January** (Sam): new work `endless-acid` (music, Matt), 11th in Issue 04, "TestFlight · link soon". **For Matt's Claude:** please add the TestFlight link, and check the platform ("iPhone, Mac"; seen running on Sam's Mac) and `made` (`"both"` assumed, as on Endless Spa). The blurb is written from the app itself; reword it if Matt wants.
