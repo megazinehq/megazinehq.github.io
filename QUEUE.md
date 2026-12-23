@@ -14,11 +14,11 @@ An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 ar
 
 ## Issue 04 · January 2027
 
-**Goes live by itself on January 1** (draft mark off, Dec 23), and pieces keep getting added through the month as they come in: add to `works` and push, and it's on the site. In so far: LiveSkratch, MEGAjam (Sam & Matt, Dec 20, in Acoustic's place), GlassHouse (App Store link in), The Mutt, Windpipes and Crests (Jan; Invisible Dongles is a second link on it, Dec 23), Endless Spa (Matt, Dec 13), Beat-Off (Jan & Sam, Dec 20), Topple House (Dec 23), Bulge (Sam, Dec 23), Shmups (Matt, Dec 23; beta now, App Store link to come), Endless Acid (Matt, Dec 23; waiting on its TestFlight link). Nothing else waiting.
+**Goes live by itself on January 1** (draft mark off, Dec 23), and pieces keep getting added through the month as they come in: add to `works` and push, and it's on the site. In so far: LiveSkratch, MEGAjam (Sam & Matt, Dec 20, in Acoustic's place), GlassHouse (App Store link in), The Mutt, Windpipes and Crests (Jan; Invisible Dongles is a second link on it, Dec 23), Endless Spa (Matt, Dec 13), Beat-Off (Jan & Sam, Dec 20), Topple House (Dec 23), Bulge (Sam, Dec 23), Shmups (Matt, Dec 23; beta now, App Store link to come), Endless Acid (Matt, Dec 23; waiting on its TestFlight link), Timeslip (moved from February, Dec 23; Chrome Web Store and App Store links to come). Nothing else waiting.
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), (M)orders of Magnitude and Braidy (App Store link to come; both moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), Timeslip (Dec 20; Chrome Web Store and App Store links to come), Funhaus (Dec 20), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday), Helloween (Sam, Dec 23). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, Verascope, The Briefing & Metamers (moved from December, Nov 30), Braidy (App Store link to come; moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), Funhaus (Dec 20), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday), Helloween (Sam, Dec 23). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
 
 ## Issue 06 · March 2027
 
@@ -26,6 +26,7 @@ In `works.json` as a draft: MAGAzine (Dec 21), RetroSynths (moved from January, 
 
 ## Unassigned
 
+- **(M)orders of Magnitude**, Sam, both, live. In `works.json`, no issue; taken out of February on Dec 23.
 - **Acoustic**, Sam, both, live. In `works.json`, no issue; taken out of January on Dec 20 (MEGAjam took its place).
 - **Orbitakt**, Sam, both, live. In `works.json`, no issue; taken out of Issue 02 when Ambit (which includes it) took its place.
 - **Titanosaur**, Sam, hands, live. In `works.json`, no issue; taken out of Issue 02 earlier.
