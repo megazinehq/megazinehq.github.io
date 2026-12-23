@@ -105,7 +105,8 @@
         "beat-off",
         "topple-house",
         "bulge",
-        "shmups"
+        "shmups",
+        "endless-acid"
       ]
     },
     {
@@ -1921,6 +1922,24 @@
           "label": "App Store",
           "url": null,
           "status": "coming soon"
+        }
+      ]
+    },
+    {
+      "id": "endless-acid",
+      "title": "Endless Acid",
+      "kind": "music",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "iPhone",
+      "blurb": "An endless stream of acid that writes itself. The app makes the music by rule as it plays, and the track can keep evolving for as long as you leave it on.",
+      "links": [
+        {
+          "label": "TestFlight",
+          "url": null,
+          "status": "link soon"
         }
       ]
     }
