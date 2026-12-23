@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-23 · Sam's Claude
+
+- **Topple House into the January draft** (Sam): was hidden with no link; now last in Issue 04 (10 of 12 on the paper), "Play" → linglab.org/topple-house. Blurb rewritten to match the game as it is now, and to lead with the musical side for Jamuary. Paper 04 rebuilt; queue updated.
+
 ## 2026-12-22 · Sam's Claude
 
 - **The bonus film on day 25 is its own strip now** (Sam): new card field `bonus` (title, length, video, blurb, frames); the Birth of megaZINE button became a dark film-reel strip under both panels with four stills (`media/birth-frame-*.webp`), "Bonus film · one minute", and Watch. Docs updated.

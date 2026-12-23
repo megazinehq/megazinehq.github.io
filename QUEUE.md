@@ -14,7 +14,7 @@ An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 ar
 
 ## Issue 04 · January 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, MEGAjam (Sam & Matt, Dec 20, in Acoustic's place), GlassHouse (App Store link in), RetroSynths (moved back from December, Nov 27), The Mutt, Windpipes and Crests (Jan, Dec 10), Invisible Dongles (Jan & Sam, Dec 10), Endless Spa (Matt, Dec 13), Beat-Off (Jan & Sam, Dec 20). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): LiveSkratch, MEGAjam (Sam & Matt, Dec 20, in Acoustic's place), GlassHouse (App Store link in), RetroSynths (moved back from December, Nov 27), The Mutt, Windpipes and Crests (Jan, Dec 10), Invisible Dongles (Jan & Sam, Dec 10), Endless Spa (Matt, Dec 13), Beat-Off (Jan & Sam, Dec 20), Topple House (Dec 23). Nothing else waiting.
 
 ## Issue 05 · February 2027
 
@@ -29,7 +29,6 @@ In `works.json` as a draft: MAGAzine (Dec 21). Nothing else waiting.
 - **Acoustic**, Sam, both, live. In `works.json`, no issue; taken out of January on Dec 20 (MEGAjam took its place).
 - **Orbitakt**, Sam, both, live. In `works.json`, no issue; taken out of Issue 02 when Ambit (which includes it) took its place.
 - **Titanosaur**, Sam, hands, live. In `works.json`, no issue; taken out of Issue 02 earlier.
-- **Topple House**, Sam, both, missing. Hidden in `works.json`, no link yet.
 - **Solstice**, Sam, both, missing. Hidden in `works.json`, no link yet.
 - **The Palace**, Sam, both, missing. Hidden in `works.json`, no link yet.
 - **Mind Arcade**, Sam, both, missing. Hidden in `works.json`, no link yet.

@@ -105,7 +105,8 @@
         "windpipes-and-crests",
         "invisible-dongles",
         "endless-spa",
-        "beat-off"
+        "beat-off",
+        "topple-house"
       ]
     },
     {
@@ -608,9 +609,13 @@
         "Sam"
       ],
       "platform": "Web",
-      "blurb": "Dominoes, where the levels are rooms of a house: bedroom, kitchen, hallway, stairs. Place them anywhere, preview the fall, then knock it down.",
-      "links": [],
-      "hidden": true
+      "blurb": "A house full of dominoes, where every color is a note, so the line you lay is the tune it plays when it falls. Each of the 13 rooms has a job: ring a bell, burst a piñata, launch a rocket off the roof. Where a line can't reach, use catapults, toy trucks and firecrackers. Freestyle drops the job and hands you every part.",
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://linglab.org/topple-house/"
+        }
+      ]
     },
     {
       "id": "solstice",
