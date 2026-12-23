@@ -104,7 +104,8 @@
         "endless-spa",
         "beat-off",
         "topple-house",
-        "bulge"
+        "bulge",
+        "shmups"
       ]
     },
     {
@@ -1917,6 +1918,28 @@
         {
           "label": "Read it",
           "url": "https://linglab.org/magazine/"
+        }
+      ]
+    },
+    {
+      "id": "shmups",
+      "title": "Shmups",
+      "kind": "game",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "iPhone, iPad",
+      "blurb": "A shooter that starts you as one white square: the bits you touch stick to you and build your first ship, which then fires up at the game's name and flies off. It's in beta: ask to join on the site and the game comes through TestFlight, with an account there to report bugs, ask for features and vote on them. The App Store version is coming soon.",
+      "links": [
+        {
+          "label": "Join the beta",
+          "url": "https://shmups.megazine.org/beta"
+        },
+        {
+          "label": "App Store",
+          "url": null,
+          "status": "coming soon"
         }
       ]
     }
