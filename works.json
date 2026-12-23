@@ -1165,39 +1165,20 @@
       "kind": "sound",
       "made": "both",
       "makers": [
-        "Jan",
-        "Sam"
+        "Jan"
       ],
       "platform": "Web",
-      "blurb": "Jan worked out what a dinosaur's crest sounded like, and then the crest became a plug-in any web app can wear.",
-      "parts": [
+      "blurb": "Hear a dinosaur's crest, worked out by first listening to cranes. Cranes loop their windpipes much like the hollow crest of Parasaurolophus, so one sound model was tuned on a sandhill crane, checked against a whooping crane, then given the crest. Real and simulated calls play side by side; wear headphones, since the dinosaur sits down around 30 to 100 Hz. The crest is also an Invisible Dongle, from Jan and Sam: a small plug-in that lets other web apps speak through it.",
+      "links": [
         {
-          "title": "Windpipes and Crests",
-          "blurb": "Hear a dinosaur's crest, worked out by first listening to cranes. Cranes loop their windpipes much like the hollow crest of Parasaurolophus, so one sound model was tuned on a sandhill crane, checked against a whooping crane, then given the crest. Real and simulated calls play side by side; wear headphones, since the dinosaur sits down around 30 to 100 Hz.",
-          "links": [
-            {
-              "label": "Listen",
-              "url": "https://janbrascamp.github.io/windpipes-and-crests/"
-            }
-          ]
+          "label": "Listen",
+          "url": "https://janbrascamp.github.io/windpipes-and-crests/"
         },
         {
-          "title": "Invisible Dongles",
-          "blurb": "Snap one app's sound engine into another. A dongle is one small file of code: a web page plugs it into its own audio and the sound runs through it there, never leaving the page, and Invisible Hands can turn its knobs from anywhere. The shelf has Jan's crest, which turns your voice into a Parasaurolophus call, plus a pitch shifter, a vocoder, a record scratcher, a glass harp, a music box, a guitar and a satellite synth, and you can chain them in any order. Witness, Rightmare, Nematone and MEGAjam already take them.",
-          "links": [
-            {
-              "label": "Try it",
-              "url": "https://linglab.org/invisibledongles/"
-            }
-          ]
+          "label": "Invisible Dongles",
+          "url": "https://linglab.org/invisibledongles/"
         }
-      ],
-      "links": [],
-      "go": {
-        "label": "Listen",
-        "url": "https://janbrascamp.github.io/windpipes-and-crests/"
-      },
-      "hands": true
+      ]
     },
     {
       "id": "invisible-dongles",
