@@ -907,14 +907,16 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     }
 
     // A fresh order on every visit, so nothing is permanently first or last, except the issue's "lead"
-    // (always first) and the Street Team Pack (always closes the stack). An advent issue keeps its day order.
-    const lead = issue.lead || null;
+    // (always first), its "finale" (last, giant, across the whole row) and the Street Team Pack (closes the stack).
+    // An advent issue keeps its day order.
+    const lead = issue.lead || null, finale = issue.finale || null;
     let order = inIssue.filter((w) => w.id === lead)
-      .concat(shuffled(inIssue.filter((w) => w.id !== "street-team" && w.id !== lead)))
+      .concat(shuffled(inIssue.filter((w) => w.id !== "street-team" && w.id !== lead && w.id !== finale)))
+      .concat(inIssue.filter((w) => w.id === finale && w.id !== lead))
       .concat(inIssue.filter((w) => w.id === "street-team"));
     function drawBoard() {
       const list = order.filter((w) => active === "all" || w.kind === active);
-      $("board").innerHTML = list.map((w, i) => cardHTML(w, i)).join("");
+      $("board").innerHTML = list.map((w, i) => cardHTML(w, i, false, w.id === finale ? "grand" : "")).join("");
     }
     if (advent) setupAdvent(); else drawBoard();
 

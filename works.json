@@ -95,6 +95,7 @@
         "url": "media/jamuary-open.mp4"
       },
       "lead": "megajam",
+      "finale": "gold-infinity",
       "works": [
         "megajam",
         "liveskratch",
@@ -110,7 +111,8 @@
         "timeslip",
         "escape-from-the-dungeon",
         "flowscape",
-        "magazine"
+        "magazine",
+        "gold-infinity"
       ]
     },
     {
@@ -499,7 +501,7 @@
         "Emma"
       ],
       "platform": "iPhone, Web",
-      "blurb": "Two for Christmas, a film camera that runs the chemistry and a wine app, plus a bonus film of how this zine came to be.",
+      "blurb": "Two big ones, a film camera that runs the chemistry and a wine app, plus a bonus film of how this zine came to be.",
       "parts": [
         {
           "title": "Gold Infinity",
@@ -536,7 +538,7 @@
             "src": "media/hot-tastes-icon.webp",
             "url": "https://wines.megazine.org/"
           },
-          "blurb": "Matt, Jenn and Emma's iPhone journal for the wine and sake you drink. Rate a glass from 0 to 5 in a few taps and add notes, photos, where you were and who poured; point the camera at a label or a whole wine list and in about a minute you get a card on who made it, how, and what it should taste like. Underneath, a memory model from cognitive science treats every bottle you rate as an example and predicts how much you'll like a new one before you open it. It's in beta: testers can join on TestFlight from Christmas, and the App Store version is coming soon.",
+          "blurb": "Matt, Jenn and Emma's iPhone journal for the wine and sake you drink. Rate a glass from 0 to 5 in a few taps and add notes, photos, where you were and who poured; point the camera at a label or a whole wine list and in about a minute you get a card on who made it, how, and what it should taste like. Underneath, a memory model from cognitive science treats every bottle you rate as an example and predicts how much you'll like a new one before you open it. It's in beta: testers can join on TestFlight from Christmas Day, and the App Store version is coming soon.",
           "links": [
             {
               "label": "Hot Tastes",
