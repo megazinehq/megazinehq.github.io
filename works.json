@@ -108,7 +108,8 @@
         "shmups",
         "endless-acid",
         "timeslip",
-        "escape-from-the-dungeon"
+        "escape-from-the-dungeon",
+        "flowscape"
       ]
     },
     {
@@ -1979,6 +1980,27 @@
         {
           "label": "Play",
           "url": "https://janbrascamp.github.io/escape-from-the-dungeon/"
+        }
+      ]
+    },
+    {
+      "id": "flowscape",
+      "title": "FlowScape",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web, with a projector",
+      "blurb": "Projections that know the shape of your wall. Point a projector and a camera at a mantelpiece, a bookcase or the corner of a room, let it scan for about 40 seconds, and light starts to grow along the ledges and edges that are really there, with music to match. Or play games that use your wall as the level, or open the ceiling to the real night sky over where you are. No projector? Try it in one of the pretend rooms, from a chapel front to a rock garden. The scan flashes, so look away if that bothers you.",
+      "links": [
+        {
+          "label": "Open",
+          "url": "https://linglab.org/flowscape/"
+        },
+        {
+          "label": "How to set it up",
+          "url": "https://linglab.org/flowscape/setup/"
         }
       ]
     }
