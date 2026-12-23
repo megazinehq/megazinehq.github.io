@@ -109,7 +109,8 @@
         "endless-acid",
         "timeslip",
         "escape-from-the-dungeon",
-        "flowscape"
+        "flowscape",
+        "magazine"
       ]
     },
     {
@@ -135,7 +136,6 @@
       "theme": "",
       "draft": true,
       "works": [
-        "magazine",
         "retrosynths"
       ]
     }
@@ -1893,17 +1893,22 @@
     },
     {
       "id": "magazine",
-      "title": "MAGAzine",
-      "kind": "toy",
+      "title": "Jamuary & MAGAzine",
+      "kind": "art",
       "made": "both",
       "makers": [
         "Sam"
       ],
-      "platform": "Web, Chrome, Safari",
-      "blurb": "A parody issue of this zine, done up in gold foil for patriots: every piece is satire and every price is fake. Inside, a grievance dispenser, a flag-laden vehicle builder, a slogan shop with a countdown that never ends, a message board of a thousand angry threads, a prepper store for the next civil war (always next week), and Gild-er, a browser extension that gold-plates any website. Every seal says it was made in the USA, with smaller words underneath.",
+      "platform": "Video, Web, Chrome, Safari",
+      "blurb": "Two helpings of far too many flags. Jamuary is 48 seconds of gameday television: the Apps take on the Platforms in a stadium full of flags, while an eagle flies through and words like POWER and BUSINESS MEETINGS slam into the turf. MAGAzine is a parody issue of this zine in gold foil, where every piece is satire and every price is fake: a grievance dispenser, a flag-laden vehicle builder, a message board of a thousand angry threads, a prepper store for the next civil war (always next week), and Gild-er, a browser extension that gold-plates any website.",
       "links": [
         {
-          "label": "Read it",
+          "label": "Watch Jamuary",
+          "url": "media/jamuary-open.mp4",
+          "video": true
+        },
+        {
+          "label": "Read MAGAzine",
           "url": "https://linglab.org/magazine/"
         }
       ]

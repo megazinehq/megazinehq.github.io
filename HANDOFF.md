@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **Jamuary & MAGAzine, one card in January** (Sam): the `magazine` work moved from March and now also carries the Jamuary film ("Watch Jamuary" plays it in the popup, "Read MAGAzine" → linglab.org/magazine). 15th in Issue 04. The logo still plays the film too. March is down to RetroSynths. Papers 04 and 06 rebuilt.
 - **FlowScape into January** (Sam): new work `flowscape` (art, Sam, "Web, with a projector"), 14th in Issue 04, beside Escape from the Dungeon on the paper's inside. `made: "both"` assumed. Paper 04 rebuilt.
 - **Funhaus is a bonus link on Garden of Delight** (December 24, Sam): second button and a sentence on that card; out of February. Its own entry stays in works.json, in no issue. December's paper is unchanged; paper 05 rebuilt.
 - **Escape from the Dungeon into January** (Sam): new work `escape-from-the-dungeon` (game, Oscar & Jan), 13th in Issue 04, so **paper 04 now has a back side: print it duplex**. `made: "claude"`: Sam says it is pure vibe coding by Jan's son. The blurb opens by saying a kid, Oscar, made it (Sam's ask). Keyboard and mouse only, hence "Web, on a computer".
