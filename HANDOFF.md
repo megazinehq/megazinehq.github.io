@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-23 · Sam's Claude
 
+- **Jawz into February** (Sam): new work `jawz` (toy, Sam, Web), last in Issue 05, "Dive in" → linglab.org/jawz. `made: "both"` assumed. The title is the piece's own name and plays on a film's; Sam to confirm that's fine on the page (the blurb names nothing). Seals get eaten, and the blurb says so. Paper 05 rebuilt.
 - **Bulge's blurb now covers its fMRI lab** (Sam). First sentence unchanged, so the paper reads the same.
 - **Verascope is a bonus link in January** (Sam): a third button on the Gold Infinity panel, January only (new `issues` field on a link); out of February, its own entry stays. Docs updated, paper 05 rebuilt.
 - **Timeslip's App Store link is in** (Sam). Still waiting on the Chrome Web Store.
