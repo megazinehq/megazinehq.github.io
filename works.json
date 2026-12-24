@@ -118,6 +118,7 @@
         "escape-from-the-dungeon",
         "flowscape",
         "magazine",
+        "megabirth",
         "gold-infinity"
       ]
     },
@@ -2039,6 +2040,53 @@
           "url": "https://linglab.org/jawz/"
         }
       ]
+    },
+    {
+      "id": "megabirth",
+      "title": "MEGAbirth",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Video, Web",
+      "blurb": "The story of how this zine began, as a one-minute film starring both editors, neither of whom was ever filmed. “How the AI-Slop-Sausage is Made…” is the page that takes it apart in plain language: drag a loupe over the old pixel version to see the new one underneath, slide a voice until it fits the lips, pull the soundtrack into layers, and see what ended up on the floor.",
+      "links": [
+        {
+          "label": "How it's made",
+          "url": "https://linglab.org/megabirth/"
+        }
+      ],
+      "film": {
+        "title": "The Birth of megaZINE",
+        "length": "one minute",
+        "cuts": [
+          {
+            "name": "Wide",
+            "note": "for big screens",
+            "shape": [
+              16,
+              9
+            ],
+            "still": "media/megabirth-wide.webp",
+            "video": "https://linglab.org/megabirth/media/film.mp4",
+            "save": "https://linglab.org/megabirth/media/The-Birth-of-megaZINE-wide.mp4",
+            "share": "https://linglab.org/megabirth/film/"
+          },
+          {
+            "name": "Tall",
+            "note": "for phones",
+            "shape": [
+              9,
+              16
+            ],
+            "still": "media/megabirth-tall.webp",
+            "video": "https://linglab.org/megabirth/media/tall.mp4",
+            "save": "https://linglab.org/megabirth/media/The-Birth-of-megaZINE-tall.mp4",
+            "share": "https://linglab.org/megabirth/film/tall/"
+          }
+        ]
+      }
     }
   ]
 }

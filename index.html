@@ -287,6 +287,10 @@ dialog#vid::backdrop { background: rgb(12 12 14 / .86); }
 dialog#vid[open] { display: grid; place-items: center; }
 .vd-wrap { width: min(94vw, 960px); display: grid; gap: 12px; }
 .vd-wrap video { width: 100%; max-height: 78dvh; background: #000; box-shadow: 0 22px 40px rgb(0 0 0 / .5); }
+.vd-wrap.tall { width: min(94vw, 74dvh * 9 / 16); }
+.vd-wrap.tall video { aspect-ratio: 9 / 16; max-height: 74dvh; }
+.vd-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.vd-acts[hidden] { display: none; }
 
 /* Picture book: a popup you page through (works with a "book" in works.json) */
 dialog#book { border: 0; padding: 0; background: rgb(12 12 14 / .88); color: var(--paper); max-width: none; max-height: none; width: 100vw; height: 100dvh; overflow: hidden; }
@@ -470,6 +474,24 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 .bonus .bblurb { font-size: .92rem; line-height: 1.35; opacity: .85; }
 .bonus .bgo { font: 700 .78rem/1 var(--mono); margin-top: 4px; }
 @media (max-width: 640px) { .bonus { flex-direction: column; align-items: stretch; } .bonus .reel img:nth-child(n+3) { display: none; } .bonus .reel img { height: auto; flex: 1; width: 0; } }
+/* a film on a card, in the shapes it comes in: one reel with a still of each cut (tap to play), then a row per cut to watch, save and share */
+.film { box-sizing: border-box; width: 100%; max-width: 560px; margin-top: 4px; padding: 12px; background: #141210; color: #f4efe4; border-radius: 3px; box-shadow: 0 2px 0 rgba(0,0,0,.25); transform: rotate(-.4deg); }
+.film .reel { display: grid; gap: 5px; padding: 11px 5px; background: #000;
+  background-image: radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px), radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px);
+  background-size: 11px 11px; background-position: 3px 0, 3px 100%; background-repeat: repeat-x; }
+.film .fshot { all: unset; position: relative; display: block; cursor: pointer; overflow: hidden; }
+.film .fshot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.film .fshot::after { content: "▶"; position: absolute; inset: 0; display: grid; place-items: center; font-size: 1.35rem; color: #fff; text-shadow: 0 0 12px rgba(0,0,0,.9); transition: transform .2s; }
+.film .fshot:hover::after { transform: scale(1.25); }
+.film .fshot:focus-visible, .film .cname:focus-visible, .film .fbtn:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+.film .fkick { margin: 11px 0 0; font: 700 .68rem/1 var(--type); letter-spacing: .12em; text-transform: uppercase; color: #ffcf5a; }
+.film .ftitle { margin: 6px 0 10px; font: 400 1.25rem/1.05 var(--display); }
+.film .cut { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; padding: 7px 0 0; margin-top: 7px; border-top: 1px solid rgb(244 239 228 / .22); }
+.film .cname { all: unset; cursor: pointer; font: 700 .82rem/1.15 var(--type); }
+.film .cname:hover { color: #ff8fcb; }
+.film .cname small { display: block; font-weight: 400; font-size: .74rem; opacity: .8; }
+.fbtn { box-sizing: border-box; font: 700 .74rem/1 var(--type); padding: 9px 9px 8px; border: 1.5px solid #f4efe4; background: transparent; color: #f4efe4; cursor: pointer; white-space: nowrap; }
+.fbtn:hover { background: var(--pink); border-color: var(--pink); color: #fff; }
 .parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
 .part { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 16px; border: 1px solid var(--rule); background: color-mix(in srgb, var(--paper) 45%, var(--sheet)); }
 .part h4 { margin: 0; font: 400 1.35rem/1.05 var(--display); }
@@ -629,6 +651,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
   <div class="vd-wrap">
     <div class="bk-bar"><span id="vd-title"></span><button type="button" class="bk-x" id="vd-x">Close</button></div>
     <video id="vd-v" controls playsinline preload="none"></video>
+    <div class="vd-acts" id="vd-acts" hidden></div>
   </div>
 </dialog>
 
@@ -882,6 +905,22 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
           <span class="btext"><span class="bkick">Bonus film${bn.length ? " · " + esc(bn.length) : ""}</span><span class="btitle">${esc(bn.title)}</span>${bn.blurb ? `<span class="bblurb">${esc(bn.blurb)}</span>` : ""}<span class="bgo">Watch ▸</span></span>
         </button>`;
     }
+    // A film in more than one shape: "film": {"title", "length", "cuts": [{"name", "note", "shape": [16, 9], "still", "video", "save", "share"}]}.
+    // The stills sit on one reel at the same height; each plays its cut. "save" is the full-size file, "share" the page a shared link opens.
+    function saveShare(c, title) {
+      const say = `${title}, ${c.name.toLowerCase()}`;
+      return (c.save ? `<button type="button" class="fbtn" data-get="${esc(c.save)}" data-say="${esc(say)}" aria-label="Download ${esc(say)}">Download</button>` : "") +
+        (c.share ? `<button type="button" class="fbtn" data-share="${esc(c.share)}" data-say="${esc(say)}" data-title="${esc(title)}" aria-label="Share ${esc(say)}">Share</button>` : "");
+    }
+    function filmHTML(f) {
+      const cuts = f.cuts || [], ratio = (c) => (c.shape || [16, 9])[0] / (c.shape || [16, 9])[1];
+      const plays = (c, k) => `data-video="${esc(c.video)}" data-vlabel="${esc(f.title)}, ${esc(c.name.toLowerCase())}" data-cut="${k}"${ratio(c) < 1 ? " data-tall" : ""} aria-label="Play ${esc(f.title)}, ${esc(c.name.toLowerCase())}"`;
+      return `<div class="film">
+          <div class="reel" style="grid-template-columns:${cuts.map((c) => ratio(c).toFixed(4) + "fr").join(" ")}">${cuts.map((c, k) => `<button type="button" class="fshot" style="aspect-ratio:${ratio(c).toFixed(4)}" ${plays(c, k)}><img src="${esc(c.still)}" alt="" loading="lazy"></button>`).join("")}</div>
+          <p class="fkick">Film${f.length ? " · " + esc(f.length) : ""}</p><p class="ftitle">${esc(f.title)}</p>
+          ${cuts.map((c, k) => `<div class="cut"><button type="button" class="cname" ${plays(c, k)}>${esc(c.name)} ▸${c.note ? `<small>${esc(c.note)}</small>` : ""}</button>${saveShare(c, f.title)}</div>`).join("")}
+        </div>`;
+    }
     function cardHTML(w, i, pop, extra) {
       if (notYet(w)) {                               // opens later: same card, no way in yet
         w = Object.assign({}, w, { links: [{ label: "Kicks off", url: null, status: opensSay(w) }], go: undefined,
@@ -903,6 +942,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
             ${pt.icon ? iconHTML(pt.icon, pt.title) : ""}${inkTitle(pt)}
             ${pt.blurb ? `<p class="blurb">${esc(pt.blurb)}</p>` : ""}
             <div class="links">${(pt.links || []).map((l, j) => linkHTML(l, j === 0)).join("")}</div></section>`).join("")}</div>` : ""}
+          ${w.film ? filmHTML(w.film) : ""}
           ${w.bonus ? bonusHTML(w.bonus) : ""}
           ${creditHTML(w)}
           ${/\bgrand\b/.test(extra || "") ? glitterHTML() : ""}
@@ -1192,6 +1232,9 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         const b = e.target.closest("[data-video]"); if (!b) return;
         const card = b.closest("[data-w]"), id = card && card.dataset.w;
         $("vd-title").textContent = b.dataset.vlabel.replace(/^Watch\s+/i, "");
+        const film = id && b.dataset.cut !== undefined && (byId[id] || {}).film, cut = film && film.cuts[+b.dataset.cut];
+        $("vd-acts").innerHTML = cut ? saveShare(cut, film.title) : ""; $("vd-acts").hidden = !cut; $("vd-acts").dataset.w = id || "";
+        v.closest(".vd-wrap").classList.toggle("tall", b.dataset.tall !== undefined);
         v.src = b.dataset.video;
         dlg.showModal();
         v.play().catch(() => {});
@@ -1201,6 +1244,42 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
       // the logo (not a real button) answers Enter and Space too
       document.addEventListener("keydown", (e) => {
         if ((e.key === "Enter" || e.key === " ") && e.target.matches && e.target.matches("[data-video][role=button]")) { e.preventDefault(); e.target.click(); }
+      });
+    })();
+
+    // Save and share a film. The files live on another of our sites, where browsers ignore "download",
+    // so the button fetches the file and hands it over, counting up as it comes. On iPhone and iPad it goes through
+    // the share sheet instead, where "Save Video" puts it in Photos: that takes a second tap once the file is in.
+    (function () {
+      const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      const sheet = () => { try { return ios && navigator.canShare && navigator.canShare({ files: [new File(["x"], "x.mp4", { type: "video/mp4" })] }); } catch (e) { return false; } };
+      const flash = (b, t) => { b.textContent = t; clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = b._was; }, 2200); };
+      const files = {};   // url -> File, once fetched: the card's button and the popup's share it
+      async function get(b) {
+        const url = b.dataset.get, name = url.split("/").pop();
+        if (files[url]) { if (sheet()) navigator.share({ files: [files[url]] }).catch(() => {}); else hand(files[url]); return; }
+        if (b._busy) return; b._busy = true;
+        try {
+          const r = await fetch(url); if (!r.ok) throw new Error(r.status);
+          const total = +r.headers.get("content-length") || 0, rd = r.body.getReader(), parts = []; let n = 0;
+          for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); n += value.length; b.textContent = total ? Math.round(n / total * 100) + "%" : "Getting it"; }
+          files[url] = new File(parts, name, { type: "video/mp4" });
+          if (sheet()) b.textContent = "Tap to save"; else { hand(files[url]); flash(b, "Saved ✓"); }
+        } catch (e) { const a = document.createElement("a"); a.className = "fbtn"; a.href = url; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Open file ↗"; b.replaceWith(a); }
+        b._busy = false;
+      }
+      function hand(f) { const a = document.createElement("a"); a.href = URL.createObjectURL(f); a.download = f.name; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }
+      async function share(b) {
+        const url = b.dataset.share;
+        if (navigator.share && matchMedia("(pointer: coarse)").matches) { try { await navigator.share({ title: b.dataset.title, url }); return; } catch (e) { if (e.name === "AbortError") return; } }
+        try { await navigator.clipboard.writeText(url); flash(b, "Link copied"); } catch (e) { prompt("Copy this link", url); }
+      }
+      document.addEventListener("click", (e) => {
+        const b = e.target.closest("[data-get], button[data-share]"); if (!b) return;
+        b._was = b._was || b.textContent;
+        const id = (b.closest("[data-w]") || { dataset: {} }).dataset.w, what = b.dataset.get ? "Download" : "Share";
+        if (!b._busy) track(`/click/${id}`, `Click: ${(byId[id] || {}).title} · ${what} ${b.dataset.say}`, true);
+        if (b.dataset.get) get(b); else share(b);
       });
     })();
 
