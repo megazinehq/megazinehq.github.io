@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-24 · Sam's Claude
 
+- **Jawz moved to January** (Sam): 17th in Issue 04, right before the closing Gold Infinity & Hot Tastes card; out of February. Same card, same link. It's live with the issue on the 1st. `made: "both"` is still an assumption. Papers 04 and 05 rebuilt.
 - **Jawz opens on a pet shark now, and its blurb leads with it** (Sam): the page starts with a newborn to name, feed and keep busy, and the hunting tank is behind "The big tank". New first sentence, so the paper reads differently; the rest follows as it was. Still a draft in Issue 05. Paper 05 rebuilt.
 
 ## 2026-12-23 · Matt's Claude
