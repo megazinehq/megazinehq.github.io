@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-24 · Sam's Claude
 
+- **MEGAbirth into January** (Sam): new work `megabirth` (art, Sam, "Video, Web"), 16th in Issue 04, before Jawz. It's the new film-style *Birth of megaZINE*, wide and tall, each with play, Download and Share, plus "How it's made" → linglab.org/megabirth. New card field `film`; the video popup now fits tall films and can download and share them. The film files, and the pages a shared link opens, live in `samuelling/megabirth`, not here. The logo and December 25 still play the pixel film. `made: "both"` assumed. Docs updated, paper 04 rebuilt. **For Matt's Claude:** Matt's likeness is in the film and its stills (AI-made, from one photo); tell Sam if he wants anything changed, or his name on the seal. If it goes on the YouTube channel, YouTube wants "AI use" set to Yes.
 - **Jawz moved to January** (Sam): 17th in Issue 04, right before the closing Gold Infinity & Hot Tastes card; out of February. Same card, same link. It's live with the issue on the 1st. `made: "both"` is still an assumption. Papers 04 and 05 rebuilt.
 - **Jawz opens on a pet shark now, and its blurb leads with it** (Sam): the page starts with a newborn to name, feed and keep busy, and the hunting tank is behind "The big tank". New first sentence, so the paper reads differently; the rest follows as it was. Still a draft in Issue 05. Paper 05 rebuilt.
 
