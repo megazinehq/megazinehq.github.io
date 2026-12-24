@@ -2050,7 +2050,7 @@
         "Sam"
       ],
       "platform": "Video, Web",
-      "blurb": "The story of how this zine began, as a one-minute film starring both editors, neither of whom was ever filmed. “How the AI-Slop-Sausage is Made…” is the page that takes it apart in plain language: drag a loupe over the old pixel version to see the new one underneath, slide a voice until it fits the lips, pull the soundtrack into layers, and see what ended up on the floor.",
+      "blurb": "The story of how this zine began, as a one-minute film starring both editors, neither of whom was ever filmed. “How the AI-Slop-Sausage is Made…” takes it apart. In the second film, they each wear a data center.",
       "links": [
         {
           "label": "How the Birth film was made",
@@ -2095,7 +2095,6 @@
         {
           "title": "Data Center Exoskeletons",
           "length": "39 seconds",
-          "blurb": "On the one hand, each editor wears a whole data center and gets superpowers. On the other hand, nobody at the party can hear them over the fans.",
           "cuts": [
             {
               "shape": [

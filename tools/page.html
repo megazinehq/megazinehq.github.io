@@ -471,7 +471,6 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 @media (max-width: 640px) { .bonus { flex-direction: column; align-items: stretch; } .bonus .reel img:nth-child(n+3) { display: none; } .bonus .reel img { height: auto; flex: 1; width: 0; } }
 /* a film on a card, in the shapes it comes in: one reel with a still of each cut (tap to play), then a row per cut to watch, save and share */
 .film { box-sizing: border-box; width: 100%; max-width: 560px; margin-top: 4px; padding: 12px; background: #141210; color: #f4efe4; border-radius: 3px; box-shadow: 0 2px 0 rgba(0,0,0,.25); transform: rotate(-.4deg); }
-.film + .film { margin-top: 0; transform: rotate(.35deg); }
 .film .reel { display: grid; gap: 5px; padding: 11px 5px; background: #000;
   background-image: radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px), radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px);
   background-size: 11px 11px; background-position: 3px 0, 3px 100%; background-repeat: repeat-x; }
@@ -482,11 +481,19 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 .film .fshot:focus-visible, .film .cname:focus-visible, .film .fbtn:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
 .film .fkick { margin: 11px 0 0; font: 700 .68rem/1 var(--type); letter-spacing: .12em; text-transform: uppercase; color: #ffcf5a; }
 .film .ftitle { margin: 6px 0 10px; font: 400 1.25rem/1.05 var(--display); }
-.film .fline { margin: -4px 0 11px; font-size: .88rem; line-height: 1.35; opacity: .88; }
 .film .cut { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; padding: 7px 0 0; margin-top: 7px; border-top: 1px solid rgb(244 239 228 / .22); }
 .film .cname { all: unset; cursor: pointer; font: 700 .82rem/1.15 var(--type); }
 .film .cname:hover { color: #ff8fcb; }
 .film .cname small { display: block; font-weight: 400; font-size: .74rem; opacity: .8; }
+/* several films on one card: they share a reel, a frame each, with a short caption under every frame; saving and sharing wait in the popup */
+.film.many .reel, .film.many .caps { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+.film.many .fshot { aspect-ratio: 16 / 9; }
+.film.many .caps { gap: 5px; padding: 0 5px; }
+.film.many .cap { display: flex; flex-direction: column; gap: 6px; padding: 9px 4px 0 0; }
+.film.many .ftitle { margin: 0; font-size: .86rem; line-height: 1.12; overflow-wrap: anywhere; }
+.film.many .fkick { margin: 0; font-size: .6rem; letter-spacing: .08em; }
+.film.many .cuts { display: flex; flex-wrap: wrap; gap: 0 12px; margin-top: auto; }
+.film.many .cname { font-size: .74rem; padding: 5px 0; }
 .fbtn { box-sizing: border-box; font: 700 .74rem/1 var(--type); padding: 9px 9px 8px; border: 1.5px solid #f4efe4; background: transparent; color: #f4efe4; cursor: pointer; white-space: nowrap; }
 .fbtn:hover { background: var(--pink); border-color: var(--pink); color: #fff; }
 .parts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 16px; }
@@ -902,7 +909,8 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     }
     // A film in more than one shape: "film": {"title", "length", "cuts": [{"name", "note", "shape": [16, 9], "still", "video", "save", "share"}]}.
     // The stills sit on one reel at the same height; each plays its cut. "save" is the full-size file, "share" the page a shared link opens.
-    // A film that comes in one shape needs no "name" on its cut; "blurb" is a line under the title. A card can have several: "film": [{...}, {...}].
+    // A film that comes in one shape needs no "name" on its cut. A card can have several, "film": [{...}, {...}]: they share one reel, a frame each
+    // (the first cut's still), and Download and Share are left to the popup, so the card stays short.
     const films = (w) => (w && w.film ? [].concat(w.film) : []);
     const cutName = (title, c) => c.name ? `${title}, ${c.name.toLowerCase()}` : title;
     function saveShare(c, title) {
@@ -910,13 +918,22 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
       return (c.save ? `<button type="button" class="fbtn" data-get="${esc(c.save)}" data-say="${esc(say)}" aria-label="Download ${esc(say)}">Download</button>` : "") +
         (c.share ? `<button type="button" class="fbtn" data-share="${esc(c.share)}" data-say="${esc(say)}" data-title="${esc(title)}" aria-label="Share ${esc(say)}">Share</button>` : "");
     }
-    function filmHTML(f, n) {
-      const cuts = f.cuts || [], ratio = (c) => (c.shape || [16, 9])[0] / (c.shape || [16, 9])[1];
-      const plays = (c, k) => `data-video="${esc(c.video)}" data-vlabel="${esc(cutName(f.title, c))}" data-film="${n}" data-cut="${k}"${ratio(c) < 1 ? " data-tall" : ""} aria-label="Play ${esc(cutName(f.title, c))}"`;
+    function filmHTML(w) {
+      const list = films(w); if (!list.length) return "";
+      const ratio = (c) => (c.shape || [16, 9])[0] / (c.shape || [16, 9])[1];
+      const plays = (f, n, c, k) => `data-video="${esc(c.video)}" data-vlabel="${esc(cutName(f.title, c))}" data-film="${n}" data-cut="${k}"${ratio(c) < 1 ? " data-tall" : ""} aria-label="Play ${esc(cutName(f.title, c))}"`;
+      const shot = (f, n, c, k, style) => `<button type="button" class="fshot"${style || ""} ${plays(f, n, c, k)}><img src="${esc(c.still)}" alt="" loading="lazy"></button>`;
+      const length = (f) => f.length ? esc(f.length) : "";
+      if (list.length > 1) return `<div class="film many">
+          <div class="reel">${list.map((f, n) => shot(f, n, f.cuts[0], 0)).join("")}</div>
+          <div class="caps">${list.map((f, n) => `<div class="cap"><p class="ftitle">${esc(f.title)}</p><p class="fkick">${length(f)}</p>
+            <div class="cuts">${f.cuts.map((c, k) => `<button type="button" class="cname" ${plays(f, n, c, k)}>${esc(c.name || "Watch")} ▸</button>`).join("")}</div></div>`).join("")}</div>
+        </div>`;
+      const f = list[0], cuts = f.cuts || [];
       return `<div class="film">
-          <div class="reel" style="grid-template-columns:${cuts.map((c) => ratio(c).toFixed(4) + "fr").join(" ")}">${cuts.map((c, k) => `<button type="button" class="fshot" style="aspect-ratio:${ratio(c).toFixed(4)}" ${plays(c, k)}><img src="${esc(c.still)}" alt="" loading="lazy"></button>`).join("")}</div>
-          <p class="fkick">Film${f.length ? " · " + esc(f.length) : ""}</p><p class="ftitle">${esc(f.title)}</p>${f.blurb ? `<p class="fline">${esc(f.blurb)}</p>` : ""}
-          ${cuts.map((c, k) => `<div class="cut"><button type="button" class="cname" ${plays(c, k)}>${esc(c.name || "Watch")} ▸${c.note ? `<small>${esc(c.note)}</small>` : ""}</button>${saveShare(c, f.title)}</div>`).join("")}
+          <div class="reel" style="grid-template-columns:${cuts.map((c) => ratio(c).toFixed(4) + "fr").join(" ")}">${cuts.map((c, k) => shot(f, 0, c, k, ` style="aspect-ratio:${ratio(c).toFixed(4)}"`)).join("")}</div>
+          <p class="fkick">Film${f.length ? " · " + length(f) : ""}</p><p class="ftitle">${esc(f.title)}</p>
+          ${cuts.map((c, k) => `<div class="cut"><button type="button" class="cname" ${plays(f, 0, c, k)}>${esc(c.name || "Watch")} ▸${c.note ? `<small>${esc(c.note)}</small>` : ""}</button>${saveShare(c, f.title)}</div>`).join("")}
         </div>`;
     }
     function cardHTML(w, i, pop, extra) {
@@ -940,7 +957,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
             ${pt.icon ? iconHTML(pt.icon, pt.title) : ""}${inkTitle(pt)}
             ${pt.blurb ? `<p class="blurb">${esc(pt.blurb)}</p>` : ""}
             <div class="links">${(pt.links || []).map((l, j) => linkHTML(l, j === 0)).join("")}</div></section>`).join("")}</div>` : ""}
-          ${films(w).map(filmHTML).join("")}
+          ${filmHTML(w)}
           ${w.bonus ? bonusHTML(w.bonus) : ""}
           ${creditHTML(w)}
           ${/\bgrand\b/.test(extra || "") ? glitterHTML() : ""}
