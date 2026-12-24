@@ -476,6 +476,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 @media (max-width: 640px) { .bonus { flex-direction: column; align-items: stretch; } .bonus .reel img:nth-child(n+3) { display: none; } .bonus .reel img { height: auto; flex: 1; width: 0; } }
 /* a film on a card, in the shapes it comes in: one reel with a still of each cut (tap to play), then a row per cut to watch, save and share */
 .film { box-sizing: border-box; width: 100%; max-width: 560px; margin-top: 4px; padding: 12px; background: #141210; color: #f4efe4; border-radius: 3px; box-shadow: 0 2px 0 rgba(0,0,0,.25); transform: rotate(-.4deg); }
+.film + .film { margin-top: 0; transform: rotate(.35deg); }
 .film .reel { display: grid; gap: 5px; padding: 11px 5px; background: #000;
   background-image: radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px), radial-gradient(circle, #e9e1cf 0 2.2px, transparent 2.6px);
   background-size: 11px 11px; background-position: 3px 0, 3px 100%; background-repeat: repeat-x; }
@@ -486,6 +487,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
 .film .fshot:focus-visible, .film .cname:focus-visible, .film .fbtn:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
 .film .fkick { margin: 11px 0 0; font: 700 .68rem/1 var(--type); letter-spacing: .12em; text-transform: uppercase; color: #ffcf5a; }
 .film .ftitle { margin: 6px 0 10px; font: 400 1.25rem/1.05 var(--display); }
+.film .fline { margin: -4px 0 11px; font-size: .88rem; line-height: 1.35; opacity: .88; }
 .film .cut { display: grid; grid-template-columns: 1fr auto auto; gap: 6px; align-items: center; padding: 7px 0 0; margin-top: 7px; border-top: 1px solid rgb(244 239 228 / .22); }
 .film .cname { all: unset; cursor: pointer; font: 700 .82rem/1.15 var(--type); }
 .film .cname:hover { color: #ff8fcb; }
@@ -907,18 +909,21 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
     }
     // A film in more than one shape: "film": {"title", "length", "cuts": [{"name", "note", "shape": [16, 9], "still", "video", "save", "share"}]}.
     // The stills sit on one reel at the same height; each plays its cut. "save" is the full-size file, "share" the page a shared link opens.
+    // A film that comes in one shape needs no "name" on its cut; "blurb" is a line under the title. A card can have several: "film": [{...}, {...}].
+    const films = (w) => (w && w.film ? [].concat(w.film) : []);
+    const cutName = (title, c) => c.name ? `${title}, ${c.name.toLowerCase()}` : title;
     function saveShare(c, title) {
-      const say = `${title}, ${c.name.toLowerCase()}`;
+      const say = cutName(title, c);
       return (c.save ? `<button type="button" class="fbtn" data-get="${esc(c.save)}" data-say="${esc(say)}" aria-label="Download ${esc(say)}">Download</button>` : "") +
         (c.share ? `<button type="button" class="fbtn" data-share="${esc(c.share)}" data-say="${esc(say)}" data-title="${esc(title)}" aria-label="Share ${esc(say)}">Share</button>` : "");
     }
-    function filmHTML(f) {
+    function filmHTML(f, n) {
       const cuts = f.cuts || [], ratio = (c) => (c.shape || [16, 9])[0] / (c.shape || [16, 9])[1];
-      const plays = (c, k) => `data-video="${esc(c.video)}" data-vlabel="${esc(f.title)}, ${esc(c.name.toLowerCase())}" data-cut="${k}"${ratio(c) < 1 ? " data-tall" : ""} aria-label="Play ${esc(f.title)}, ${esc(c.name.toLowerCase())}"`;
+      const plays = (c, k) => `data-video="${esc(c.video)}" data-vlabel="${esc(cutName(f.title, c))}" data-film="${n}" data-cut="${k}"${ratio(c) < 1 ? " data-tall" : ""} aria-label="Play ${esc(cutName(f.title, c))}"`;
       return `<div class="film">
           <div class="reel" style="grid-template-columns:${cuts.map((c) => ratio(c).toFixed(4) + "fr").join(" ")}">${cuts.map((c, k) => `<button type="button" class="fshot" style="aspect-ratio:${ratio(c).toFixed(4)}" ${plays(c, k)}><img src="${esc(c.still)}" alt="" loading="lazy"></button>`).join("")}</div>
-          <p class="fkick">Film${f.length ? " · " + esc(f.length) : ""}</p><p class="ftitle">${esc(f.title)}</p>
-          ${cuts.map((c, k) => `<div class="cut"><button type="button" class="cname" ${plays(c, k)}>${esc(c.name)} ▸${c.note ? `<small>${esc(c.note)}</small>` : ""}</button>${saveShare(c, f.title)}</div>`).join("")}
+          <p class="fkick">Film${f.length ? " · " + esc(f.length) : ""}</p><p class="ftitle">${esc(f.title)}</p>${f.blurb ? `<p class="fline">${esc(f.blurb)}</p>` : ""}
+          ${cuts.map((c, k) => `<div class="cut"><button type="button" class="cname" ${plays(c, k)}>${esc(c.name || "Watch")} ▸${c.note ? `<small>${esc(c.note)}</small>` : ""}</button>${saveShare(c, f.title)}</div>`).join("")}
         </div>`;
     }
     function cardHTML(w, i, pop, extra) {
@@ -942,7 +947,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
             ${pt.icon ? iconHTML(pt.icon, pt.title) : ""}${inkTitle(pt)}
             ${pt.blurb ? `<p class="blurb">${esc(pt.blurb)}</p>` : ""}
             <div class="links">${(pt.links || []).map((l, j) => linkHTML(l, j === 0)).join("")}</div></section>`).join("")}</div>` : ""}
-          ${w.film ? filmHTML(w.film) : ""}
+          ${films(w).map(filmHTML).join("")}
           ${w.bonus ? bonusHTML(w.bonus) : ""}
           ${creditHTML(w)}
           ${/\bgrand\b/.test(extra || "") ? glitterHTML() : ""}
@@ -1232,7 +1237,7 @@ footer { border-top: 2px solid var(--toner); padding-block: 18px 36px; font: 400
         const b = e.target.closest("[data-video]"); if (!b) return;
         const card = b.closest("[data-w]"), id = card && card.dataset.w;
         $("vd-title").textContent = b.dataset.vlabel.replace(/^Watch\s+/i, "");
-        const film = id && b.dataset.cut !== undefined && (byId[id] || {}).film, cut = film && film.cuts[+b.dataset.cut];
+        const film = id && b.dataset.cut !== undefined && films(byId[id])[+b.dataset.film], cut = film && film.cuts[+b.dataset.cut];
         $("vd-acts").innerHTML = cut ? saveShare(cut, film.title) : ""; $("vd-acts").hidden = !cut; $("vd-acts").dataset.w = id || "";
         v.closest(".vd-wrap").classList.toggle("tall", b.dataset.tall !== undefined);
         v.src = b.dataset.video;
