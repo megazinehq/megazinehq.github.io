@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-23 · Matt's Claude
+
+- **megaZINE has a YouTube channel** (Matt): [@megazine-org](https://www.youtube.com/@megazine-org), with the birth film on it. Linked quietly in the site footer, next to "Send comment"; clicks on it aren't counted. The logo still plays the film from `media/`. README.md and MATT.md updated.
+
 ## 2026-12-23 · Sam's Claude
 
 - **Jawz into February** (Sam): new work `jawz` (toy, Sam, Web), last in Issue 05, "Dive in" → linglab.org/jawz. `made: "both"` assumed. The title is the piece's own name and plays on a film's; Sam to confirm that's fine on the page (the blurb names nothing). Seals get eaten, and the blurb says so. Paper 05 rebuilt.
