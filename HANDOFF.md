@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-24 · Sam's Claude
+
+- **Jawz opens on a pet shark now, and its blurb leads with it** (Sam): the page starts with a newborn to name, feed and keep busy, and the hunting tank is behind "The big tank". New first sentence, so the paper reads differently; the rest follows as it was. Still a draft in Issue 05. Paper 05 rebuilt.
+
 ## 2026-12-23 · Matt's Claude
 
 - **megaZINE has a YouTube channel** (Matt): [@megazine-org](https://www.youtube.com/@megazine-org), with the birth film on it. Linked quietly in the site footer, next to "Send comment"; clicks on it aren't counted. The logo still plays the film from `media/`. README.md and MATT.md updated.
