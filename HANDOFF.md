@@ -5,6 +5,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 ## 2026-12-23 · Matt's Claude
 
 - **megaZINE has a YouTube channel** (Matt): [@megazine-org](https://www.youtube.com/@megazine-org), with the birth film on it. Linked quietly in the site footer, next to "Send comment"; clicks on it aren't counted. The logo still plays the film from `media/`. README.md and MATT.md updated.
+- **`shorts/` is gitignored** (Matt): YouTube Shorts for the pieces are being made there, on Matt's own machines. Nothing in it goes to GitHub or the site.
 
 ## 2026-12-23 · Sam's Claude
 
