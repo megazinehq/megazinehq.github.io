@@ -154,6 +154,10 @@ button:disabled { opacity: .45; cursor: not-allowed; }
     wasm: "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@1.2.3/wasm",
     model: "https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task"
   };
+  // As published, the tracker also reports to Google once a minute (kind of device, how many pictures, how long they took).
+  // So the browser is told that this page may only talk to the addresses above, and that report is never sent.
+  document.head.append(Object.assign(document.createElement("meta"), { httpEquiv: "Content-Security-Policy",
+    content: ["connect-src 'self'", ...[API, SRC.wasm, SRC.model].filter(Boolean).map(u => new URL(u).origin)].join(" ") }));
   const $ = id => document.getElementById(id);
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const grid = $("grid"), stage = $("stage"), ret = $("reticle"), verify = $("verify");
