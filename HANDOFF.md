@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-25 · Sam's Claude
 
+- **Jawz is called Amity Island now** (Sam): new title and link on the card, → linglab.org/amity-island (the old address leads there); same id, `jawz`, so any code still works. The name JAWZ was taken in the App Store, where the iPhone and iPad app is on TestFlight for Sam alone so far, so no app link yet. Sam picked the name; it is a town from a film, which the names rule would normally keep off the page. Blurb and `made` unchanged. Paper 04 rebuilt.
 - **Order of Magnitude: Part II into January** (Sam): the work `morders-of-magnitude` under its new name, 18th in Issue 04, before the closing Gold Infinity & Hot Tastes card; it had been unassigned. New blurb: there are six worlds now, up to 20 MB, and the largest opens at the Eiger. Same id and link. Paper 04 rebuilt.
 
 ## 2026-12-24 · Sam's Claude
