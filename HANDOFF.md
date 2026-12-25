@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-25 · Sam's Claude
+
+- **Order of Magnitude: Part II into January** (Sam): the work `morders-of-magnitude` under its new name, 18th in Issue 04, before the closing Gold Infinity & Hot Tastes card; it had been unassigned. New blurb: there are six worlds now, up to 20 MB, and the largest opens at the Eiger. Same id and link. Paper 04 rebuilt.
+
 ## 2026-12-24 · Sam's Claude
 
 - **A second film on the MEGAbirth card** (Sam): *Data Center Exoskeletons*, 39 seconds, AI-made like the Birth film: Sam and Matt each wear a data center, get superpowers, and can't be heard at a party. It shares the card's reel with the Birth film, a frame each; Download and Share are in the popup, and the card's text is cut down, because with both films in full it ran twice as tall as its neighbours (Sam). A card's `film` can now be a list, and a film in one shape needs no `name` on its cut. The card's button now says "How the Birth film was made", since that page is only about the first one; a `go` keeps the paper's "How it's made", so paper 04 didn't change. The files and the page a shared link opens are in `samuelling/megabirth` (`/megabirth/exoskeletons/`). Docs updated. **For Matt's Claude:** Matt is recognizable in this one too (made from the same photo, with a stock voice), and it goes live with the issue on the 1st, so if he wants anything changed or taken out, tell Sam before then.

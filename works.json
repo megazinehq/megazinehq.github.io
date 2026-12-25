@@ -120,6 +120,7 @@
         "magazine",
         "megabirth",
         "jawz",
+        "morders-of-magnitude",
         "gold-infinity"
       ]
     },
@@ -1055,14 +1056,14 @@
     },
     {
       "id": "morders-of-magnitude",
-      "title": "(M)orders of Magnitude",
+      "title": "Order of Magnitude: Part II",
       "kind": "art",
       "made": "both",
       "makers": [
         "Sam"
       ],
       "platform": "Web",
-      "blurb": "One forest, made five times, each with ten times more room than the last: 200 bytes, 2 kB, 20 kB, 200 kB and 2 MB, every page counting against its own allowance and holding no pictures or 3D models, only rules. The smallest is a line of firs from a single loop; the largest is a measured Earth you can fly over and zoom through from quarks to the cosmic web.",
+      "blurb": "Six worlds, each with about ten times more room than the last, from 200 bytes to 20 MB. None holds a picture, a 3D model or a sound file, only rules and numbers, and everything counts against the allowance. The smallest is a line of firs. The largest is the whole Earth: it opens below the north face of the Eiger, has real towns and the plants and animals that belong there, and zooms from quarks out to the galaxies. A page takes each one apart byte by byte.",
       "links": [
         {
           "label": "Open",
