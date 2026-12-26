@@ -300,13 +300,14 @@
       "makers": [
         "Sam"
       ],
-      "platform": "Web",
+      "platform": "Web, iPhone, iPad",
       "blurb": "A pin matrix for breeding genres. Pick two to eight of 185 styles, patch them into the layers of a song, and one seed writes the whole thing from rules: form, chords, drums, bass, comping, lead. Nothing is a stored loop; each style is about 150 rule settings, so you can take the rhythm from one and the notes from another, then move the pins while it plays and hear the song change bar by bar.",
       "links": [
         {
           "label": "Breed a song",
           "url": "https://linglab.org/the-mutt/"
-        }
+        },
+        { "label": "App Store", "url": "https://apps.apple.com/app/the-mutt-world-breeder/id6851415535" }
       ]
     },
     {
