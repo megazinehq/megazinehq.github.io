@@ -5,6 +5,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 ## 2026-12-26 · Sam's Claude
 
 - **Skreen is a link on LiveSkratch's January card** (Sam): third button, with one sentence in the blurb. Its own card stays on December 22. No Hands mark on LiveSkratch, since only Skreen has it. First sentence and first link unchanged, so paper 04 didn't change.
+- **LiveSkratch's card names the WOW, by Headache Sound, and links to it** (Sam): a sentence and a fourth button. Sam asked for it by name, so it's an exception to the names rule; it's gear the app works with, not something it borrows from.
 
 ## 2026-12-25 · Sam's Claude
 
