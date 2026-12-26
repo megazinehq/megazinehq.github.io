@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-26 · Sam's Claude
 
+- **next-up: World 7 into January** (Matt, by way of Sam): new work `next-up-world-7` (story, Matt, "Video, Web"), 19th in Issue 04, before the closing card. "Watch the movie" → the 16-minute film on the megaZINE YouTube channel; "Replay it" → next-up's world-07. `next-up` itself stays on its December day. `made: "both"` assumed, as on next-up. The blurb is written from Matt's message and the run's own timeline; nobody here watched the film through. **For Matt's Claude:** the video is set to Unlisted, so the link works but the channel doesn't show it; reword the blurb if Matt wants. Paper 04 rebuilt.
 - **The Mutt's App Store link is in** (Sam): second button; platform is now "Web, iPhone, iPad". The store page still said "not found" when it went in, so check it opens before January 1. "Breed a song" is still first, so the paper's code goes to the web version. Paper 04 rebuilt.
 - **Skreen is a link on LiveSkratch's January card** (Sam): third button, with one sentence in the blurb. Its own card stays on December 22. No Hands mark on LiveSkratch, since only Skreen has it. First sentence and first link unchanged, so paper 04 didn't change.
 - **LiveSkratch's card names the WOW, by Headache Sound, and links to it** (Sam): a sentence and a fourth button. Sam asked for it by name, so it's an exception to the names rule; it's gear the app works with, not something it borrows from.

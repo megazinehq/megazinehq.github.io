@@ -121,6 +121,7 @@
         "megabirth",
         "jawz",
         "morders-of-magnitude",
+        "next-up-world-7",
         "gold-infinity"
       ]
     },
@@ -1874,6 +1875,27 @@
         {
           "label": "Sound splats",
           "url": "https://crumplabsandbox.github.io/sound-shapes/splats3.html"
+        }
+      ]
+    },
+    {
+      "id": "next-up-world-7",
+      "title": "next-up: World 7",
+      "kind": "story",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Video, Web",
+      "blurb": "A sixteen-minute movie of a game that was made up while it was being played. A team of Claudes invents the world and builds it in 3D, one turn at a time, around whatever the player types. Matt played the first half, Claude took over and played the rest, and then Claude made the movie. It starts on black stone in the dark and goes through a zipper in the ground: a land with five winds, a ten-year-old with a red kite, a city of lizards, a hero with a television for a head, and a small scuffed television that has kept the first light on the whole time. You can also replay it turn by turn and walk around in it.",
+      "links": [
+        {
+          "label": "Watch the movie",
+          "url": "https://www.youtube.com/watch?v=1dfvi3wJGDQ"
+        },
+        {
+          "label": "Replay it",
+          "url": "https://crumplabsandbox.github.io/next-up/?run=world-07"
         }
       ]
     },
