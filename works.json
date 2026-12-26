@@ -1265,13 +1265,14 @@
       "makers": [
         "Sam"
       ],
-      "platform": "Web",
-      "blurb": "Inflate a brain that's still in its skull until it squeezes out of the eyes, nose and ears. Brain and skull both come from one real head scan, and you can load your own. Turn on the webcam and the skull does what your head does, or wear it: your own live face splits open and the brain comes out through it. Then the joke turns serious: there's a real fMRI lab baked in. Give it functional scans and it does motion correction, alignment, GLMs and contrasts, population receptive fields and seed correlation, and paints the results on the cortex, bulging or not. Everything stays in your browser. Gory.",
+      "platform": "Web, iPhone, iPad",
+      "blurb": "Inflate a brain that's still in its skull until it squeezes out of the eyes, nose and ears. Brain and skull both come from one real head scan, and you can load your own. Turn on the webcam and the skull does what your head does, or wear it: your own live face splits open and the brain comes out through it. Then the joke turns serious: there's a real fMRI lab baked in. Give it functional scans and it does motion correction, alignment, GLMs and contrasts, population receptive fields and seed correlation, and paints the results on the cortex, bulging or not. Everything stays on your device. Gory.",
       "links": [
         {
           "label": "Inflate",
           "url": "https://linglab.org/bulge/"
-        }
+        },
+        { "label": "App Store", "url": "https://apps.apple.com/us/app/bulge-very-special-mri-viewer/id6851469979" }
       ]
     },
     {
