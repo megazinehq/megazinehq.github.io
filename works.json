@@ -1519,7 +1519,7 @@
         "Sam"
       ],
       "platform": "Web, iPhone, iPad",
-      "blurb": "Scratch live audio with a real turntable. Feed it whatever is playing right now, a synth, a drum machine, a mic, and it records onto a short rolling tape. A control tone on your record tells it where the platter is, and it drags a needle along that tape to match: back as far as the tape goes, never ahead of now. Let go and it catches up to live. It works with portable and full-size decks, and with no turntable at all you can drag the platter on screen. The iPhone and iPad app also scratches songs from your music library and videos, with the picture following the needle.",
+      "blurb": "Scratch live audio with a real turntable. Feed it whatever is playing right now, a synth, a drum machine, a mic, and it records onto a short rolling tape. A control tone on your record tells it where the platter is, and it drags a needle along that tape to match: back as far as the tape goes, never ahead of now. Let go and it catches up to live. It works with portable and full-size decks, and with no turntable at all you can drag the platter on screen. The iPhone and iPad app also scratches songs from your music library and videos, with the picture following the needle. Skreen is its sibling for video, in Chrome on a computer.",
       "links": [
         {
           "label": "Open",
@@ -1528,7 +1528,8 @@
         {
           "label": "App Store",
           "url": "https://apps.apple.com/app/liveskratch/id6840643019"
-        }
+        },
+        { "label": "Skreen", "url": "https://linglab.org/skreen/" }
       ]
     },
     {

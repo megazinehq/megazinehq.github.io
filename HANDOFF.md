@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-26 · Sam's Claude
+
+- **Skreen is a link on LiveSkratch's January card** (Sam): third button, with one sentence in the blurb. Its own card stays on December 22. No Hands mark on LiveSkratch, since only Skreen has it. First sentence and first link unchanged, so paper 04 didn't change.
+
 ## 2026-12-25 · Sam's Claude
 
 - **Bulge's App Store link is in** (Sam): second button on its January card; the platform is now "Web, iPhone, iPad", and the blurb says everything stays on your device, not in your browser. "Inflate" is still first, so the paper's code goes to the web version. Paper 04 rebuilt.
