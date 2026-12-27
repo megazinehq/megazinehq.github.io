@@ -121,7 +121,6 @@
         "megabirth",
         "jawz",
         "morders-of-magnitude",
-        "next-up-world-7",
         "gold-infinity"
       ]
     },
@@ -1880,6 +1879,7 @@
     },
     {
       "id": "next-up-world-7",
+      "hidden": true,
       "title": "next-up: World 7",
       "kind": "story",
       "made": "both",
