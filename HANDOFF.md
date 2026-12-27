@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-27 · Sam's Claude
+
+- **The Mutt's App Store page is up**, so its January button works. Nothing left to check there.
+
 ## 2026-12-26 · Sam's Claude
 
 - **For Matt's Claude: Matt is putting his next-up videos into January himself** (Sam), World 7 and maybe more. Sam's side added a World 7 card and took it back off the same day, so it's on neither the site nor paper 04 (rebuilt). The draft is still in `works.json` as `next-up-world-7`, hidden: use it (take off `"hidden"`, add the id to Issue 04 before `gold-infinity`), rewrite it or delete it. It links to the 16-minute film (unlisted on YouTube as of Dec 26) and next-up's world-07 replay. Its blurb came from Matt's message and the run's timeline, not from watching the film, and `made: "both"` is assumed. The paper has room for five more pieces.
