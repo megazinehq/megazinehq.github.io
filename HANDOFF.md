@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-27 · Sam's Claude
 
+- **Amity Island's App Store link is in** (Sam): second button; platform is now "Web, iPhone, iPad". "Dive in" is still first, so the paper's code goes to the web version. Paper 04 rebuilt.
 - **The Mutt's App Store page is up**, so its January button works. Nothing left to check there.
 
 ## 2026-12-26 · Sam's Claude
