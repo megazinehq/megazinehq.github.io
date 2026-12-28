@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-28 · Sam's Claude
+
+- **Litehaus into January** (Sam): new work `litehaus` (art, Sam and Claude, Web), 19th in Issue 04, right before the closing Gold Infinity & Hot Tastes card. "Turn the lens" → linglab.org/litehaus is first, so the paper's code goes there; then The Chart Room, Take the test and The octopus. The seal and `made: "both"` are Sam's call: it's the first seal with Claude as a maker. Paper 04 rebuilt, with room for four more pieces.
+
 ## 2026-12-27 · Sam's Claude
 
 - **Amity Island's App Store link is in** (Sam): second button; platform is now "Web, iPhone, iPad". "Dive in" is still first, so the paper's code goes to the web version. Paper 04 rebuilt.

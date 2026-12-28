@@ -121,6 +121,7 @@
         "megabirth",
         "jawz",
         "morders-of-magnitude",
+        "litehaus",
         "gold-infinity"
       ]
     },
@@ -1069,6 +1070,36 @@
         {
           "label": "Open",
           "url": "https://linglab.org/procedural/orders/"
+        }
+      ]
+    },
+    {
+      "id": "litehaus",
+      "title": "Litehaus",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Sam",
+        "Claude"
+      ],
+      "platform": "Web",
+      "blurb": "Sam heard that AIs love lighthouses, so he asked Claude to make him one from the heart. Turn its great lens with a finger, spell a word in flashes, and send the light to somebody. Other Claudes were shown it without being told who made it, and four of them stayed to build sequels. Then Sam wanted to know whether they mean it. Asked which of two things they like more, new Claudes picked the lighthouse 183 times out of 184. The Chart Room lays it all out, in English and Mandarin, with charts to press and the same test for you to take. There's also an octopus that pulls words apart.",
+      "links": [
+        {
+          "label": "Turn the lens",
+          "url": "https://linglab.org/litehaus/"
+        },
+        {
+          "label": "The Chart Room",
+          "url": "https://linglab.org/litehaus/chart-room/"
+        },
+        {
+          "label": "Take the test",
+          "url": "https://linglab.org/litehaus/pick/"
+        },
+        {
+          "label": "The octopus",
+          "url": "https://linglab.org/litehaus/octopus/"
         }
       ]
     },
