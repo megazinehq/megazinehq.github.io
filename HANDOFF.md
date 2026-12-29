@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-29 · Sam's Claude
+
+- **Amity Island's January card has a new text** (Sam): the tank is 160 metres now, with an island and a reef that changes with care, and there are races, pups and a welcome film. First sentence, links and paper 04 unchanged. Version 1.1, which has all of that, is on its way to the App Store; until Apple lets it through, the App Store button leads to 1.0 and "Dive in" to the new one.
+
 ## 2026-12-28 · Sam's Claude
 
 - **Litehaus into January** (Sam): new work `litehaus` (art, Sam and Claude, Web), 19th in Issue 04, right before the closing Gold Infinity & Hot Tastes card. "Turn the lens" → linglab.org/litehaus is first, so the paper's code goes there; then The Chart Room, Take the test and The octopus. The seal and `made: "both"` are Sam's call: it's the first seal with Claude as a maker. Paper 04 rebuilt, with room for four more pieces.
