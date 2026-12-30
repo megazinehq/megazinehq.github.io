@@ -1333,7 +1333,7 @@
       "makers": [
         "Sam"
       ],
-      "platform": "Web, Chrome, Mac, iPhone",
+      "platform": "Web, Chrome, iPhone, iPad",
       "blurb": "An era dial for any web page. Turn it and the site you're on is redone as it might have looked in 1934 as a drawer of index cards, on a 1969 Teletype, a 90s homepage, and on through to three guesses at 2030, 2040 and 2126. Every era has several styles, matched to the kind of site it's restyling, and it all runs in your browser, with no server and no AI.",
       "links": [
         {
@@ -1346,8 +1346,7 @@
         },
         {
           "label": "Chrome Web Store",
-          "url": null,
-          "status": "soon"
+          "url": "https://chromewebstore.google.com/detail/timeslip/mbbfknnbkpfamiineiebiigggeboenfa"
         }
       ]
     },

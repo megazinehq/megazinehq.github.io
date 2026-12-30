@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-30 · Sam's Claude
+
+- **Timeslip's Chrome Web Store link is in** (Sam's listing, public since Dec 22), so nothing on its card says "soon" any more. Platform is now "Web, Chrome, iPhone, iPad": the Mac app isn't out yet, by Timeslip's own site. Paper 04 rebuilt.
+
 ## 2026-12-29 · Sam's Claude
 
 - **Amity Island's January card has a new text** (Sam): the tank is 160 metres now, with an island and a reef that changes with care, and there are races, pups and a welcome film. First sentence, links and paper 04 unchanged. Version 1.1, which has all of that, is on its way to the App Store; until Apple lets it through, the App Store button leads to 1.0 and "Dive in" to the new one.
