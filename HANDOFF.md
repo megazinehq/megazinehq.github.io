@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-30 · Sam's Claude
 
+- **Topple House moved to February** (Sam): out of Issue 04, last in Issue 05. Same card and link. January is 19 pieces, with room for five more on the paper; everything after Beat-Off moves up a spot there. Papers 04 and 05 rebuilt.
 - **Timeslip's Chrome Web Store link is in** (Sam's listing, public since Dec 22), so nothing on its card says "soon" any more. Platform is now "Web, Chrome, iPhone, iPad": the Mac app isn't out yet, by Timeslip's own site. Paper 04 rebuilt.
 
 ## 2026-12-29 · Sam's Claude
