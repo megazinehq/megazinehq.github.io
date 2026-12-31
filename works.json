@@ -1995,17 +1995,10 @@
         "Matt"
       ],
       "platform": "iPhone, iPad",
-      "blurb": "A space shooter that slowly learns to play itself. You start as one white square, gather the loose cubes drifting past until they make a ship, and tap to fire at rows of pixel invaders. Every kill banks bits, and bits buy guns that fire on their own, then missiles, orbs, and things called the Reality rig, the Ink engine and the Page tearer, up to an autopilot that does the flying. When you've beaten the third stage's boss you can reincarnate: lose everything, keep a permanent multiplier, and start again hitting harder. It's in beta, with the App Store version coming soon.",
+      "blurb": "A space shooter that slowly learns to play itself. You start as one white square, gather the loose cubes drifting past until they make a ship, and tap to fire at rows of pixel invaders. Every kill banks bits, and bits buy guns that fire on their own, then missiles, orbs, and things called the Reality rig, the Ink engine and the Page tearer, up to an autopilot that does the flying. When you've beaten the third stage's boss you can reincarnate: lose everything, keep a permanent multiplier, and start again hitting harder. You pay once, with no ads. It has flashing lights, and a switch in Settings to turn them down.",
       "links": [
-        {
-          "label": "Join the beta",
-          "url": "https://shmups.megazine.org/beta"
-        },
-        {
-          "label": "App Store",
-          "url": null,
-          "status": "coming soon"
-        }
+        { "label": "App Store", "url": "https://apps.apple.com/us/app/shmups/id6849884118" },
+        { "label": "Join the beta", "url": "https://shmups.megazine.org/beta" }
       ]
     },
     {
