@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-30 · Sam's Claude
 
+- **It's "Orders of Magnitude: Part II"**, with the s (Sam), and it has a new blurb that leads with worlds packed into data the size of a handful of songs. Same id, `morders-of-magnitude`, and same link. The piece's own page still says "Order". Paper 04 rebuilt.
 - **Topple House moved to February** (Sam): out of Issue 04, last in Issue 05. Same card and link.
 - **MAGAzine moved to February, and the Jamuary film has no card now** (Sam): the film plays only from the logo in January. `magazine` is back to its own title, text and single link ("Read it"), last in Issue 05. January is 18 pieces, with room for six more on the paper. Papers 04 and 05 rebuilt.
 - **Timeslip's Chrome Web Store link is in** (Sam's listing, public since Dec 22), so nothing on its card says "soon" any more. Platform is now "Web, Chrome, iPhone, iPad": the Mac app isn't out yet, by Timeslip's own site. Paper 04 rebuilt.

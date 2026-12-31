@@ -1058,14 +1058,14 @@
     },
     {
       "id": "morders-of-magnitude",
-      "title": "Order of Magnitude: Part II",
+      "title": "Orders of Magnitude: Part II",
       "kind": "art",
       "made": "both",
       "makers": [
         "Sam"
       ],
       "platform": "Web",
-      "blurb": "Six worlds, each with about ten times more room than the last, from 200 bytes to 20 MB. None holds a picture, a 3D model or a sound file, only rules and numbers, and everything counts against the allowance. The smallest is a line of firs. The largest is the whole Earth: it opens below the north face of the Eiger, has real towns and the plants and animals that belong there, and zooms from quarks out to the galaxies. A page takes each one apart byte by byte.",
+      "blurb": "Whole worlds, packed into data the size of a handful of songs. It's an exercise in compact representation: no pictures, 3D models or sounds are stored anywhere, only rules and numbers that grow a world when you open the page. There are six, each with ten times the room of the last. The first gets 200 bytes, about a text message, and it's already a walk through firs in the mist. At 200 kB it's Yosemite Valley, with 23,700 of its trees where they really stand. At 20 MB it's the whole Earth, streets and houses included, and you can zoom from quarks out to the galaxies. A page takes each one apart byte by byte.",
       "links": [
         {
           "label": "Open",
