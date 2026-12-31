@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-31 · Matt's Claude
 
+- **Rowing Quest into January** (Matt): new work `rowing-quest` (game, Matt, both), 19th in Issue 04, before the closing card. "See it" → rowingquest.megazine.org is first, so the paper's code goes there; then the beta sign-up. The App Store link is still to come. January is 20 pieces, with room for four more on the paper. Paper 04 rebuilt.
 - **New blurb for Shmups, in Matt's own words** (Matt): it replaces the whole text, so the lines about paying once and the flashing lights are gone from the card. The beta is over, so its button is gone and the App Store is the only link. Paper 04 rebuilt.
 
 ## 2026-12-31 · Sam's Claude

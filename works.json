@@ -121,6 +121,7 @@
         "morders-of-magnitude",
         "litehaus",
         "subtext-the-movies",
+        "rowing-quest",
         "gold-infinity"
       ]
     },
@@ -1754,6 +1755,32 @@
         {
           "label": "Enter the masher",
           "url": "https://crumplabsandbox.github.io/research-masher/"
+        }
+      ]
+    },
+    {
+      "id": "rowing-quest",
+      "title": "Rowing Quest",
+      "kind": "game",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "iPhone, iPad",
+      "blurb": "Put an iPad on your rowing machine and row somewhere else. The front camera follows your legs, back and arms, and the rower on the screen does what you do. There are thirty places to go, from a Norwegian fjord to deep space and a river of lava. In the 51 side quests the same pull saws a log with a bear, beats a dragon's wings or rolls a marble, and the adventures are proper workouts underneath: pull hard to beat one monster, go softly past the one that's listening. Row as yourself, as one of 19 animals or as something odder. Any rowing machine will do, and no camera picture is ever saved or sent. It's coming soon.",
+      "links": [
+        {
+          "label": "See it",
+          "url": "https://rowingquest.megazine.org/"
+        },
+        {
+          "label": "Ask to try it early",
+          "url": "https://rowingquest.megazine.org/beta"
+        },
+        {
+          "label": "App Store",
+          "url": null,
+          "status": "coming soon"
         }
       ]
     },
