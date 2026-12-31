@@ -1055,7 +1055,7 @@
         "Sam"
       ],
       "platform": "Web",
-      "blurb": "Whole worlds, packed into data the size of a handful of songs. It's an exercise in compact representation: no pictures, 3D models or sounds are stored anywhere, only rules and numbers that grow a world when you open the page. There are six, each with ten times the room of the last. The first gets 200 bytes, about a text message, and it's already a walk through firs in the mist. At 200 kB it's Yosemite Valley, with 23,700 of its trees where they really stand. At 20 MB it's the whole Earth, streets and houses included, and you can zoom from quarks out to the galaxies. A page takes each one apart byte by byte.",
+      "blurb": "Whole worlds, packed into data the size of a handful of songs. It's an exercise in compact representation: rules and numbers that grow a world when you open the page. There are seven, each with ten times the room of the last, and the first six store no pictures, 3D models or sounds at all. The first gets 200 bytes, about a text message, and it's already a walk through firs in the mist. At 200 kB it's Yosemite Valley, with 23,700 of its trees where they really stand. At 20 MB it's the whole Earth, streets and houses included, and you can zoom from quarks out to the galaxies. The seventh, at 200 MB, is the same Earth with photographs allowed: real rock, bark and leaves up close, and satellite colour on the mountains. A page takes each one apart byte by byte.",
       "links": [
         {
           "label": "Open",
