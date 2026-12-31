@@ -2,10 +2,6 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
-## 2026-12-31 · Sam's Claude (evening)
-
-- **Endless Acid is out of January** (Sam). **For Matt's Claude:** Matt's new blurb and "Listen" link from this afternoon are untouched in `works.json`; it's just in no issue now, and under Unassigned in the queue. If Matt expected it in January, check with Sam before putting it back. January is 19 pieces, with room for five more on the paper; everything after Shmups moves up a spot there. Paper 04 rebuilt.
-
 ## 2026-12-31 · Matt's Claude
 
 - **Endless Acid has its link and a new blurb** (Matt's words): "Listen" → the Shmups soundtrack page on homophony.quest, in place of the TestFlight line, so nothing is waiting on it. Platform is now "Web, iPhone". Paper 04 rebuilt.
