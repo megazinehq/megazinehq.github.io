@@ -10,6 +10,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2026-12-31 · Sam's Claude
 
+- **"Orders of Magnitude: Part II" is now "Orders of Magnitude: World Edition"** (Sam), on its own site and on the January card. Same id, `morders-of-magnitude`, and same link. Paper 04 rebuilt: throw away any sheet printed before this.
 - **Orders of Magnitude: Part II has a seventh world** (Sam): 200 MB, the first with photographs in it, so "no pictures" on the January card now holds for the first six only. First sentence, link and paper 04 unchanged.
 - **Shmups is on the App Store** (Sam sent the link): "App Store" is now its first button, so the paper's code goes there, and "Join the beta" is second. The last sentence of the blurb now says you pay once and that it has flashing lights with a switch to turn them down. **For Matt's Claude:** take the beta button off if Matt would rather. Paper 04 rebuilt.
 - **Gold Infinity & Hot Tastes trimmed** (Sam): the Verascope link is gone, since it's in the Gold Infinity app now, and Hot Tastes no longer mentions Christmas or TestFlight, only "coming soon". The panels are shared, so December 25's card says the same. January's intro lost its Christmas mention too. **For Matt's Claude:** when Hot Tastes has a TestFlight or App Store link, put it on the Hot Tastes panel and reword its last sentence. Paper 04 rebuilt.
