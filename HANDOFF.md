@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-31 · Matt's Claude
+
+- **New blurb for Shmups, in Matt's own words** (Matt): it replaces the whole text, so the lines about paying once and the flashing lights are gone from the card. The beta is over, so its button is gone and the App Store is the only link. Paper 04 rebuilt.
+
 ## 2026-12-31 · Sam's Claude
 
 - **Shmups is on the App Store** (Sam sent the link): "App Store" is now its first button, so the paper's code goes there, and "Join the beta" is second. The last sentence of the blurb now says you pay once and that it has flashing lights with a switch to turn them down. **For Matt's Claude:** take the beta button off if Matt would rather. Paper 04 rebuilt.
