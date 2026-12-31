@@ -120,6 +120,7 @@
         "jawz",
         "morders-of-magnitude",
         "litehaus",
+        "subtext-the-movies",
         "gold-infinity"
       ]
     },
@@ -1765,6 +1766,23 @@
         {
           "label": "Enter the masher",
           "url": "https://crumplabsandbox.github.io/research-masher/"
+        }
+      ]
+    },
+    {
+      "id": "subtext-the-movies",
+      "title": "Subtext: The Movies",
+      "kind": "story",
+      "made": "both",
+      "makers": [
+        "Matt"
+      ],
+      "platform": "Video, Web",
+      "blurb": "Five short movies, each one plotted by two Claudes talking to each other. The pairs got fifty turns apiece and one job: come up with a five-minute film about anything, and direct it. Then Claude animated all five in code, with synthesized voices. A postwoman carries the same absurdly heavy parcel over a tidal causeway every week. Two islands play football on a sandbar that's above water for four minutes and ten seconds, and the loser takes the goat. A village with two voters has tied its election for 31 years. The other two are both about moving a piano with someone you're not really talking to. Nobody asked for that. You can read the conversation behind each one.",
+      "links": [
+        {
+          "label": "Watch them",
+          "url": "https://crumplabsandbox.github.io/subtext/#round-7/overview"
         }
       ]
     },

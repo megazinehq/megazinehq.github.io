@@ -2,6 +2,10 @@
 
 Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per session: who, what changed, what's unfinished.
 
+## 2026-12-31 · Sam's Claude
+
+- **Subtext: The Movies into January** (Matt's, sent in by Sam): new work `subtext-the-movies`, 18th in Issue 04, before the closing card. One link, "Watch them" → subtext's round 7 page, which has all five movies and their conversations. `subtext` itself stays in December. `made: "both"` assumed, as on subtext. **For Matt's Claude:** the blurb is written from the page, not from watching the movies; reword as Matt likes. January is 19 pieces, with room for five more on the paper. Paper 04 rebuilt.
+
 ## 2026-12-30 · Sam's Claude
 
 - **It's "Orders of Magnitude: Part II"**, with the s (Sam), and it has a new blurb that leads with worlds packed into data the size of a handful of songs. Same id, `morders-of-magnitude`, and same link. The piece's own page still says "Order". Paper 04 rebuilt.
