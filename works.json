@@ -139,7 +139,8 @@
         "megasportz",
         "helloween",
         "topple-house",
-        "magazine"
+        "magazine",
+        "big-apple-sam-2"
       ]
     },
     {
@@ -215,6 +216,28 @@
         {
           "label": "Mac screen saver",
           "url": "https://github.com/samuelling/Big-Apple-Sam/releases/download/latest/Big-Apple-Sam-Mac.dmg"
+        }
+      ]
+    },
+    {
+      "id": "big-apple-sam-2",
+      "title": "Big Apple Sam 2",
+      "kind": "toy",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web · Mac screen saver",
+      "blurb": "The sequel to Big Apple Sam: one valley over seven hundred years, from forest to village to city to whatever comes after that, and back to forest. About sixteen thousand people live in it along the way. Zoom in on any of them and read what they left behind: journals, letters, homepages, writing on walls. Every valley has its own stories, the future can go six ways, and when the trees have come back somebody founds the next one. On a Mac it can be your screen saver, and each time it picks up at the year where it stopped.",
+      "links": [
+        {
+          "label": "Watch it grow",
+          "url": "https://linglab.org/bigapplesam2/"
+        },
+        {
+          "label": "Mac screen saver",
+          "url": null,
+          "status": "soon"
         }
       ]
     },

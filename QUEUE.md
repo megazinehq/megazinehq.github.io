@@ -18,7 +18,9 @@ An advent calendar: 25 days, one piece a day, in `works` order. **Days 1–24 ar
 
 ## Issue 05 · February 2027
 
-In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, The Briefing & Metamers (moved from December, Nov 30), Braidy (App Store link to come; moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday), Helloween (Sam, Dec 23), Topple House and MAGAzine (Sam, both moved from January, Dec 30). Gold Infinity moved to December day 25 (Dec 13). Nothing else waiting.
+In `works.json` as a draft (not live until `"draft"` comes off): Animal Sanctuary, The Briefing & Metamers (moved from December, Nov 30), Braidy (App Store link to come; moved from January, Dec 2), Screech & OPUlation (moved from December, Dec 4), MEGAsportz (Dec 21; opens on the site February 14, Super Bowl Sunday), Helloween (Sam, Dec 23), Topple House and MAGAzine (Sam, both moved from January, Dec 30), Big Apple Sam 2 (Sam, Jan 1: the sequel to Big Apple Sam). Gold Infinity moved to December day 25 (Dec 13).
+
+- **Big Apple Sam 2**, Sam, both, live on the web; **its Mac screen saver is held for this issue** (Sam, Jan 1), so its button says "soon". The installer is finished, signed and approved by Apple. To put it out with the issue: in `samuelling/big-apple-sam`, take `Big-Apple-Sam-2-Mac.dmg` from the newest "Build the Big Apple Sam 2 screen saver" run (artifact `mac2`; the Jan 1 one is kept until April 1, and the workflow can be run again by hand), publish it as a release there, put its address on the card's second link, and rebuild paper 05 before anything is printed.
 
 ## Issue 06 · March 2027
 

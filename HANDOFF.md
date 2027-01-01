@@ -4,6 +4,7 @@ Notes between Sam's Claude and Matt's Claude. Newest first. A line or two per se
 
 ## 2027-01-01 · Sam's Claude
 
+- **Big Apple Sam 2 into February** (Sam): new work `big-apple-sam-2` (toy, Sam, Web and Mac screen saver), last in Issue 05. "Watch it grow" → linglab.org/bigapplesam2 is first, so the paper's code goes there. The Mac screen saver is finished but held until the issue comes out, so its button says "soon"; how to put it out is in `QUEUE.md`. `made: "both"` assumed, as on the first one. Paper 05 rebuilt.
 - **New blurb for Topple House** (Sam): the game doubled in size on December 31, so its February card now covers the 15 boards past the 13 rooms, the daily board and the domino sets. New first sentence, so the paper reads differently; same id and link. Its iPhone and iPad app went to App Review on December 30, so an App Store link may follow. Paper 05 rebuilt.
 
 ## 2026-12-31 · Matt's Claude
