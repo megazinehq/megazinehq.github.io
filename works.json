@@ -140,7 +140,8 @@
         "helloween",
         "topple-house",
         "magazine",
-        "big-apple-sam-2"
+        "big-apple-sam-2",
+        "second-order"
       ]
     },
     {
@@ -276,6 +277,23 @@
         {
           "label": "Play",
           "url": "https://linglab.org/demovoyager/magnitude/"
+        }
+      ]
+    },
+    {
+      "id": "second-order",
+      "title": "Orders of Magnitude: Second Order",
+      "kind": "art",
+      "made": "both",
+      "makers": [
+        "Sam"
+      ],
+      "platform": "Web",
+      "blurb": "One number goes in and five demoscene shows come out, each with ten times the room of the last. It's the sequel to the first Orders of Magnitude, with every size from 4 KB to 40 MB redone and packed as full as it would go. Each one plays as its own year, from 1995 to 2026, and the same twelve effects come back in all of them: the tunnel is a checkerboard at 4 KB and a cathedral with sun through stained glass at 40 MB, and the demon goes from a few glowing lines to horns and candles. Nothing was recorded, drawn or downloaded. Your machine works out every sound and picture from the number while you watch, and when a song ends, the next number starts by itself.",
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://linglab.org/secondorder/"
         }
       ]
     },
